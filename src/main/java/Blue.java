@@ -58,6 +58,12 @@ public class Blue {
                     print("OK, I've marked this task as not done yet:");
                     System.out.println("         " + t2);
                     break;
+                case "delete":
+                    Task removed = tasks.remove(Integer.parseInt(rest) - 1);
+                    print("Noted. I've removed this task:");
+                    System.out.println("         " + removed);
+                    print("Now you have " + tasks.size() + " tasks in the list.");
+                    break;
                 case "todo":
                     if (rest.isEmpty()) {
                         throw new BlueException("[INVALID] The description of a todo cannot be empty.");
