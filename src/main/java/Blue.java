@@ -27,16 +27,33 @@ public class Blue {
         String cmd = prompt(sc);
 
         while (!cmd.equalsIgnoreCase("bye")) {
-            if (cmd.equalsIgnoreCase("list")) {
-                print("");
+            String[] cmdb = cmd.split(" ");
+            switch (cmdb[0]) {
+            case "list":
+                print("Here are the tasks in your list:");
                 int c = 1;
                 for (Task task : tasks) {
-                    System.out.println("     " + c++ + ". " + task.getDesc());
+                    System.out.println("     " + c++ + "." + task.getDesc());
                 }
-            } else {
+                break;
+            case "mark":
+                Task t1 = tasks.get(Integer.parseInt(cmdb[1]) - 1);
+                t1.mark();
+                print("Nice! I've marked this task as done:");
+                System.out.println("         " + t1.getDesc());
+                break;
+            case "unmark":
+                Task t2 = tasks.get(Integer.parseInt(cmdb[1]) - 1);
+                t2.unmark();
+                print("OK, I've marked this task as not done yet:");
+                System.out.println("         " + t2.getDesc());
+                break;
+            default:
                 tasks.add(new Task(cmd));
                 print("added task: " + cmd);
+                break;
             }
+
             cmd = prompt(sc);
         }
 
