@@ -1,7 +1,7 @@
 /**
  * Task
  */
-public class Task {
+public abstract class Task {
     protected String desc;
     protected boolean isDone;
 
@@ -13,8 +13,8 @@ public class Task {
         this.isDone = false;
     }
 
-    public String getDesc() {
-        return (isDone ? "[X] " : "[ ] ") + desc;
+    protected String status() {
+        return isDone ? "[X] " : "[ ] ";
     }
 
     public void mark() {
@@ -24,4 +24,7 @@ public class Task {
     public void unmark() {
         this.isDone = false;
     }
+
+    @Override
+    public abstract String toString();
 }
