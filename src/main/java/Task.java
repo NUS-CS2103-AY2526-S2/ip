@@ -9,6 +9,15 @@ public class Task {
     public String getDescription(){
         return this.description;
     }
+    public boolean getIsDone(){
+        return this.isDone;
+    }
+    public void markAsDone(){
+        this.isDone = true;
+    }
+    public void markAsUndone(){
+        this.isDone = false;
+    }
     public String getStatusIcon() {
         return (isDone ? "X" : " "); // mark done task with X
     }
