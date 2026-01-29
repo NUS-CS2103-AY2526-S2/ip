@@ -1,6 +1,7 @@
 package shadebot.commands;
 
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 
@@ -10,12 +11,10 @@ public class DeleteCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks) {
+    public String execute(TaskList tasks) {
         int idx = Integer.parseInt(this.getArgs()) - 1;
-        Task t = tasks.get(idx);
-        tasks.remove(idx);
         return "Noted. I've removed this task:\n" +
-                "  " + t + "\n" +
+                "  " + tasks.remove(idx) + "\n" +
                 "Now you have " + tasks.size() + " tasks in the list.";
     }
 }

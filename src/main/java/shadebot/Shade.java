@@ -3,6 +3,7 @@ package shadebot;
 import shadebot.exceptions.UnknownCommandException;
 import shadebot.parsers.DefaultParser;
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -11,9 +12,9 @@ import java.util.Scanner;
  * Main shadebot.Shade class
  */
 public class Shade {
-    private final ArrayList<Task> tasks;
+    private final TaskList tasks;
 
-    public Shade(ArrayList<Task> storage) {
+    public Shade(TaskList storage) {
         this.tasks = storage;
     }
 
@@ -39,7 +40,7 @@ public class Shade {
     }
 
     public static void main(String[] args) {
-        new Shade(new ArrayList<>()).run();
+        new Shade(new TaskList()).run();
     }
 
 }

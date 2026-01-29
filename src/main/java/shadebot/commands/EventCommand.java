@@ -2,6 +2,7 @@ package shadebot.commands;
 
 import shadebot.tasks.EventTask;
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 
@@ -16,7 +17,7 @@ public class EventCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks) {
+    public String execute(TaskList tasks) {
         Task t = new EventTask(this.getArgs(), this.from, this.to);
         return super.add(tasks, t);
     }

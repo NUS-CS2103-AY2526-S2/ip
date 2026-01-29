@@ -1,0 +1,45 @@
+package shadebot.tasks;
+
+import java.util.ArrayList;
+
+public class TaskList {
+    private final ArrayList<Task> tasks;
+
+    public TaskList() {
+        this(new ArrayList<Task>());
+    }
+
+    public TaskList(ArrayList<Task> tasks) {
+        this.tasks = tasks;
+    }
+
+    public Task add(Task t) {
+        this.tasks.add(t);
+        return t;
+    }
+
+    public Task mark(int idx, boolean isMark) {
+        this.tasks.get(idx).mark(isMark);
+        return this.tasks.get(idx);
+    }
+
+    public Task remove(int idx) {
+        Task t = this.tasks.get(idx);
+        this.tasks.remove(idx);
+        return t;
+    }
+
+    public int size() {
+        return this.tasks.size();
+    }
+
+    public String list() {
+        int i = 1;
+        StringBuilder list = new StringBuilder();
+        for (Task t: tasks) {
+            list.append(i).append(".").append(t).append("\n");
+            i++;
+        }
+        return list.toString();
+    }
+}

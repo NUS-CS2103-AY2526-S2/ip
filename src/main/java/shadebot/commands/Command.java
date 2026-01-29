@@ -1,6 +1,7 @@
 package shadebot.commands;
 
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 import shadebot.tasks.TodoTask;
 
 import java.util.ArrayList;
@@ -16,12 +17,11 @@ public abstract class Command {
         return this.args;
     }
 
-    protected String add(ArrayList<Task> tasks, Task t) {
-        tasks.add(t);
+    protected String add(TaskList tasks, Task t) {
         return("Got it. I've added this task:\n" +
-                "  " + t + "\n" +
+                "  " + tasks.add(t) + "\n" +
                 "Now you have " + tasks.size() + " tasks in the list.");
     }
 
-    public abstract String execute(ArrayList<Task> tasks);
+    public abstract String execute(TaskList tasks);
 }

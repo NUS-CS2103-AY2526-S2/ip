@@ -1,6 +1,7 @@
 package shadebot.commands;
 
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 
@@ -10,13 +11,7 @@ public class ListCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks) {
-        int i = 1;
-        StringBuilder list = new StringBuilder();
-        for (Task t: tasks) {
-            list.append(i).append(".").append(t).append("\n");
-            i++;
-        }
-        return list.toString();
+    public String execute(TaskList tasks) {
+        return tasks.list();
     }
 }

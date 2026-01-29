@@ -1,9 +1,15 @@
 package shadebot.tasks;
 
+import java.io.Serial;
+import java.io.Serializable;
+
 /**
  * shadebot.Task class file
  */
-public abstract class Task {
+public abstract class Task implements Serializable {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
     private final String task;
     private boolean isDone;
 

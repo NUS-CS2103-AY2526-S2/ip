@@ -2,6 +2,7 @@ package shadebot.commands;
 
 import shadebot.tasks.DeadlineTask;
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 
@@ -14,7 +15,7 @@ public class DeadlineCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks) {
+    public String execute(TaskList tasks) {
         Task t = new DeadlineTask(this.getArgs(), this.by);
         return super.add(tasks, t);
     }

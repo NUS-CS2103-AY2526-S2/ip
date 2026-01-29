@@ -1,6 +1,7 @@
 package shadebot.commands;
 
 import shadebot.tasks.Task;
+import shadebot.tasks.TaskList;
 
 import java.util.ArrayList;
 
@@ -12,13 +13,11 @@ public class MarkCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks) {
+    public String execute(TaskList tasks) {
         int idx = Integer.parseInt(this.getArgs());
-        Task t = tasks.get(idx - 1);
-        t.mark(this.isMark);
         return (this.isMark
                 ? "Nice! I've marked this task as done:"
                 : "OK, I've marked this task as not done yet:")
-                + "\n  " + t;
+                + "\n  " + tasks.mark(idx - 1, this.isMark);
     }
 }
