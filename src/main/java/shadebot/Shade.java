@@ -12,7 +12,10 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 /**
- * Main shadebot.Shade class
+ * The main entry point for ShadeBot.
+ * <p>
+ * Initializes the {@link TaskList} from persistent storage and
+ * starts the {@link Ui} for user interaction.
  */
 public class Shade {
     public static void main(String[] args) {

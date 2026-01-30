@@ -5,29 +5,63 @@ import shadebot.storage.DefaultStorage;
 import java.io.IOException;
 import java.util.ArrayList;
 
+/**
+ * Represents a collection of {@link Task} objects.
+ * <p>
+ * Provides methods to add, remove, mark, list, and get the size of tasks.
+ * Automatically persists changes using {@link DefaultStorage}.
+ */
 public class TaskList {
+    /** The list of tasks managed by this TaskList. */
     private final ArrayList<Task> tasks;
 
+    /**
+     * Constructs an empty {@code TaskList}.
+     */
     public TaskList() {
         this(new ArrayList<Task>());
     }
 
+    /**
+     * Constructs a {@code TaskList} initialized with the given tasks.
+     *
+     * @param tasks the initial list of tasks
+     */
     public TaskList(ArrayList<Task> tasks) {
         this.tasks = tasks;
     }
 
+    /**
+     * Adds a task to the list and saves the updated list.
+     *
+     * @param t the task to add
+     * @return the added task
+     */
     public Task add(Task t) {
         this.tasks.add(t);
         this.save();
         return t;
     }
 
+    /**
+     * Marks or unmarks a task as done, then saves the updated list.
+     *
+     * @param idx    the index of the task to mark/unmark
+     * @param isMark {@code true} to mark as done, {@code false} to unmark
+     * @return the updated task
+     */
     public Task mark(int idx, boolean isMark) {
         this.tasks.get(idx).mark(isMark);
         this.save();
         return this.tasks.get(idx);
     }
 
+    /**
+     * Removes a task from the list and saves the updated list.
+     *
+     * @param idx the index of the task to remove
+     * @return the removed task
+     */
     public Task remove(int idx) {
         Task t = this.tasks.get(idx);
         this.tasks.remove(idx);
@@ -35,10 +69,20 @@ public class TaskList {
         return t;
     }
 
+    /**
+     * Returns the number of tasks in the list.
+     *
+     * @return the size of the task list
+     */
     public int size() {
         return this.tasks.size();
     }
 
+    /**
+     * Returns a formatted string representing all tasks in the list, numbered line by line.
+     *
+     * @return a string listing all tasks
+     */
     public String list() {
         int i = 1;
         StringBuilder list = new StringBuilder();
@@ -48,7 +92,9 @@ public class TaskList {
         }
         return list.toString();
     }
-
+    /**
+     * Saves the current task list to persistent storage using {@link DefaultStorage}.
+     */
     private void save() {
         DefaultStorage.getInstance().save(this.tasks);
     }

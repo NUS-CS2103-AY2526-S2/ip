@@ -5,8 +5,18 @@ import shadebot.tasks.TaskList;
 
 import java.util.Scanner;
 
+/**
+ * Handles user interaction for ShadeBot.
+ * <p>
+ * Responsible for displaying messages, reading input from the console,
+ * and executing commands using {@link DefaultParser}.
+ * Implements a singleton pattern to ensure only one instance exists.
+ */
 public class Ui {
+    /** Singleton instance of {@link Ui}. */
     private static Ui UI;
+
+    /** ASCII logo displayed when ShadeBot starts. */
     private final static String logo = "   _____ _               _      \n" +
             "  / ____| |             | |     \n" +
             " | (___ | |__   __ _  __| | ___ \n" +
@@ -14,6 +24,12 @@ public class Ui {
             "  ____) | | | | (_| | (_| |  __/\n" +
             " |_____/|_| |_|\\__,_|\\__,_|\\___|\n";
 
+    /**
+     * Runs the main user interface loop, reading input from the console
+     * and executing commands on the provided {@link TaskList}.
+     *
+     * @param tasks the {@link TaskList} on which commands operate
+     */
     public void run(TaskList tasks) {
         System.out.println("Hello! I'm \n" + logo);
         System.out.println("What can I do for you?\n");
@@ -30,6 +46,11 @@ public class Ui {
 
     }
 
+    /**
+     * Returns the singleton instance of {@link Ui}.
+     *
+     * @return the singleton {@link Ui} instance
+     */
     public static Ui getInstance() {
         if (Ui.UI == null) {
             Ui.UI = new Ui();

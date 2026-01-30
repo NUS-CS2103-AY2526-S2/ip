@@ -5,17 +5,36 @@ import shadebot.tasks.Task;
 import java.io.*;
 import java.util.ArrayList;
 
+/**
+ * Default implementation of {@link Storage} using file-based serialization.
+ * <p>
+ * Provides methods to save and load {@link Task} objects to a data file.
+ * Uses a singleton pattern to ensure only one storage instance exists.
+ */
 public class DefaultStorage implements Storage {
+    /** Singleton instance of {@link DefaultStorage}. */
     private static DefaultStorage storage = null;
+
+    /** Default file name used for task storage. */
     private static final String DEFAULT_FILENAME = "shade.dat";
 
+    /** File name used by this storage instance. */
     private final String filename;
 
-
+    /**
+     * Private constructor to enforce singleton pattern.
+     *
+     * @param filename the file name to store tasks in
+     */
     private DefaultStorage(String filename) {
         this.filename = filename;
     }
 
+    /**
+     * Saves the provided list of tasks to the storage file.
+     *
+     * @param tasks the list of tasks to save
+     */
     public void save(ArrayList<Task> tasks) {
         try {
             ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(this.filename));
@@ -25,6 +44,15 @@ public class DefaultStorage implements Storage {
         }
     }
 
+    /**
+     * Loads tasks from the storage file.
+     * <p>
+     * If the file does not exist, it is created and an empty list is returned.
+     * Skips corrupted tasks and prints warnings to {@code System.err}.
+     *
+     * @return an {@link ArrayList} of loaded {@link Task} objects
+     */
+    @Override
     public ArrayList<Task> load() {
 
         if (!this.isFileExists()) {
@@ -90,11 +118,23 @@ public class DefaultStorage implements Storage {
         return new File(this.filename).exists();
     }
 
+    /**
+     * Returns the singleton instance of {@link DefaultStorage} using the default file name.
+     *
+     * @return the singleton {@link DefaultStorage} instance
+     */
     public static DefaultStorage getInstance() {
         return DefaultStorage.getInstance(DefaultStorage.DEFAULT_FILENAME);
     }
 
-
+    /**
+     * Returns the singleton instance of {@link DefaultStorage} using a custom file name.
+     * <p>
+     * Subsequent calls will return the same instance regardless of the filename provided.
+     *
+     * @param filename the file name to use for storage
+     * @return the singleton {@link DefaultStorage} instance
+     */
     public static DefaultStorage getInstance(String filename) {
         if (DefaultStorage.storage == null) {
             DefaultStorage.storage = new DefaultStorage(filename);
