@@ -4,7 +4,7 @@ import java.util.ArrayList;
  * Project Blue
  */
 public class Blue {
-    private ArrayList<Task> tasks;
+    private TaskList tasks;
     private Storage storage;
     private Ui ui;
 
@@ -15,16 +15,16 @@ public class Blue {
         ui = new Ui();
         storage = new Storage(filePath);
         try {
-            tasks = storage.load();
+            tasks = new TaskList(storage.load());
         } catch (BlueException e) {
             ui.showMessage(e.getMessage());
-            tasks = new ArrayList<>();
+            tasks = new TaskList();
         }
     }
 
     private void saveTasks() {
         try {
-            storage.save(tasks);
+            storage.save(tasks.getTasks());
         } catch (BlueException e) {
             ui.showMessage(e.getMessage());
         }

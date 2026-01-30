@@ -1,4 +1,3 @@
-import java.util.ArrayList;
 import java.util.Scanner;
 
 /**
@@ -51,10 +50,10 @@ public class Ui {
         showMessage("Now you have " + taskCount + " tasks in the list.");
     }
 
-    public void showTaskList(ArrayList<Task> tasks) {
+    public void showTaskList(TaskList tasks) {
         showMessage("Here are the tasks in your list:");
         int count = 1;
-        for (Task task : tasks) {
+        for (Task task : tasks.getTasks()) {
             System.out.println("          " + count++ + "." + task.toString());
         }
     }
