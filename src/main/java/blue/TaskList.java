@@ -58,6 +58,12 @@ public class TaskList {
         return tasks;
     }
 
+    /**
+     * Finds all tasks that contain the given keyword in their description.
+     *
+     * @param keyword the keyword to search for
+     * @return a new TaskList containing all matching tasks
+     */
     public TaskList find(String keyword) {
         ArrayList<Task> matchingTasks = new ArrayList<>();
         for (Task task : tasks) {

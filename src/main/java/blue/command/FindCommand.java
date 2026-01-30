@@ -4,6 +4,9 @@ import blue.Storage;
 import blue.TaskList;
 import blue.Ui;
 
+/**
+ * Find command
+ */
 public class FindCommand extends Command {
     private String keyword;
 
