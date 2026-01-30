@@ -7,6 +7,6 @@ import java.io.IOException;
 import java.util.ArrayList;
 
 public interface Storage {
-    public void save(ArrayList<Task> tasks) throws IOException;
-    public ArrayList<Task> load() throws IOException, ClassNotFoundException;
+    public void save(ArrayList<Task> tasks);
+    public ArrayList<Task> load();
 }

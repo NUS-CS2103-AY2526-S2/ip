@@ -35,4 +35,8 @@ public abstract class Task implements Serializable {
     public String toString() {
         return String.format("[%s] %s", this.isDone ? "X" : " ", this.task);
     }
+
+    public boolean equals(Object o) {
+        return this.toString().equals(o.toString());
+    };
 }
