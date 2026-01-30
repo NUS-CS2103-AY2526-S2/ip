@@ -3,6 +3,8 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -47,6 +49,7 @@ public class Storage {
     }
 
     private String parseTaskToCsv(Task task) {
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
         StringBuilder sb = new StringBuilder();
         if (task instanceof Todo) {
             sb.append("T,");
@@ -59,14 +62,18 @@ public class Storage {
         }
         sb.append(task.isDone ? "1" : "0").append(",").append(task.getDescription());
         if (task instanceof Deadline deadline) {
-            sb.append(",").append(deadline.by);
+            String by = deadline.getBy().format(formatter);
+            sb.append(",").append(by);
         } else if (task instanceof Event event) {
-            sb.append(",").append(event.from).append(",").append(event.to);
+            String from = event.getFrom().format(formatter);
+            String to = event.getTo().format(formatter);
+            sb.append(",").append(from).append(",").append(to);
         }
         return sb.toString();
     }
 
     private Task parseCsvToTask(String line) {
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
         String[] parts = line.split(",", -1);
         if (parts.length < 3) {
             return null;
@@ -83,12 +90,15 @@ public class Storage {
             break;
         case "D":
             if (parts.length >= 4) {
-                task = new Deadline(description, parts[3]);
+                LocalDateTime by = LocalDateTime.parse(parts[3], formatter);
+                task = new Deadline(description, by);
             }
             break;
         case "E":
             if (parts.length >= 5) {
-                task = new Event(description, parts[3], parts[4]);
+                LocalDateTime from = LocalDateTime.parse(parts[3], formatter);
+                LocalDateTime to = LocalDateTime.parse(parts[4], formatter);
+                task = new Event(description, from, to);
             }
             break;
         default:
