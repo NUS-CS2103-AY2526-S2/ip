@@ -3,7 +3,8 @@ package blue;
 import blue.command.Command;
 
 /**
- * Project Blue
+ * Represents the main Blue task management application.
+ * Blue manages tasks through a command-line interface.
  */
 public class Blue {
     private TaskList tasks;
@@ -11,7 +12,9 @@ public class Blue {
     private Ui ui;
 
     /**
-     * Blue constructor
+     * Creates a new Blue application with the specified file path for data storage.
+     *
+     * @param filePath The path to the file where tasks will be saved and loaded from.
      */
     public Blue(String filePath) {
         ui = new Ui();
@@ -24,6 +27,10 @@ public class Blue {
         }
     }
 
+    /**
+     * Runs the main loop of the Blue application.
+     * Continuously reads and executes commands until an exit command is received.
+     */
     private void run() {
         ui.showWelcome();
         boolean isExit = false;

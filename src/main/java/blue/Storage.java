@@ -1,6 +1,5 @@
 package blue;
 
-import blue.task.Task;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -9,13 +8,30 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+import blue.task.Task;
+
+/**
+ * Handles loading and saving of tasks to and from a file.
+ * This class manages persistent storage of tasks in CSV format.
+ */
 public class Storage {
     private Path filePath;
 
+    /**
+     * Creates a new Storage object with the specified file path.
+     *
+     * @param filePath The path to the file where tasks will be stored.
+     */
     public Storage(String filePath) {
         this.filePath = Paths.get(filePath);
     }
 
+    /**
+     * Loads tasks from the storage file.
+     *
+     * @return An ArrayList of tasks loaded from the file.
+     * @throws BlueException If an error occurs while reading the file.
+     */
     public ArrayList<Task> load() throws BlueException {
         ArrayList<Task> tasks = new ArrayList<>();
 
@@ -38,6 +54,12 @@ public class Storage {
         return tasks;
     }
 
+    /**
+     * Saves the given tasks to the storage file.
+     *
+     * @param tasks The ArrayList of tasks to save.
+     * @throws BlueException If an error occurs while writing to the file.
+     */
     public void save(ArrayList<Task> tasks) throws BlueException {
         try (FileWriter writer = new FileWriter(filePath.toFile())) {
             for (Task task : tasks) {
