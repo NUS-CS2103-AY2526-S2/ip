@@ -1,3 +1,7 @@
+package blue;
+
+import blue.command.*;
+import blue.task.*;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
@@ -88,7 +92,7 @@ public class Parser {
         } else {
             sb.append("?,");
         }
-        sb.append(task.isDone ? "1" : "0").append(",").append(task.getDescription());
+        sb.append(task.isDone() ? "1" : "0").append(",").append(task.getDescription());
         if (task instanceof Deadline deadline) {
             String by = deadline.getBy().format(CSV_FORMATTER);
             sb.append(",").append(by);
