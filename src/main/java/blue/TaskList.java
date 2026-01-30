@@ -1,7 +1,8 @@
 package blue;
 
-import blue.task.Task;
 import java.util.ArrayList;
+
+import blue.task.Task;
 
 /**
  * TaskList class
@@ -35,5 +36,15 @@ public class TaskList {
 
     public ArrayList<Task> getTasks() {
         return tasks;
+    }
+
+    public TaskList find(String keyword) {
+        ArrayList<Task> matchingTasks = new ArrayList<>();
+        for (Task task : tasks) {
+            if (task.getDescription().contains(keyword)) {
+                matchingTasks.add(task);
+            }
+        }
+        return new TaskList(matchingTasks);
     }
 }

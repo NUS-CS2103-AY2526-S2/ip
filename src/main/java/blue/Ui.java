@@ -1,7 +1,8 @@
 package blue;
 
-import blue.task.Task;
 import java.util.Scanner;
+
+import blue.task.Task;
 
 /**
  * Ui class
@@ -57,6 +58,14 @@ public class Ui {
         showMessage("Here are the tasks in your list:");
         int count = 1;
         for (Task task : tasks.getTasks()) {
+            System.out.println("          " + count++ + "." + task.toString());
+        }
+    }
+
+    public void showMatchingTasks(TaskList matchingTasks) {
+        showMessage("Here are the matching tasks:");
+        int count = 1;
+        for (Task task : matchingTasks.getTasks()) {
             System.out.println("          " + count++ + "." + task.toString());
         }
     }
