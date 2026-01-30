@@ -1,5 +1,8 @@
 package shadebot.tasks;
 
+import shadebot.storage.DefaultStorage;
+
+import java.io.IOException;
 import java.util.ArrayList;
 
 public class TaskList {
@@ -15,17 +18,20 @@ public class TaskList {
 
     public Task add(Task t) {
         this.tasks.add(t);
+        this.save();
         return t;
     }
 
     public Task mark(int idx, boolean isMark) {
         this.tasks.get(idx).mark(isMark);
+        this.save();
         return this.tasks.get(idx);
     }
 
     public Task remove(int idx) {
         Task t = this.tasks.get(idx);
         this.tasks.remove(idx);
+        this.save();
         return t;
     }
 
@@ -41,5 +47,9 @@ public class TaskList {
             i++;
         }
         return list.toString();
+    }
+
+    private void save() {
+        DefaultStorage.getInstance().save(this.tasks);
     }
 }

@@ -2,9 +2,11 @@ package shadebot;
 
 import shadebot.exceptions.UnknownCommandException;
 import shadebot.parsers.DefaultParser;
+import shadebot.storage.DefaultStorage;
 import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -39,8 +41,8 @@ public class Shade {
         System.out.println("Bye. Hope to see you again soon!\n");
     }
 
-    public static void main(String[] args) {
-        new Shade(new TaskList()).run();
+    public static void main(String[] args) throws IOException {
+        new Shade(new TaskList(DefaultStorage.getInstance().load())).run();
     }
 
 }
