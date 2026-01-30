@@ -1,9 +1,11 @@
+package blue.task;
+
 /**
  * Task
  */
 public abstract class Task {
     protected String desc;
-    protected boolean isDone;
+    private boolean isDone;
 
     /**
      * Task constructor
@@ -27,6 +29,14 @@ public abstract class Task {
 
     public String getDescription() {
         return desc;
+    }
+
+    public boolean isDone() {
+        return isDone;
+    }
+
+    public void setDone(boolean isDone) {
+        this.isDone = isDone;
     }
 
     @Override

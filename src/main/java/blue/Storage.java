@@ -1,3 +1,6 @@
+package blue;
+
+import blue.task.Task;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Files;

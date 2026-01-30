@@ -1,3 +1,11 @@
+package blue.command;
+
+import blue.BlueException;
+import blue.Storage;
+import blue.TaskList;
+import blue.Ui;
+import blue.task.Task;
+
 public class UnmarkCommand extends Command {
     private int index;
 

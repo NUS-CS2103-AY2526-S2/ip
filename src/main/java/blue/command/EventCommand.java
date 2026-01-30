@@ -1,3 +1,11 @@
+package blue.command;
+
+import blue.BlueException;
+import blue.Storage;
+import blue.TaskList;
+import blue.Ui;
+import blue.task.Event;
+
 public class EventCommand extends Command {
     private String description;
     private String from;

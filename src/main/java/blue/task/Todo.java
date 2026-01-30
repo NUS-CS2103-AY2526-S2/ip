@@ -1,3 +1,5 @@
+package blue.task;
+
 /**
  * Todo task
  */

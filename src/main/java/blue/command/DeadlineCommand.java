@@ -1,3 +1,11 @@
+package blue.command;
+
+import blue.BlueException;
+import blue.Storage;
+import blue.TaskList;
+import blue.Ui;
+import blue.task.Deadline;
+
 public class DeadlineCommand extends Command {
     private String description;
     private String by;

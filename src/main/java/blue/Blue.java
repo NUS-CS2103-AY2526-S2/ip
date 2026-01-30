@@ -1,3 +1,7 @@
+package blue;
+
+import blue.command.Command;
+
 /**
  * Project Blue
  */

@@ -1,3 +1,9 @@
+package blue.command;
+
+import blue.Storage;
+import blue.TaskList;
+import blue.Ui;
+
 public class ByeCommand extends Command {
     @Override
     public void execute(TaskList tasks, Ui ui, Storage storage) {
