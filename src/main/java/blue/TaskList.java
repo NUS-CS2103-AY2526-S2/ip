@@ -1,22 +1,37 @@
 package blue;
 
-import blue.task.Task;
 import java.util.ArrayList;
 
+import blue.task.Task;
+
 /**
- * TaskList class
+ * Represents a list of tasks in the Blue application.
+ * Provides methods to add, retrieve, remove, and manage tasks.
  */
 public class TaskList {
     private ArrayList<Task> tasks;
 
+    /**
+     * Creates a new empty TaskList.
+     */
     public TaskList() {
         this.tasks = new ArrayList<>();
     }
 
+    /**
+     * Creates a new TaskList with the specified tasks.
+     *
+     * @param tasks The ArrayList of tasks to initialize the TaskList with.
+     */
     public TaskList(ArrayList<Task> tasks) {
         this.tasks = tasks;
     }
 
+    /**
+     * Adds a task to the task list.
+     *
+     * @param task The task to add.
+     */
     public void add(Task task) {
         tasks.add(task);
     }
@@ -25,6 +40,12 @@ public class TaskList {
         return tasks.get(index);
     }
 
+    /**
+     * Removes and returns the task at the specified index.
+     *
+     * @param index The index of the task to remove.
+     * @return The removed task.
+     */
     public Task remove(int index) {
         return tasks.remove(index);
     }
