@@ -41,4 +41,3 @@ public class Deadline extends Task {
         return "[D]" + status() + desc + " (by: " + by.format(DateTimeFormatter.ofPattern("dd MMM yyyy, h:mma")) + ")";
     }
 }
-    

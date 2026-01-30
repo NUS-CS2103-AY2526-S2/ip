@@ -19,7 +19,6 @@ public abstract class Command {
      * @throws BlueException If an error occurs during command execution.
      */
     public abstract void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException;
-    
     /**
      * Returns whether this command causes the application to exit.
      *
