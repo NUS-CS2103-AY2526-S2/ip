@@ -36,7 +36,7 @@ public class Blue {
 
         while (!cmd.equalsIgnoreCase("bye")) {
             try {
-                String[] cmdb = cmd.split(" ", 2);
+                String[] cmdb = Parser.parseCommand(cmd);
                 String action = cmdb[0];
                 String rest = cmdb.length > 1 ? cmdb[1] : "";
 
@@ -71,29 +71,14 @@ public class Blue {
                     saveTasks();
                     break;
                 case "deadline":
-                    String[] descBy = rest.split(" /by ", 2);
-                    if (descBy.length < 2 || descBy[0].isEmpty()) {
-                        throw new BlueException("[INVALID] The description of a deadline cannot be empty.");
-                    }
-                    if (descBy[1].isEmpty()) {
-                        throw new BlueException("[INVALID] The deadline time cannot be empty.");
-                    }
+                    String[] descBy = Parser.parseDeadline(rest);
                     Deadline dl = new Deadline(descBy[0], descBy[1]);
                     tasks.add(dl);
                     ui.showTaskAdded(dl, tasks.size());
                     saveTasks();
                     break;
                 case "event":
-                    String[] descFromTo = rest.split(" /from | /to ", 3);
-                    if (descFromTo.length < 3 || descFromTo[0].isEmpty()) {
-                        throw new BlueException("[INVALID] The description of an event cannot be empty.");
-                    }
-                    if (descFromTo[1].isEmpty()) {
-                        throw new BlueException("[INVALID] The event start time cannot be empty.");
-                    }
-                    if (descFromTo[2].isEmpty()) {
-                        throw new BlueException("[INVALID] The event end time cannot be empty.");
-                    }
+                    String[] descFromTo = Parser.parseEvent(rest);
                     Event ev = new Event(descFromTo[0], descFromTo[1], descFromTo[2]);
                     tasks.add(ev);
                     ui.showTaskAdded(ev, tasks.size());
