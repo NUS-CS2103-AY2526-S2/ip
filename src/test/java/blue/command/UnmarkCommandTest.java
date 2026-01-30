@@ -1,16 +1,19 @@
 package blue.command;
 
+import static org.junit.jupiter.api.Assertions.assertFalse;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
+
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
 import blue.Ui;
 import blue.task.Todo;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.Test;
-import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.Paths;
-import static org.junit.jupiter.api.Assertions.assertFalse;
 
 public class UnmarkCommandTest {
     private static final String TEST_FILE_PATH = "./data/test.txt";

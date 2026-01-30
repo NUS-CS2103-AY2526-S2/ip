@@ -1,16 +1,36 @@
 package blue;
 
-import blue.command.*;
-import blue.task.*;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
+import blue.command.ByeCommand;
+import blue.command.Command;
+import blue.command.DeadlineCommand;
+import blue.command.DeleteCommand;
+import blue.command.EventCommand;
+import blue.command.ListCommand;
+import blue.command.MarkCommand;
+import blue.command.TodoCommand;
+import blue.command.UnmarkCommand;
+import blue.task.Deadline;
+import blue.task.Event;
+import blue.task.Task;
+import blue.task.Todo;
+
 /**
- * Parser class
+ * Handles parsing of user input and conversion between task objects and CSV format.
+ * This class provides methods to parse commands, task arguments, and convert tasks to/from CSV.
  */
 public class Parser {
     private static final DateTimeFormatter CSV_FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
 
+    /**
+     * Parses user input and returns the corresponding Command object.
+     *
+     * @param input The full user input string.
+     * @return The Command object corresponding to the user input.
+     * @throws BlueException If the input is invalid or cannot be parsed.
+     */
     public static Command parse(String input) throws BlueException {
         String[] cmdb = parseCommand(input);
         String action = cmdb[0];
@@ -52,10 +72,23 @@ public class Parser {
         }
     }
 
+    /**
+     * Splits the input string into command and arguments.
+     *
+     * @param input The full user input string.
+     * @return An array containing the command word and remaining arguments.
+     */
     public static String[] parseCommand(String input) {
         return input.split(" ", 2);
     }
 
+    /**
+     * Parses the arguments for a deadline command.
+     *
+     * @param args The arguments string containing description and deadline.
+     * @return An array containing the description and deadline string.
+     * @throws BlueException If the arguments are invalid or missing required parts.
+     */
     public static String[] parseDeadline(String args) throws BlueException {
         String[] descBy = args.split(" /by ", 2);
         if (descBy.length < 2 || descBy[0].isEmpty()) {
@@ -67,6 +100,13 @@ public class Parser {
         return descBy;
     }
 
+    /**
+     * Parses the arguments for an event command.
+     *
+     * @param args The arguments string containing description, start time, and end time.
+     * @return An array containing the description, start time, and end time.
+     * @throws BlueException If the arguments are invalid or missing required parts.
+     */
     public static String[] parseEvent(String args) throws BlueException {
         String[] descFromTo = args.split(" /from | /to ", 3);
         if (descFromTo.length < 3 || descFromTo[0].isEmpty()) {
@@ -81,6 +121,12 @@ public class Parser {
         return descFromTo;
     }
 
+    /**
+     * Converts a Task object to CSV format for file storage.
+     *
+     * @param task The task to convert.
+     * @return A CSV string representation of the task.
+     */
     public static String taskToCsv(Task task) {
         StringBuilder sb = new StringBuilder();
         if (task instanceof Todo) {
@@ -104,6 +150,12 @@ public class Parser {
         return sb.toString();
     }
 
+    /**
+     * Converts a CSV string to a Task object.
+     *
+     * @param line The CSV string to parse.
+     * @return The Task object created from the CSV string, or null if parsing fails.
+     */
     public static Task csvToTask(String line) {
         String[] parts = line.split(",", -1);
         if (parts.length < 3) {
