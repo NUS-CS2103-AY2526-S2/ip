@@ -6,9 +6,19 @@ import java.util.Scanner;
  */
 public class Blue {
     private ArrayList<Task> tasks;
+    private Storage storage;
 
-    public Blue() {
-        tasks = new ArrayList<>();
+    /**
+     * Blue constructor
+     */
+    public Blue(String filePath) {
+        storage = new Storage(filePath);
+        try {
+            tasks = storage.load();
+        } catch (BlueException e) {
+            System.out.println("[Blue]: " + e.getMessage());
+            tasks = new ArrayList<>();
+        }
     }
 
     private String prompt(Scanner sc) {
@@ -24,6 +34,14 @@ public class Blue {
         print("Got it. I've added this task:");
         System.out.println("         " + task.toString());
         System.out.println("        " + "Now you have " + tasks.size() + " tasks in the list.");
+    }
+
+    private void saveTasks() {
+        try {
+            storage.save(tasks);
+        } catch (BlueException e) {
+            print(e.getMessage());
+        }
     }
 
     private void run() {
@@ -51,18 +69,21 @@ public class Blue {
                     t1.mark();
                     print("Nice! I've marked this task as done:");
                     System.out.println("         " + t1);
+                    saveTasks();
                     break;
                 case "unmark":
                     Task t2 = tasks.get(Integer.parseInt(rest) - 1);
                     t2.unmark();
                     print("OK, I've marked this task as not done yet:");
                     System.out.println("         " + t2);
+                    saveTasks();
                     break;
                 case "delete":
                     Task removed = tasks.remove(Integer.parseInt(rest) - 1);
                     print("Noted. I've removed this task:");
                     System.out.println("         " + removed);
                     print("Now you have " + tasks.size() + " tasks in the list.");
+                    saveTasks();
                     break;
                 case "todo":
                     if (rest.isEmpty()) {
@@ -71,6 +92,7 @@ public class Blue {
                     Todo td = new Todo(rest);
                     tasks.add(td);
                     printAdded(td);
+                    saveTasks();
                     break;
                 case "deadline":
                     String[] descBy = rest.split(" /by ", 2);
@@ -83,6 +105,7 @@ public class Blue {
                     Deadline dl = new Deadline(descBy[0], descBy[1]);
                     tasks.add(dl);
                     printAdded(dl);
+                    saveTasks();
                     break;
                 case "event":
                     String[] descFromTo = rest.split(" /from | /to ", 3);
@@ -98,6 +121,7 @@ public class Blue {
                     Event ev = new Event(descFromTo[0], descFromTo[1], descFromTo[2]);
                     tasks.add(ev);
                     printAdded(ev);
+                    saveTasks();
                     break;
                 default:
                     throw new BlueException("[INVALID] Invalid command.");
@@ -116,6 +140,6 @@ public class Blue {
     }
 
     public static void main(String[] args) {
-        new Blue().run();
+        new Blue("./data/blue.txt").run();
     }
 }

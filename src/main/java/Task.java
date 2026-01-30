@@ -25,6 +25,10 @@ public abstract class Task {
         this.isDone = false;
     }
 
+    public String getDescription() {
+        return desc;
+    }
+
     @Override
     public abstract String toString();
 }
