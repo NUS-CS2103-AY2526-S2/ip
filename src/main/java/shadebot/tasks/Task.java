@@ -2,6 +2,9 @@ package shadebot.tasks;
 
 import java.io.Serial;
 import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
 
 /**
  * shadebot.Task class file
@@ -9,6 +12,8 @@ import java.io.Serializable;
 public abstract class Task implements Serializable {
     @Serial
     private static final long serialVersionUID = 1L;
+    protected static final DateTimeFormatter
+            DATE_TIME_FORMATTER = DateTimeFormatter.ofPattern("MMM d yyyy h:mma", Locale.ENGLISH);
 
     private final String task;
     private boolean isDone;

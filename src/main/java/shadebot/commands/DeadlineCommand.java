@@ -4,12 +4,13 @@ import shadebot.tasks.DeadlineTask;
 import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 
 public class DeadlineCommand extends Command {
-    private final String by;
+    private final LocalDateTime by;
 
-    public DeadlineCommand(String task, String by) {
+    public DeadlineCommand(String task, LocalDateTime by) {
         super(task);
         this.by = by;
     }
