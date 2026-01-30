@@ -4,7 +4,7 @@ import java.util.Scanner;
  * Ui class
  */
 public class Ui {
-    private final Scanner scanner;
+    private Scanner scanner;
 
     public Ui() {
         this.scanner = new Scanner(System.in);

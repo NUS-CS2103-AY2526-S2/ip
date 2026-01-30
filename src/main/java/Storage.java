@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Storage {
-    private final Path filePath;
+    private Path filePath;
 
     public Storage(String filePath) {
         this.filePath = Paths.get(filePath);

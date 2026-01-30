@@ -7,6 +7,47 @@ import java.time.format.DateTimeFormatter;
 public class Parser {
     private static final DateTimeFormatter CSV_FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
 
+    public static Command parse(String input) throws BlueException {
+        String[] cmdb = parseCommand(input);
+        String action = cmdb[0];
+        String rest = cmdb.length > 1 ? cmdb[1] : "";
+
+        switch (action) {
+        case "bye":
+            return new ByeCommand();
+        case "list":
+            return new ListCommand();
+        case "mark":
+            if (rest.isEmpty()) {
+                throw new BlueException("[INVALID] Task number cannot be empty.");
+            }
+            return new MarkCommand(Integer.parseInt(rest) - 1);
+        case "unmark":
+            if (rest.isEmpty()) {
+                throw new BlueException("[INVALID] Task number cannot be empty.");
+            }
+            return new UnmarkCommand(Integer.parseInt(rest) - 1);
+        case "delete":
+            if (rest.isEmpty()) {
+                throw new BlueException("[INVALID] Task number cannot be empty.");
+            }
+            return new DeleteCommand(Integer.parseInt(rest) - 1);
+        case "todo":
+            if (rest.isEmpty()) {
+                throw new BlueException("[INVALID] The description of a todo cannot be empty.");
+            }
+            return new TodoCommand(rest);
+        case "deadline":
+            String[] descBy = parseDeadline(rest);
+            return new DeadlineCommand(descBy[0], descBy[1]);
+        case "event":
+            String[] descFromTo = parseEvent(rest);
+            return new EventCommand(descFromTo[0], descFromTo[1], descFromTo[2]);
+        default:
+            throw new BlueException("[INVALID] Invalid command.");
+        }
+    }
+
     public static String[] parseCommand(String input) {
         return input.split(" ", 2);
     }

@@ -4,7 +4,7 @@ import java.util.ArrayList;
  * TaskList class
  */
 public class TaskList {
-    private final ArrayList<Task> tasks;
+    private ArrayList<Task> tasks;
 
     public TaskList() {
         this.tasks = new ArrayList<>();
