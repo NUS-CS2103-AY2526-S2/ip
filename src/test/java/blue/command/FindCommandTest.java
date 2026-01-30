@@ -1,7 +1,7 @@
 package blue.command;
 
-import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -32,22 +32,17 @@ public class FindCommandTest {
         tasks.add(new Todo("read book"));
         tasks.add(new Todo("buy groceries"));
         tasks.add(new Deadline("return book", "2024-12-31 2359"));
-        
         FindCommand cmd = new FindCommand("book");
         Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        
         ByteArrayOutputStream outContent = new ByteArrayOutputStream();
         System.setOut(new PrintStream(outContent));
-        
         cmd.execute(tasks, ui, storage);
-        
         String output = outContent.toString();
         assertTrue(output.contains("Here are the matching tasks:"));
         assertTrue(output.contains("read book"));
         assertFalse(output.contains("buy groceries"));
         assertTrue(output.contains("return book"));
-        
         System.setOut(System.out);
     }
 }
