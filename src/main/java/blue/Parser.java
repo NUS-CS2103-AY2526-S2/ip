@@ -8,6 +8,7 @@ import blue.command.Command;
 import blue.command.DeadlineCommand;
 import blue.command.DeleteCommand;
 import blue.command.EventCommand;
+import blue.command.FindCommand;
 import blue.command.ListCommand;
 import blue.command.MarkCommand;
 import blue.command.TodoCommand;
@@ -67,6 +68,11 @@ public class Parser {
         case "event":
             String[] descFromTo = parseEvent(rest);
             return new EventCommand(descFromTo[0], descFromTo[1], descFromTo[2]);
+        case "find":
+            if (rest.isEmpty()) {
+                throw new BlueException("[INVALID] The search keyword cannot be empty.");
+            }
+            return new FindCommand(rest);
         default:
             throw new BlueException("[INVALID] Invalid command.");
         }

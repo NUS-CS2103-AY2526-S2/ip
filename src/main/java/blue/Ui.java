@@ -110,6 +110,19 @@ public class Ui {
     }
 
     /**
+     * Displays all matching tasks from a search.
+     *
+     * @param matchingTasks The TaskList containing matching tasks.
+     */
+    public void showMatchingTasks(TaskList matchingTasks) {
+        showMessage("Here are the matching tasks:");
+        int count = 1;
+        for (Task task : matchingTasks.getTasks()) {
+            System.out.println("          " + count++ + "." + task.toString());
+        }
+    }
+
+    /**
      * Closes the scanner and releases resources.
      */
     public void close() {
