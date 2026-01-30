@@ -1,7 +1,7 @@
 todo borrow book
 list
-deadline return book /by Sunday
-event project meeting /from Mon 2pm /to 4pm
+deadline return book /by 2026-02-02 1400
+event project meeting /from 2026-02-03 1400 /to 2026-02-03 1600
 list
 mark 1
 mark 2

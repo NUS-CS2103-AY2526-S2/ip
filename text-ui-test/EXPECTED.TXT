@@ -6,27 +6,27 @@
 [You]: [Blue]: Here are the tasks in your list:
           1.[T][ ] borrow book
 [You]: [Blue]: Got it. I've added this task:
-         [D][ ] return book (by: Sunday)
+         [D][ ] return book (by: 02 Feb 2026, 2:00PM)
         Now you have 2 tasks in the list.
 [You]: [Blue]: Got it. I've added this task:
-         [E][ ] project meeting (from: Mon 2pm to: 4pm)
+         [E][ ] project meeting (from: 03 Feb 2026, 2:00PM to: 03 Feb 2026, 4:00PM)
         Now you have 3 tasks in the list.
 [You]: [Blue]: Here are the tasks in your list:
           1.[T][ ] borrow book
-          2.[D][ ] return book (by: Sunday)
-          3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+          2.[D][ ] return book (by: 02 Feb 2026, 2:00PM)
+          3.[E][ ] project meeting (from: 03 Feb 2026, 2:00PM to: 03 Feb 2026, 4:00PM)
 [You]: [Blue]: Nice! I've marked this task as done:
          [T][X] borrow book
 [You]: [Blue]: Nice! I've marked this task as done:
-         [D][X] return book (by: Sunday)
+         [D][X] return book (by: 02 Feb 2026, 2:00PM)
 [You]: [Blue]: Here are the tasks in your list:
           1.[T][X] borrow book
-          2.[D][X] return book (by: Sunday)
-          3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+          2.[D][X] return book (by: 02 Feb 2026, 2:00PM)
+          3.[E][ ] project meeting (from: 03 Feb 2026, 2:00PM to: 03 Feb 2026, 4:00PM)
 [You]: [Blue]: OK, I've marked this task as not done yet:
          [T][ ] borrow book
 [You]: [Blue]: Here are the tasks in your list:
           1.[T][ ] borrow book
-          2.[D][X] return book (by: Sunday)
-          3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+          2.[D][X] return book (by: 02 Feb 2026, 2:00PM)
+          3.[E][ ] project meeting (from: 03 Feb 2026, 2:00PM to: 03 Feb 2026, 4:00PM)
 [You]: [Blue]: Bye. Hope to see u again soon!
