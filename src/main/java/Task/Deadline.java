@@ -3,20 +3,28 @@ package Task;
 import java.time.LocalDateTime;
 
 public class Deadline extends Task {
-    /** Constructs a Deadline task with a description and deadline.
+    private final String by;
+    private final LocalDateTime byDateTime;
+
+    /**
+     * Constructs a Deadline task with a description and deadline.
+     *
      * @param description The description of the task.
      * @param by The deadline for the task.
      */
     public Deadline(String description, String by) {
         super(description);
         this.by = by;
+        this.byDateTime = null;
     }
 
     public String getBy() {
         return by;
     }
 
-    /** Constructs a Deadline task with a description, deadline, and completion status.
+    /**
+     * Constructs a Deadline task with a description, deadline, and completion status.
+     *
      * @param description The description of the task.
      * @param by The deadline for the task.
      * @param isDone The completion status of the task.
@@ -24,11 +32,8 @@ public class Deadline extends Task {
     public Deadline(String description, String by, boolean isDone) {
         super(description, isDone);
         this.by = by;
-        byDateTime = LocalDateTime.parse(by);
+        this.byDateTime = LocalDateTime.parse(by);
     }
-
-    public String by;
-    public LocalDateTime byDateTime;
 
     @Override
     public String toString() {
@@ -37,6 +42,6 @@ public class Deadline extends Task {
 
     @Override
     public String toDataString() {
-        return "D | " + (isDone ? "1" : "0") + " | " + description + " | " + by;
+        return "D | " + (isDone() ? "1" : "0") + " | " + getDescription() + " | " + by;
     }
 }

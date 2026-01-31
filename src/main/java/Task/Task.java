@@ -1,10 +1,15 @@
 package Task;
+
 public abstract class Task {
-    public String description;
-    public boolean isDone;
+    private final String description;
+    private boolean isDone;
 
     public String getDescription() {
         return description;
+    }
+
+    public boolean isDone() {
+        return isDone;
     }
 
     /** Constructs a Task with a description.

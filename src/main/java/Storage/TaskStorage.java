@@ -1,4 +1,5 @@
 package Storage;
+
 import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -7,10 +8,10 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+import Task.Deadline;
 import Task.Event;
 import Task.Task;
 import Task.ToDo;
-import Task.Deadline;
 
 public class TaskStorage {
     public static final String FILE_PATH = "data/tasks.txt";
@@ -28,7 +29,8 @@ public class TaskStorage {
         writeTasksToFile(filePath, tasks);
     }
     
-    /** Loads tasks from the specified file.
+    /**
+     * Loads tasks from the specified file.
      * If the file does not exist, it creates a new file and returns an empty task list.
      *
      * @param filePath The path to the file from which to load tasks.
@@ -37,7 +39,7 @@ public class TaskStorage {
     public static ArrayList<Task> loadTasksFromFile(String filePath) {
         ArrayList<Task> loadedTasks = new ArrayList<>();
         File dataDir = new File("data");
-        dataDir.mkdirs(); 
+        dataDir.mkdirs();
         File file = new File(filePath);
         if (!file.exists()) {
             // Create the file if it does not exist
@@ -47,32 +49,30 @@ public class TaskStorage {
                 System.out.println("Error creating new file: " + e.getMessage());
             }
         }
-        try {
-            Scanner scanner = new Scanner(file);
+        try (Scanner scanner = new Scanner(file)) {
             while (scanner.hasNextLine()) {
                 String line = scanner.nextLine();
-                String[] parts = line.split("\\|"); 
+                String[] parts = line.split("\\|");
                 String taskType = parts[0].trim();
                 String isDone = parts[1].trim();
                 String taskDescription = parts[2].trim();
-                Task task = new ToDo(taskDescription, false); 
+                Task task = new ToDo(taskDescription, false);
                 switch (taskType) {
                     case "T":
-                    task = new ToDo(taskDescription, isDone.equals("1"));
-                    break;
+                        task = new ToDo(taskDescription, isDone.equals("1"));
+                        break;
                     case "D":
-                    String by = parts[3].trim();
-                    task = new Deadline(taskDescription, by, isDone.equals("1"));
-                    break;
+                        String by = parts[3].trim();
+                        task = new Deadline(taskDescription, by, isDone.equals("1"));
+                        break;
                     case "E":
-                    String from = parts[3].trim();
-                    String to = parts[4].trim();
-                    task = new Event(taskDescription, from, to, isDone.equals("1"));
-                    break;
-                }            
+                        String from = parts[3].trim();
+                        String to = parts[4].trim();
+                        task = new Event(taskDescription, from, to, isDone.equals("1"));
+                        break;
+                }
                 loadedTasks.add(task);
             }
-            scanner.close();
         } catch (FileNotFoundException e) {
             System.out.println("Error: File not found.");
         }
@@ -80,7 +80,8 @@ public class TaskStorage {
         return loadedTasks;
     }
     
-    /** Writes the given list of tasks to the specified file.
+    /**
+     * Writes the given list of tasks to the specified file.
      *
      * @param filePath The path to the file where tasks should be written.
      * @param tasks The list of Task objects to write to the file.
@@ -93,9 +94,9 @@ public class TaskStorage {
         }
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
             for (Task task : tasks) {
-                String dataString = task.toDataString(); 
+                String dataString = task.toDataString();
                 writer.write(dataString);
-                writer.newLine(); 
+                writer.newLine();
             }
         }
     }

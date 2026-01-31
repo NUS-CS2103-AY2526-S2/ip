@@ -1,6 +1,8 @@
 package Task;
+
 public class ToDo extends Task {
-    /** Constructs a ToDo task with a description.
+    /**
+     * Constructs a ToDo task with a description.
      *
      * @param task Description of the ToDo task.
      */
@@ -8,7 +10,8 @@ public class ToDo extends Task {
         super(task);
     }
 
-    /** Constructs a ToDo task with a description and completion status.
+    /**
+     * Constructs a ToDo task with a description and completion status.
      *
      * @param task Description of the ToDo task.
      * @param isDone Completion status of the ToDo task.
@@ -24,6 +27,6 @@ public class ToDo extends Task {
 
     @Override
     public String toDataString() {
-        return "T | " + (isDone ? "1" : "0") + " | " + this.description;
+        return "T | " + (isDone() ? "1" : "0") + " | " + getDescription();
     }
 }

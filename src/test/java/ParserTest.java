@@ -41,7 +41,7 @@ public class ParserTest {
             assertEquals(1, tasks.size());
             assertTrue(tasks.get(0) instanceof ToDo);
             assertEquals("Read book", tasks.get(0).getDescription());
-            assertFalse(tasks.get(0).isDone);
+            assertFalse(tasks.get(0).isDone());
         } catch (Exception e) {
             fail("Exception should not be thrown for valid todo command");
         } finally {
@@ -92,7 +92,7 @@ public class ParserTest {
             assertTrue(tasks.get(0) instanceof Deadline);
             assertEquals("Submit report", tasks.get(0).getDescription());
             assertEquals("2023-12-01", ((Deadline) tasks.get(0)).getBy());
-            assertFalse(tasks.get(0).isDone);
+            assertFalse(tasks.get(0).isDone());
         } catch (Exception e) {
             fail("Exception should not be thrown for valid deadline command");
         } finally {
@@ -142,9 +142,9 @@ public class ParserTest {
             assertEquals(1, tasks.size());
             assertTrue(tasks.get(0) instanceof Event);
             assertEquals("Team meeting", tasks.get(0).getDescription());
-            assertEquals("2023-11-15T10:00", ((Event) tasks.get(0)).from);
-            assertEquals("2023-11-15T12:00", ((Event) tasks.get(0)).to);
-            assertFalse(tasks.get(0).isDone);
+            assertEquals("2023-11-15T10:00", ((Event) tasks.get(0)).getFrom());
+            assertEquals("2023-11-15T12:00", ((Event) tasks.get(0)).getTo());
+            assertFalse(tasks.get(0).isDone());
         } catch (Exception e) {
             fail("Exception should not be thrown for valid event command");
         } finally {

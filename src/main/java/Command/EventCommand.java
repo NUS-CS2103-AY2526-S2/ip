@@ -1,4 +1,5 @@
 package Command;
+
 import java.io.IOException;
 import java.util.ArrayList;
 
@@ -8,7 +9,7 @@ import Task.Task;
 import Ui.Ui;
 
 /**
- * Command to add a deadline task.
+ * Command to add an event task.
  */
 public class EventCommand extends Command {
     private final String arguments;

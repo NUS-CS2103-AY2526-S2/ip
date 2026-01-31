@@ -1,8 +1,16 @@
 package Task;
+
 import java.time.LocalDateTime;
 
 public class Event extends Task {
-    /** Constructs an Event task with a description, start time, and end time.
+    private final String from;
+    private final String to;
+    private final LocalDateTime fromDateTime;
+    private final LocalDateTime toDateTime;
+
+    /**
+     * Constructs an Event task with a description, start time, and end time.
+     *
      * @param description The description of the event.
      * @param from The start time of the event.
      * @param to The end time of the event.
@@ -11,11 +19,13 @@ public class Event extends Task {
         super(description);
         this.from = from;
         this.to = to;
-        fromDateTime = LocalDateTime.parse(from);
-        toDateTime = LocalDateTime.parse(to);
+        this.fromDateTime = LocalDateTime.parse(from);
+        this.toDateTime = LocalDateTime.parse(to);
     }
 
-    /** Constructs an Event task with a description, start time, end time, and completion status.
+    /**
+     * Constructs an Event task with a description, start time, end time, and completion status.
+     *
      * @param description The description of the event.
      * @param from The start time of the event.
      * @param to The end time of the event.
@@ -25,14 +35,17 @@ public class Event extends Task {
         super(description, isDone);
         this.from = from;
         this.to = to;
-        fromDateTime = LocalDateTime.parse(from);
-        toDateTime = LocalDateTime.parse(to);
+        this.fromDateTime = LocalDateTime.parse(from);
+        this.toDateTime = LocalDateTime.parse(to);
     }
 
-    public String from;
-    public String to;
-    public LocalDateTime fromDateTime;
-    public LocalDateTime toDateTime;
+    public String getFrom() {
+        return from;
+    }
+
+    public String getTo() {
+        return to;
+    }
 
     @Override 
     public String toString() {
@@ -41,6 +54,6 @@ public class Event extends Task {
 
     @Override
     public String toDataString() {
-        return "E | " + (isDone ? "1" : "0") + " | " + description + " | " + from + " | " + to;
+        return "E | " + (isDone() ? "1" : "0") + " | " + getDescription() + " | " + from + " | " + to;
     }
 }

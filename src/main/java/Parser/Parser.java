@@ -1,10 +1,11 @@
 package Parser;
+
 import Command.Command;
 import Command.DeadlineCommand;
 import Command.DeleteCommand;
-import Command.JarvisException;
 import Command.EventCommand;
 import Command.ExitCommand;
+import Command.JarvisException;
 import Command.ListCommand;
 import Command.MarkCommand;
 import Command.TodoCommand;
@@ -29,24 +30,24 @@ public class Parser {
         String arguments = parts.length > 1 ? parts[1].trim() : "";
 
         switch (commandWord) {
-        case "todo":
-            return new TodoCommand(arguments);
-        case "deadline":
-            return new DeadlineCommand(arguments);
-        case "event":
-            return new EventCommand(arguments);
-        case "list":
-            return new ListCommand();
-        case "mark":
-            return new MarkCommand(arguments);
-        case "unmark":
-            return new UnmarkCommand(arguments);
-        case "delete":
-            return new DeleteCommand(arguments);
-        case "bye":
-            return new ExitCommand();
-        default:
-            throw new JarvisException("Invalid command");
+            case "todo":
+                return new TodoCommand(arguments);
+            case "deadline":
+                return new DeadlineCommand(arguments);
+            case "event":
+                return new EventCommand(arguments);
+            case "list":
+                return new ListCommand();
+            case "mark":
+                return new MarkCommand(arguments);
+            case "unmark":
+                return new UnmarkCommand(arguments);
+            case "delete":
+                return new DeleteCommand(arguments);
+            case "bye":
+                return new ExitCommand();
+            default:
+                throw new JarvisException("Invalid command");
         }
     }
 }
