@@ -30,13 +30,15 @@ public class TaskStorage {
     
     public static ArrayList<Task> loadTasksFromFile(String filePath) {
         ArrayList<Task> loadedTasks = new ArrayList<>();
+        File dataDir = new File("data");
+        dataDir.mkdirs(); 
         File file = new File(filePath);
         if (!file.exists()) {
+            // Create the file if it does not exist
             try {
-                file.getParentFile().mkdirs(); 
-                file.createNewFile(); 
+                file.createNewFile();
             } catch (IOException e) {
-                System.out.println("Error creating file: " + e.getMessage());
+                System.out.println("Error creating new file: " + e.getMessage());
             }
         }
         try {

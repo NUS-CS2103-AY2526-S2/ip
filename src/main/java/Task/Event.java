@@ -2,16 +2,16 @@ package Task;
 import java.time.LocalDateTime;
 
 public class Event extends Task {
-    public Event(String task, String from, String to) {
-        super(task);
+    public Event(String description, String from, String to) {
+        super(description);
         this.from = from;
         this.to = to;
         fromDateTime = LocalDateTime.parse(from);
         toDateTime = LocalDateTime.parse(to);
     }
 
-    public Event(String task, String from, String to, boolean isDone) {
-        super(task, isDone);
+    public Event(String description, String from, String to, boolean isDone) {
+        super(description, isDone);
         this.from = from;
         this.to = to;
         fromDateTime = LocalDateTime.parse(from);
@@ -30,6 +30,6 @@ public class Event extends Task {
 
     @Override
     public String toDataString() {
-        return "E | " + (isDone ? "1" : "0") + " | " + task + " | " + from + " | " + to;
+        return "E | " + (isDone ? "1" : "0") + " | " + description + " | " + from + " | " + to;
     }
 }

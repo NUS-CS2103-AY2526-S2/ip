@@ -15,6 +15,6 @@ public class ToDo extends Task {
 
     @Override
     public String toDataString() {
-        return "T | " + (isDone ? "1" : "0") + " | " + this.task;
+        return "T | " + (isDone ? "1" : "0") + " | " + this.description;
     }
 }

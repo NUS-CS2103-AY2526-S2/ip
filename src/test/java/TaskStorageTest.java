@@ -1,4 +1,17 @@
-import java.beans.Transient;
+package test.java;
+
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;  
+
+import java.io.File;
+import java.io.IOException;
+import java.util.ArrayList;
+
+import Storage.TaskStorage;
+import Task.Deadline;
+import Task.Event;
+import Task.Task;
+import Task.ToDo;
 
 public class TaskStorageTest {
     @Test 
@@ -6,8 +19,8 @@ public class TaskStorageTest {
         String testFilePath = "test_tasks.txt";
         ArrayList<Task> tasksToStore = new ArrayList<>();
         tasksToStore.add(new ToDo("Test ToDo", false));
-        tasksToStore.add(new Deadline("Test Deadline", "2024-12-31", true));
-        tasksToStore.add(new Event("Test Event", "2024-11-01", "2024-11-02", false));
+        tasksToStore.add(new Deadline("Test Deadline", "2023-11-10T10:00", true));
+        tasksToStore.add(new Event("Test Event", "2023-11-15T00:00", "2023-11-15T10:00", false));
         
         try {
             // Store tasks
@@ -35,11 +48,7 @@ public class TaskStorageTest {
     @Test
     public void testLoadFromNonExistentFile() {
         String nonExistentFilePath = "non_existent_file.txt";
-        try {
-            ArrayList<Task> tasks = TaskStorage.loadTasksFromFile(nonExistentFilePath);
-            assertTrue(tasks.isEmpty(), "Expected empty task list for non-existent file");
-        } catch (IOException e) {
-            fail("IOException occurred: " + e.getMessage());
-        }
+        ArrayList<Task> tasks = TaskStorage.loadTasksFromFile(nonExistentFilePath);
+        assertTrue(tasks.isEmpty(), "Expected empty task list for non-existent file");
     }   
 }

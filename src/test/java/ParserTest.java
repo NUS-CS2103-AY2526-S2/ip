@@ -1,71 +1,179 @@
+package test.java;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.fail;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+
+import Command.Command;
+import Command.DeadlineCommand;
+import Command.EventCommand;
+import Command.JarvisException;
+import Command.TodoCommand;
+import Parser.Parser;
+import Storage.TaskStorage;
+import Task.Deadline;
+import Task.Event;
+import Task.Task;
+import Task.ToDo;
+import Ui.Ui;
 
 public class ParserTest {
     @Test
     public void todoCreationTest_success() {
+        Path tempFile = null;
         try {
-            Task todo = Parser.parse("todo Read book");
-            assertEquals("Read book", todo.getDescription());
-            assertEquals(false, todo.isDone());
+            tempFile = Files.createTempFile("parser-test-todo", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("todo Read book");
+            assertTrue(command instanceof TodoCommand);
+
+            command.execute(tasks, ui, storage);
+
+            assertEquals(1, tasks.size());
+            assertTrue(tasks.get(0) instanceof ToDo);
+            assertEquals("Read book", tasks.get(0).getDescription());
+            assertFalse(tasks.get(0).isDone);
         } catch (Exception e) {
             fail("Exception should not be thrown for valid todo command");
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 
     @Test
     public void todoCreationTest_missingDescription() {
+        Path tempFile = null;
         try {
-            Parser.parse("todo ");
+            tempFile = Files.createTempFile("parser-test-todo-missing", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("todo ");
+            command.execute(tasks, ui, storage);
             fail("Exception should be thrown for missing description");
-        } catch (Exception e) {
+        } catch (JarvisException e) {
             assertEquals("The description of a todo cannot be empty.", e.getMessage());
+        } catch (Exception e) {
+            fail("Unexpected exception type: " + e.getMessage());
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 
     @Test
     public void deadlineCreationTest_success() {
+        Path tempFile = null;
         try {
-            Task deadline = Parser.parse("deadline Submit report /by 2023-12-01");
-            assertEquals("Submit report", deadline.getDescription());
-            assertEquals("2023-12-01", ((Deadline) deadline).getBy());
-            assertEquals(false, deadline.isDone());
+            tempFile = Files.createTempFile("parser-test-deadline", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("deadline Submit report /by 2023-12-01");
+            assertTrue(command instanceof DeadlineCommand);
+
+            command.execute(tasks, ui, storage);
+
+            assertEquals(1, tasks.size());
+            assertTrue(tasks.get(0) instanceof Deadline);
+            assertEquals("Submit report", tasks.get(0).getDescription());
+            assertEquals("2023-12-01", ((Deadline) tasks.get(0)).getBy());
+            assertFalse(tasks.get(0).isDone);
         } catch (Exception e) {
             fail("Exception should not be thrown for valid deadline command");
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 
     @Test
     public void deadlineCreationTest_missingBy() {
+        Path tempFile = null;
         try {
-            Parser.parse("deadline Submit report");
+            tempFile = Files.createTempFile("parser-test-deadline-missing", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("deadline Submit report");
+            command.execute(tasks, ui, storage);
             fail("Exception should be thrown for missing /by");
+        } catch (JarvisException e) {
+            assertEquals("Please specify a deadline using '/by'.", e.getMessage());
         } catch (Exception e) {
-            assertEquals("The deadline command must include a /by clause.", e.getMessage());
+            fail("Unexpected exception type: " + e.getMessage());
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 
     @Test
     public void eventCreationTest_success() {
+        Path tempFile = null;
         try {
-            Task event = Parser.parse("event Team meeting /at 2023-11-15 10:00");
-            assertEquals("Team meeting", event.getDescription());
-            assertEquals("2023-11-15 10:00", ((Event) event).getAt());
-            assertEquals(false, event.isDone());
+            tempFile = Files.createTempFile("parser-test-event", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("event Team meeting /from 2023-11-15T10:00 /to 2023-11-15T12:00");
+            assertTrue(command instanceof EventCommand);
+
+            command.execute(tasks, ui, storage);
+
+            assertEquals(1, tasks.size());
+            assertTrue(tasks.get(0) instanceof Event);
+            assertEquals("Team meeting", tasks.get(0).getDescription());
+            assertEquals("2023-11-15T10:00", ((Event) tasks.get(0)).from);
+            assertEquals("2023-11-15T12:00", ((Event) tasks.get(0)).to);
+            assertFalse(tasks.get(0).isDone);
         } catch (Exception e) {
             fail("Exception should not be thrown for valid event command");
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 
     @Test
-    public void eventCreationTest_missingAt() {
+    public void eventCreationTest_missingFromOrTo() {
+        Path tempFile = null;
         try {
-            Parser.parse("event Team meeting");
-            fail("Exception should be thrown for missing /at");
+            tempFile = Files.createTempFile("parser-test-event-missing", ".txt");
+            ArrayList<Task> tasks = new ArrayList<>();
+            Ui ui = new Ui();
+            TaskStorage storage = new TaskStorage(tempFile.toString());
+
+            Command command = Parser.parse("event Team meeting");
+            command.execute(tasks, ui, storage);
+            fail("Exception should be thrown for missing /from or /to");
+        } catch (JarvisException e) {
+            assertEquals("Please specify an event using '/from' and '/to'.", e.getMessage());
         } catch (Exception e) {
-            assertEquals("The event command must include a /at clause.", e.getMessage());
+            fail("Unexpected exception type: " + e.getMessage());
+        } finally {
+            if (tempFile != null) {
+                tempFile.toFile().delete();
+            }
         }
     }
 

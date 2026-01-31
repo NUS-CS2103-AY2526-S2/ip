@@ -3,13 +3,17 @@ package Task;
 import java.time.LocalDateTime;
 
 public class Deadline extends Task {
-    public Deadline(String task, String by) {
-        super(task);
+    public Deadline(String description, String by) {
+        super(description);
         this.by = by;
     }
 
-    public Deadline(String task, String by, boolean isDone) {
-        super(task, isDone);
+    public String getBy() {
+        return by;
+    }
+
+    public Deadline(String description, String by, boolean isDone) {
+        super(description, isDone);
         this.by = by;
         byDateTime = LocalDateTime.parse(by);
     }
@@ -24,6 +28,6 @@ public class Deadline extends Task {
 
     @Override
     public String toDataString() {
-        return "D | " + (isDone ? "1" : "0") + " | " + task + " | " + by;
+        return "D | " + (isDone ? "1" : "0") + " | " + description + " | " + by;
     }
 }

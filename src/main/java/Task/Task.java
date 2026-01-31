@@ -1,15 +1,19 @@
 package Task;
 public abstract class Task {
-    public String task;
+    public String description;
     public boolean isDone;
 
-    public Task(String task) {
-        this.task = task;
+    public String getDescription() {
+        return description;
+    }
+
+    public Task(String description) {
+        this.description = description;
         this.isDone = false;
     }
 
-    public Task(String task, boolean isDone) {
-        this.task = task;
+    public Task(String description, boolean isDone) {
+        this.description = description;
         this.isDone = isDone;
     }
 
@@ -23,7 +27,7 @@ public abstract class Task {
 
     @Override
     public String toString() {
-        return (isDone ? "[X] " : "[ ] ") + task;
+        return (isDone ? "[X] " : "[ ] ") + description;
     }
 
     public abstract String toDataString();
