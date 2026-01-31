@@ -11,6 +11,13 @@ import Command.TodoCommand;
 import Command.UnmarkCommand;
 
 public class Parser {
+    /**
+     * Parses the user input and returns the corresponding Command object.
+     *
+     * @param fullCommand The full user input command as a String.
+     * @return The Command object corresponding to the user input.
+     * @throws JarvisException If the command is invalid or cannot be parsed.
+     */
     public static Command parse(String fullCommand) throws JarvisException {
         if (fullCommand == null || fullCommand.trim().isEmpty()) {
             throw new JarvisException("Empty command.");

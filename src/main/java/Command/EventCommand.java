@@ -7,6 +7,9 @@ import Task.Event;
 import Task.Task;
 import Ui.Ui;
 
+/**
+ * Command to add a deadline task.
+ */
 public class EventCommand extends Command {
     private final String arguments;
 

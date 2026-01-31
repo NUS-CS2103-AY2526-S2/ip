@@ -1,9 +1,18 @@
 package Task;
 public class ToDo extends Task {
+    /** Constructs a ToDo task with a description.
+     *
+     * @param task Description of the ToDo task.
+     */
     public ToDo(String task) {
         super(task);
     }
 
+    /** Constructs a ToDo task with a description and completion status.
+     *
+     * @param task Description of the ToDo task.
+     * @param isDone Completion status of the ToDo task.
+     */
     public ToDo(String task, boolean isDone) {
         super(task, isDone);
     }

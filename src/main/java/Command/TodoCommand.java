@@ -7,6 +7,9 @@ import Task.Task;
 import Task.ToDo;
 import Ui.Ui;
 
+/**
+ * Command to add a todo task.
+ */
 public class TodoCommand extends Command {
     private final String description;
 

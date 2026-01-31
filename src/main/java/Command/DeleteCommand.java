@@ -6,6 +6,9 @@ import Storage.TaskStorage;
 import Task.Task;
 import Ui.Ui;
 
+/**
+ * Command to add a deadline task.
+ */
 public class DeleteCommand extends Command {
     private final String arguments;
 

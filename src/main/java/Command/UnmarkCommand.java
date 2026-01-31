@@ -6,6 +6,9 @@ import Storage.TaskStorage;
 import Task.Task;
 import Ui.Ui;
 
+/**
+ * Command to unmark a task as done.
+ */
 public class UnmarkCommand extends Command {
     private final String arguments;
 

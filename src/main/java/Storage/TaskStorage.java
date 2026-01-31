@@ -28,6 +28,12 @@ public class TaskStorage {
         writeTasksToFile(filePath, tasks);
     }
     
+    /** Loads tasks from the specified file.
+     * If the file does not exist, it creates a new file and returns an empty task list.
+     *
+     * @param filePath The path to the file from which to load tasks.
+     * @return An ArrayList of Task objects loaded from the file.
+     */
     public static ArrayList<Task> loadTasksFromFile(String filePath) {
         ArrayList<Task> loadedTasks = new ArrayList<>();
         File dataDir = new File("data");
@@ -74,6 +80,12 @@ public class TaskStorage {
         return loadedTasks;
     }
     
+    /** Writes the given list of tasks to the specified file.
+     *
+     * @param filePath The path to the file where tasks should be written.
+     * @param tasks The list of Task objects to write to the file.
+     * @throws IOException If an I/O error occurs.
+     */
     public static void writeTasksToFile(String filePath, ArrayList<Task> tasks) throws IOException {
         File file = new File(filePath);
         if (!file.exists()) {
