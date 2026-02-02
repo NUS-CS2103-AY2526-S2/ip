@@ -23,8 +23,6 @@ public class DefaultParser implements Parser {
      *
      * @param inp the raw user input string
      * @return the {@link Command} corresponding to the input
-     * @throws InsufficientArgumentException if required arguments are missing
-     * @throws UnknownCommandException if the command is not recognized
      */
     @Override
     public Command parse(String inp) {
@@ -54,7 +52,6 @@ public class DefaultParser implements Parser {
      *
      * @param inp the input split into words
      * @return the argument string (everything after the command keyword)
-     * @throws InsufficientArgumentException if no argument is provided
      */
     private String getArg(String[] inp) {
         if (inp.length < 2) {

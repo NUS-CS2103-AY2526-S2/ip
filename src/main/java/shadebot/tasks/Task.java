@@ -57,6 +57,13 @@ public abstract class Task implements Serializable {
         this.isDone = isDone;
     }
 
+    /**
+     * Checks whether this task contains the given keyword.
+     *
+     * @param keyword the keyword to search for
+     * @return {@code true} if the keyword is found in this task,
+     *         {@code false} otherwise
+     */
     public boolean containsKeyword(String keyword) {
         return this.task.contains(keyword);
     }
