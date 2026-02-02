@@ -3,6 +3,7 @@ package shadebot.tasks;
 import shadebot.storage.DefaultStorage;
 
 import java.util.ArrayList;
+import java.util.stream.Collectors;
 
 /**
  * Represents a collection of {@link Task} objects.
@@ -91,6 +92,13 @@ public class TaskList {
         }
         return list.toString();
     }
+
+    public ArrayList<Task> find(String criteria) {
+        return this.tasks.stream()
+                .filter((t) -> t.containsKeyword(criteria))
+                .collect(Collectors.toCollection(ArrayList::new));
+    }
+
     /**
      * Saves the current task list to persistent storage using {@link DefaultStorage}.
      */

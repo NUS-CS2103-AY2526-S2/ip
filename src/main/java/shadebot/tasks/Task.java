@@ -2,6 +2,7 @@ package shadebot.tasks;
 
 import java.io.Serial;
 import java.io.Serializable;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
@@ -54,6 +55,10 @@ public abstract class Task implements Serializable {
      */
     public void mark(boolean isDone) {
         this.isDone = isDone;
+    }
+
+    public boolean containsKeyword(String keyword) {
+        return this.task.contains(keyword);
     }
 
     /**
