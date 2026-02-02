@@ -2,6 +2,7 @@ package shadebot.parsers;
 
 import shadebot.commands.Command;
 import shadebot.commands.DeleteCommand;
+import shadebot.commands.FindCommand;
 import shadebot.commands.ListCommand;
 import shadebot.commands.MarkCommand;
 import shadebot.commands.TodoCommand;
