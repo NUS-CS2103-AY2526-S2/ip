@@ -1,7 +1,5 @@
 package shadebot.storage;
 
-import shadebot.tasks.Task;
-
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -10,6 +8,7 @@ import java.io.ObjectInputFilter;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.util.ArrayList;
+import shadebot.tasks.Task;
 
 /**
  * Default implementation of {@link Storage} using file-based serialization.

@@ -1,10 +1,9 @@
 package shadebot.parsers;
 
-import shadebot.commands.Command;
-import shadebot.exceptions.UnknownCommandException;
-
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import shadebot.commands.Command;
+import shadebot.exceptions.UnknownCommandException;
 
 /**
  * Represents a parser that converts user input strings into {@link Command} objects.

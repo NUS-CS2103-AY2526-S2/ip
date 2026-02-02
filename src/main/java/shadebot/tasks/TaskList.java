@@ -1,9 +1,8 @@
 package shadebot.tasks;
 
-import shadebot.storage.DefaultStorage;
-
 import java.util.ArrayList;
 import java.util.stream.Collectors;
+import shadebot.storage.DefaultStorage;
 
 /**
  * Represents a collection of {@link Task} objects.

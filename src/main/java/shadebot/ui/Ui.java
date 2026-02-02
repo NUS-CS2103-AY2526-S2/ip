@@ -1,9 +1,8 @@
 package shadebot.ui;
 
+import java.util.Scanner;
 import shadebot.parsers.DefaultParser;
 import shadebot.tasks.TaskList;
-
-import java.util.Scanner;
 
 /**
  * Handles user interaction for ShadeBot.
@@ -17,7 +16,7 @@ public class Ui {
     private static Ui UI;
 
     /** ASCII logo displayed when ShadeBot starts. */
-    private final static String logo = "   _____ _               _      \n" +
+    private static final String logo = "   _____ _               _      \n" +
             "  / ____| |             | |     \n" +
             " | (___ | |__   __ _  __| | ___ \n" +
             "  \\___ \\| '_ \\ / _` |/ _` |/ _ \\\n" +

@@ -1,8 +1,7 @@
 package shadebot.storage;
 
-import shadebot.tasks.Task;
-
 import java.util.ArrayList;
+import shadebot.tasks.Task;
 
 /**
  * Represents a storage mechanism for persisting and retrieving tasks.

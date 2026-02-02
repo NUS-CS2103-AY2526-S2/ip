@@ -82,5 +82,5 @@ public abstract class Task implements Serializable {
     @Override
     public boolean equals(Object o) {
         return this.toString().equals(o.toString());
-    };
+    }
 }

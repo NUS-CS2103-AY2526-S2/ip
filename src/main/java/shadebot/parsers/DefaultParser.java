@@ -48,6 +48,7 @@ public class DefaultParser implements Parser {
         }
         throw new UnknownCommandException("OOPS!!! I'm sorry, but I don't know what that means :-(");
     }
+
     /**
      * Extracts the argument portion of a command input.
      *
