@@ -31,6 +31,10 @@ public abstract class Task implements Serializable {
         this.isDone = isDone;
     }
 
+    public boolean containsKeyword(String keyword) {
+        return this.task.contains(keyword);
+    }
+
     @Override
     public String toString() {
         return String.format("[%s] %s", this.isDone ? "X" : " ", this.task);

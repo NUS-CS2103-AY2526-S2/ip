@@ -4,6 +4,7 @@ import shadebot.storage.DefaultStorage;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.stream.Collectors;
 
 public class TaskList {
     private final ArrayList<Task> tasks;
@@ -47,6 +48,12 @@ public class TaskList {
             i++;
         }
         return list.toString();
+    }
+
+    public ArrayList<Task> find(String criteria) {
+        return this.tasks.stream()
+                .filter((t) -> t.containsKeyword(criteria))
+                .collect(Collectors.toCollection(ArrayList::new));
     }
 
     private void save() {
