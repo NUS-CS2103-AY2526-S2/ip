@@ -1,6 +1,10 @@
 package shadebot.parsers;
 
-import shadebot.commands.*;
+import shadebot.commands.Command;
+import shadebot.commands.DeleteCommand;
+import shadebot.commands.ListCommand;
+import shadebot.commands.MarkCommand;
+import shadebot.commands.TodoCommand;
 import shadebot.exceptions.InsufficientArgumentException;
 import shadebot.exceptions.UnknownCommandException;
 

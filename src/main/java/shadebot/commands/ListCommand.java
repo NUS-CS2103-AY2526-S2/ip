@@ -1,9 +1,6 @@
 package shadebot.commands;
 
-import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-
-import java.util.ArrayList;
 
 /**
  * Represents a command that lists all tasks in the task list.

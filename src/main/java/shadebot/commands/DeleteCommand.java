@@ -1,9 +1,6 @@
 package shadebot.commands;
 
-import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-
-import java.util.ArrayList;
 
 /**
  * Represents a command that deletes a task from the task list.

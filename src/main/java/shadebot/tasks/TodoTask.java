@@ -16,7 +16,7 @@ public class TodoTask extends Task {
      * @param task the task description
      */
     public TodoTask(String task) {
-        super(task);
+        this(task, false);
     }
 
     /**

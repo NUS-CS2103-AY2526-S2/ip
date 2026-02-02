@@ -5,7 +5,6 @@ import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 
 import java.time.LocalDateTime;
-import java.util.ArrayList;
 
 /**
  * Represents a command that adds a deadline task to the task list.

@@ -2,9 +2,6 @@ package shadebot.commands;
 
 import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-import shadebot.tasks.TodoTask;
-
-import java.util.ArrayList;
 
 /**
  * Represents an abstract command that can be executed by ShadeBot.

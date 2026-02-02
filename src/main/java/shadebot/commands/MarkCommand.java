@@ -1,9 +1,6 @@
 package shadebot.commands;
 
-import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-
-import java.util.ArrayList;
 
 /**
  * Represents a command that marks or unmarks a task in the task list.

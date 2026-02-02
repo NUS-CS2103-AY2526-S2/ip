@@ -2,7 +2,6 @@ package shadebot.tasks;
 
 import shadebot.storage.DefaultStorage;
 
-import java.io.IOException;
 import java.util.ArrayList;
 
 /**

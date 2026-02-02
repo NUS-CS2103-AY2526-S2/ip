@@ -4,8 +4,6 @@ import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 import shadebot.tasks.TodoTask;
 
-import java.util.ArrayList;
-
 /**
  * Represents a command that adds a todo task to the task list.
  */
