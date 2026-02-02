@@ -1,9 +1,6 @@
 package shadebot.commands;
 
-import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-
-import java.util.ArrayList;
 
 public class DeleteCommand extends Command {
     public DeleteCommand(String args) {

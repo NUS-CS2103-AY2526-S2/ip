@@ -4,8 +4,6 @@ import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 import shadebot.tasks.TodoTask;
 
-import java.util.ArrayList;
-
 public class TodoCommand extends Command{
     public TodoCommand(String args) {
         super(args);

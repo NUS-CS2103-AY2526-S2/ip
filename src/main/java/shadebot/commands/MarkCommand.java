@@ -1,9 +1,6 @@
 package shadebot.commands;
 
-import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
-
-import java.util.ArrayList;
 
 public class MarkCommand extends Command {
     private final boolean isMark;

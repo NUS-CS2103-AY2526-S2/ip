@@ -1,12 +1,10 @@
 package shadebot.commands;
 
-import shadebot.parsers.Parser;
 import shadebot.tasks.EventTask;
 import shadebot.tasks.Task;
 import shadebot.tasks.TaskList;
 
 import java.time.LocalDateTime;
-import java.util.ArrayList;
 
 public class EventCommand extends Command {
     private final LocalDateTime from;
