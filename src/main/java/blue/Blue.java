@@ -27,6 +27,10 @@ public class Blue {
         }
     }
 
+    public Blue() {
+        this("./data/blue.txt");
+    }
+
     /**
      * Runs the main loop of the Blue application.
      * Continuously reads and executes commands until an exit command is received.
@@ -51,5 +55,12 @@ public class Blue {
 
     public static void main(String[] args) {
         new Blue("./data/blue.txt").run();
+    }
+
+    /**
+     * Generates a response for the user's chat message.
+     */
+    public String getResponse(String input) {
+        return "Blue heard: " + input;
     }
 }
