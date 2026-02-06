@@ -13,7 +13,6 @@ import org.junit.jupiter.api.Test;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Deadline;
 
 public class DeadlineCommandTest {
@@ -28,9 +27,8 @@ public class DeadlineCommandTest {
     public void execute_validDeadline_addsTask() throws BlueException {
         DeadlineCommand cmd = new DeadlineCommand("submit report", "2024-12-31 2359");
         TaskList tasks = new TaskList();
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        cmd.execute(tasks, ui, storage);
+        cmd.execute(tasks, storage);
         assertEquals(1, tasks.size());
         assertTrue(tasks.get(0) instanceof Deadline);
     }

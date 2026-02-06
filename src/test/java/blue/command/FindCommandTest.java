@@ -3,9 +3,7 @@ package blue.command;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import java.io.ByteArrayOutputStream;
 import java.io.IOException;
-import java.io.PrintStream;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 
@@ -14,7 +12,6 @@ import org.junit.jupiter.api.Test;
 
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Deadline;
 import blue.task.Todo;
 
@@ -33,16 +30,11 @@ public class FindCommandTest {
         tasks.add(new Todo("buy groceries"));
         tasks.add(new Deadline("return book", "2024-12-31 2359"));
         FindCommand cmd = new FindCommand("book");
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        ByteArrayOutputStream outContent = new ByteArrayOutputStream();
-        System.setOut(new PrintStream(outContent));
-        cmd.execute(tasks, ui, storage);
-        String output = outContent.toString();
-        assertTrue(output.contains("Here are the matching tasks:"));
-        assertTrue(output.contains("read book"));
-        assertFalse(output.contains("buy groceries"));
-        assertTrue(output.contains("return book"));
-        System.setOut(System.out);
+        String result = cmd.execute(tasks, storage);
+        assertTrue(result.contains("Here are the matching tasks:"));
+        assertTrue(result.contains("read book"));
+        assertFalse(result.contains("buy groceries"));
+        assertTrue(result.contains("return book"));
     }
 }

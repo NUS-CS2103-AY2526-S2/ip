@@ -12,7 +12,6 @@ import org.junit.jupiter.api.Test;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 
 public class TodoCommandTest {
     private static final String TEST_FILE_PATH = "./data/test.txt";
@@ -26,9 +25,8 @@ public class TodoCommandTest {
     public void execute_validDescription_addsTask() throws BlueException {
         TodoCommand cmd = new TodoCommand("read book");
         TaskList tasks = new TaskList();
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        cmd.execute(tasks, ui, storage);
+        cmd.execute(tasks, storage);
         assertEquals(1, tasks.size());
         assertEquals("read book", tasks.get(0).getDescription());
     }

@@ -12,7 +12,6 @@ import org.junit.jupiter.api.Test;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Todo;
 
 public class ListCommandTest {
@@ -29,9 +28,8 @@ public class ListCommandTest {
         tasks.add(new Todo("task 1"));
         tasks.add(new Todo("task 2"));
         ListCommand cmd = new ListCommand();
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        cmd.execute(tasks, ui, storage);
+        cmd.execute(tasks, storage);
         assertEquals(2, tasks.size());
     }
 }

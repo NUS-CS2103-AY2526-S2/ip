@@ -12,7 +12,6 @@ import org.junit.jupiter.api.Test;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Todo;
 
 public class MarkCommandTest {
@@ -28,9 +27,8 @@ public class MarkCommandTest {
         TaskList tasks = new TaskList();
         tasks.add(new Todo("test task"));
         MarkCommand cmd = new MarkCommand(0);
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        cmd.execute(tasks, ui, storage);
+        cmd.execute(tasks, storage);
         assertTrue(tasks.get(0).isDone());
     }
 }

@@ -13,7 +13,6 @@ import org.junit.jupiter.api.Test;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Event;
 
 public class EventCommandTest {
@@ -28,9 +27,8 @@ public class EventCommandTest {
     public void execute_validEvent_addsTask() throws BlueException {
         EventCommand cmd = new EventCommand("meeting", "2024-12-25 1400", "2024-12-25 1600");
         TaskList tasks = new TaskList();
-        Ui ui = new Ui();
         Storage storage = new Storage(TEST_FILE_PATH);
-        cmd.execute(tasks, ui, storage);
+        cmd.execute(tasks, storage);
         assertEquals(1, tasks.size());
         assertTrue(tasks.get(0) instanceof Event);
     }
