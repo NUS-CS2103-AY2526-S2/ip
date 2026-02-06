@@ -1,0 +1,9 @@
+[T][ ] read book
+[T][X] do 2105 Assignment
+[T][ ] 2105 Tutorial
+[T][ ] Callbridge update
+[D][X] finish callbridge (by: 6:00pm)
+[E][ ] dance (from: 2:00pm to: 6:00pm)
+[D][ ] 2103T Week 4 Notes (by: 10th Feb 2026)
+[E][ ] frisbee practice (from: 6pm to: 10pm)
+[ ] i'm dead 

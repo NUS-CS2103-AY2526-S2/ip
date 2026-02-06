@@ -1,0 +1,5 @@
+[T][ ] read book
+[T][ ] do 2105 Assignment
+[T][ ] 2105 Tutorial
+[T][ ] Callbridge update
+[D][X] finish callbridge (by: 6:00pm)

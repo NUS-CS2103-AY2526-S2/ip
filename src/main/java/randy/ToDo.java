@@ -1,0 +1,15 @@
+package randy;
+
+/**
+ * Basic task with no date attached.
+ */
+public class ToDo extends Task {
+    public ToDo(String desc) {
+        super(desc);
+    }
+
+    @Override
+    public String toString() {
+        return "[T]" + super.toString();
+    }
+}
