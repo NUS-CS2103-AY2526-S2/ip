@@ -3,14 +3,13 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Task;
 
 /**
  * Represents a command to mark a task as done.
  */
 public class MarkCommand extends Command {
-    private int index;
+    private final int index;
 
     /**
      * Creates a new MarkCommand to mark the task at the specified index as done.
@@ -22,10 +21,10 @@ public class MarkCommand extends Command {
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException {
+    public String execute(TaskList tasks, Storage storage) throws BlueException {
         Task task = tasks.get(index);
         task.mark();
-        ui.showTaskMarked(task);
         storage.save(tasks.getTasks());
+        return "Nice! I've marked this task as done:\n  " + task;
     }
 }

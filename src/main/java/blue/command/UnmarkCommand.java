@@ -3,14 +3,13 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Task;
 
 /**
  * Represents a command to mark a task as not done.
  */
 public class UnmarkCommand extends Command {
-    private int index;
+    private final int index;
 
     /**
      * Creates a new UnmarkCommand to mark the task at the specified index as not done.
@@ -22,10 +21,10 @@ public class UnmarkCommand extends Command {
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException {
+    public String execute(TaskList tasks, Storage storage) throws BlueException {
         Task task = tasks.get(index);
         task.unmark();
-        ui.showTaskUnmarked(task);
         storage.save(tasks.getTasks());
+        return "OK, I've marked this task as not done yet:\n  " + task;
     }
 }

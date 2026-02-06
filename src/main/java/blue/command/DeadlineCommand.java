@@ -3,15 +3,14 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Deadline;
 
 /**
  * Represents a command to add a deadline task to the task list.
  */
 public class DeadlineCommand extends Command {
-    private String description;
-    private String by;
+    private final String description;
+    private final String by;
 
     /**
      * Creates a new DeadlineCommand with the specified description and deadline.
@@ -25,10 +24,11 @@ public class DeadlineCommand extends Command {
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException {
+    public String execute(TaskList tasks, Storage storage) throws BlueException {
         Deadline deadline = new Deadline(description, by);
         tasks.add(deadline);
-        ui.showTaskAdded(deadline, tasks.size());
         storage.save(tasks.getTasks());
+        return "Got it. I've added this task:\n  " + deadline
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 }

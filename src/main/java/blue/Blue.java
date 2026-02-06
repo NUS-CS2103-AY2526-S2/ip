@@ -4,12 +4,11 @@ import blue.command.Command;
 
 /**
  * Represents the main Blue task management application.
- * Blue manages tasks through a command-line interface.
+ * Blue manages tasks through a graphical user interface.
  */
 public class Blue {
     private TaskList tasks;
     private Storage storage;
-    private Ui ui;
 
     /**
      * Creates a new Blue application with the specified file path for data storage.
@@ -17,39 +16,51 @@ public class Blue {
      * @param filePath The path to the file where tasks will be saved and loaded from.
      */
     public Blue(String filePath) {
-        ui = new Ui();
         storage = new Storage(filePath);
         try {
             tasks = new TaskList(storage.load());
         } catch (BlueException e) {
-            ui.showMessage(e.getMessage());
             tasks = new TaskList();
         }
     }
 
-    /**
-     * Runs the main loop of the Blue application.
-     * Continuously reads and executes commands until an exit command is received.
-     */
-    private void run() {
-        ui.showWelcome();
-        boolean isExit = false;
-        while (!isExit) {
-            try {
-                String fullCommand = ui.readCommand();
-                Command c = Parser.parse(fullCommand);
-                c.execute(tasks, ui, storage);
-                isExit = c.isExit();
-            } catch (BlueException e) {
-                ui.showMessage(e.getMessage());
-            } catch (Exception e) {
-                ui.showMessage("[ERROR] Something went wrong.");
-            }
-        }
-        ui.close();
+    public Blue() {
+        this("./data/blue.txt");
     }
 
-    public static void main(String[] args) {
-        new Blue("./data/blue.txt").run();
+    /**
+     * Returns the menu/welcome message with available commands.
+     *
+     * @return The menu string with list of commands.
+     */
+    public String getMenu() {
+        return "Hello! I'm Blue\nWhat can I do for u?\n\n"
+                + "Available commands:\n"
+                + "  - list\n"
+                + "  - todo <description>\n"
+                + "  - deadline <description> /by <yyyy-MM-dd HHmm>\n"
+                + "  - event <description> /from <yyyy-MM-dd HHmm> /to <yyyy-MM-dd HHmm>\n"
+                + "  - mark <task number>\n"
+                + "  - unmark <task number>\n"
+                + "  - delete <task number>\n"
+                + "  - find <keyword>\n"
+                + "  - bye";
+    }
+
+    /**
+     * Generates a response for the user's chat message.
+     *
+     * @param fullCommand The full command string from the user.
+     * @return The response string to display to the user.
+     */
+    public String getResponse(String fullCommand) {
+        try {
+            Command c = Parser.parse(fullCommand);
+            return c.execute(tasks, storage);
+        } catch (BlueException e) {
+            return e.getMessage();
+        } catch (Exception e) {
+            return "[ERROR] Something went wrong.";
+        }
     }
 }
