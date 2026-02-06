@@ -22,7 +22,7 @@ public class Main extends Application {
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);
             stage.setScene(scene);
-            fxmlLoader.<MainWindow>getController().setBlue(blue);  // inject the Blue instance
+            fxmlLoader.<MainWindow>getController().setBlue(blue);
             stage.show();
         } catch (IOException e) {
             e.printStackTrace();

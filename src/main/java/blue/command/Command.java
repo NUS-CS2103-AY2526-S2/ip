@@ -18,7 +18,6 @@ public abstract class Command {
      * @throws BlueException If an error occurs during command execution.
      */
     public abstract String execute(TaskList tasks, Storage storage) throws BlueException;
-    
     /**
      * Returns whether this command causes the application to exit.
      *

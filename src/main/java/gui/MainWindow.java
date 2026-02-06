@@ -55,7 +55,6 @@ public class MainWindow extends AnchorPane {
                 DialogBox.getBlueDialog(response, blueImage)
         );
         userInput.clear();
-        
         // Check if user entered bye command to close the window
         if (input.trim().equalsIgnoreCase("bye")) {
             // Close the window after a short delay to show the goodbye message
