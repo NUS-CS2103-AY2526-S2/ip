@@ -3,16 +3,15 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Event;
 
 /**
  * Represents a command to add an event task to the task list.
  */
 public class EventCommand extends Command {
-    private String description;
-    private String from;
-    private String to;
+    private final String description;
+    private final String from;
+    private final String to;
 
     /**
      * Creates a new EventCommand with the specified description, start time, and end time.
@@ -28,10 +27,11 @@ public class EventCommand extends Command {
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException {
+    public String execute(TaskList tasks, Storage storage) throws BlueException {
         Event event = new Event(description, from, to);
         tasks.add(event);
-        ui.showTaskAdded(event, tasks.size());
         storage.save(tasks.getTasks());
+        return "Got it. I've added this task:\n  " + event
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 }

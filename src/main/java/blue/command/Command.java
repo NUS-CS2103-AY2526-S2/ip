@@ -3,7 +3,6 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 
 /**
  * Represents an executable command in the Blue application.
@@ -11,14 +10,15 @@ import blue.Ui;
  */
 public abstract class Command {
     /**
-     * Executes the command with the given task list, UI, and storage.
+     * Executes the command with the given task list and storage.
      *
      * @param tasks The task list to operate on.
-     * @param ui The UI to display messages.
      * @param storage The storage to save tasks.
+     * @return The response message string.
      * @throws BlueException If an error occurs during command execution.
      */
-    public abstract void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException;
+    public abstract String execute(TaskList tasks, Storage storage) throws BlueException;
+    
     /**
      * Returns whether this command causes the application to exit.
      *

@@ -2,21 +2,26 @@ package blue.command;
 
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
+import blue.task.Task;
 
 /**
  * Find command
  */
 public class FindCommand extends Command {
-    private String keyword;
+    private final String keyword;
 
     public FindCommand(String keyword) {
         this.keyword = keyword;
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) {
+    public String execute(TaskList tasks, Storage storage) {
         TaskList matchingTasks = tasks.find(keyword);
-        ui.showMatchingTasks(matchingTasks);
+        StringBuilder sb = new StringBuilder("Here are the matching tasks:");
+        int count = 1;
+        for (Task task : matchingTasks.getTasks()) {
+            sb.append("\n  ").append(count++).append(". ").append(task.toString());
+        }
+        return sb.toString();
     }
 }

@@ -3,14 +3,13 @@ package blue.command;
 import blue.BlueException;
 import blue.Storage;
 import blue.TaskList;
-import blue.Ui;
 import blue.task.Task;
 
 /**
  * Represents a command to delete a task from the task list.
  */
 public class DeleteCommand extends Command {
-    private int index;
+    private final int index;
 
     /**
      * Creates a new DeleteCommand to delete the task at the specified index.
@@ -22,9 +21,10 @@ public class DeleteCommand extends Command {
     }
 
     @Override
-    public void execute(TaskList tasks, Ui ui, Storage storage) throws BlueException {
+    public String execute(TaskList tasks, Storage storage) throws BlueException {
         Task removed = tasks.remove(index);
-        ui.showTaskDeleted(removed, tasks.size());
         storage.save(tasks.getTasks());
+        return "Noted. I've removed this task:\n  " + removed
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 }
