@@ -1,5 +1,6 @@
 package shadebot;
 
+import shadebot.parsers.DefaultParser;
 import shadebot.storage.DefaultStorage;
 import shadebot.tasks.TaskList;
 import shadebot.ui.Ui;
@@ -11,7 +12,27 @@ import shadebot.ui.Ui;
  * starts the {@link Ui} for user interaction.
  */
 public class Shade {
-    public static void main(String[] args) {
-        Ui.getInstance().run(new TaskList(DefaultStorage.getInstance().load()));
+    private TaskList tasks;
+    private boolean isExit;
+
+    /**
+     * Initialises ui and storage variables when chatbot starts.
+     */
+    public Shade() {
+        this.tasks = new TaskList(DefaultStorage.getInstance().load());
+        this.isExit = false;
+    }
+
+    public String getResponse(String inp) {
+        this.isExit = inp.equals("exit");
+        try {
+            return new DefaultParser().parse(inp.strip()).execute(tasks);
+        } catch (Exception e) {
+            return e.getMessage();
+        }
+    }
+
+    public boolean isExit() {
+        return this.isExit;
     }
 }
