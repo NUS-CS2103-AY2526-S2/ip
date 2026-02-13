@@ -17,6 +17,7 @@ public class TodoCommand extends Command {
      * @param description The description of the todo task.
      */
     public TodoCommand(String description) {
+        assert description != null && !description.isEmpty() : "description should not be null or empty";
         this.description = description;
     }
 

@@ -34,10 +34,12 @@ public class TaskList {
      * @param task The task to add.
      */
     public void add(Task task) {
+        assert task != null : "task should not be null";
         tasks.add(task);
     }
 
     public Task get(int index) {
+        assert index >= 0 && index < tasks.size() : "index should be within valid range";
         return tasks.get(index);
     }
 
@@ -48,6 +50,7 @@ public class TaskList {
      * @return The removed task.
      */
     public Task remove(int index) {
+        assert index >= 0 && index < tasks.size() : "index should be within valid range";
         return tasks.remove(index);
     }
 
@@ -66,6 +69,7 @@ public class TaskList {
      * @return a new TaskList containing all matching tasks
      */
     public TaskList find(String keyword) {
+        assert keyword != null : "keyword should not be null";
         ArrayList<Task> matchingTasks = tasks.stream()
                 .filter(task -> task.getDescription().contains(keyword))
                 .collect(Collectors.toCollection(ArrayList::new));
