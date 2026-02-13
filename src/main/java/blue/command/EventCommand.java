@@ -21,6 +21,9 @@ public class EventCommand extends Command {
      * @param to The end date and time in yyyy-MM-dd HHmm format.
      */
     public EventCommand(String description, String from, String to) {
+        assert description != null && !description.isEmpty() : "description should not be null or empty";
+        assert from != null && !from.isEmpty() : "from should not be null or empty";
+        assert to != null && !to.isEmpty() : "to should not be null or empty";
         this.description = description;
         this.from = from;
         this.to = to;

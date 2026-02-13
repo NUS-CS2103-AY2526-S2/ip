@@ -17,6 +17,7 @@ public class MarkCommand extends Command {
      * @param index The index of the task to mark (0-based).
      */
     public MarkCommand(int index) {
+        assert index >= 0 : "index should be non-negative";
         this.index = index;
     }
 

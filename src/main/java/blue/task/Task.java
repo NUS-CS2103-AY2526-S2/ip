@@ -15,6 +15,7 @@ public abstract class Task {
      * @param desc The description of the task.
      */
     public Task(String desc) {
+        assert desc != null && !desc.isEmpty() : "description should not be null or empty";
         this.desc = desc;
         this.isDone = false;
     }

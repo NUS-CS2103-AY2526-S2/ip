@@ -16,6 +16,7 @@ public class Blue {
      * @param filePath The path to the file where tasks will be saved and loaded from.
      */
     public Blue(String filePath) {
+        assert filePath != null && !filePath.isEmpty() : "filePath should not be null or empty";
         storage = new Storage(filePath);
         try {
             tasks = new TaskList(storage.load());
@@ -54,6 +55,7 @@ public class Blue {
      * @return The response string to display to the user.
      */
     public String getResponse(String fullCommand) {
+        assert fullCommand != null : "fullCommand should not be null";
         try {
             Command c = Parser.parse(fullCommand);
             return c.execute(tasks, storage);

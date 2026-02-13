@@ -17,6 +17,7 @@ public class UnmarkCommand extends Command {
      * @param index The index of the task to unmark (0-based).
      */
     public UnmarkCommand(int index) {
+        assert index >= 0 : "index should be non-negative";
         this.index = index;
     }
 
