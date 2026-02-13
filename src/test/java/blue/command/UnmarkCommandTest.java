@@ -28,9 +28,28 @@ public class UnmarkCommandTest {
         Todo task = new Todo("test task");
         task.mark();
         tasks.add(task);
-        UnmarkCommand cmd = new UnmarkCommand(0);
+        UnmarkCommand cmd = new UnmarkCommand(new int[]{0});
         Storage storage = new Storage(TEST_FILE_PATH);
         cmd.execute(tasks, storage);
         assertFalse(tasks.get(0).isDone());
+    }
+
+    @Test
+    public void execute_multipleIndices_unmarksAllTasks() throws BlueException {
+        TaskList tasks = new TaskList();
+        Todo task1 = new Todo("test task 1");
+        Todo task2 = new Todo("test task 2");
+        Todo task3 = new Todo("test task 3");
+        task1.mark();
+        task2.mark();
+        task3.mark();
+        tasks.add(task1);
+        tasks.add(task2);
+        tasks.add(task3);
+        UnmarkCommand cmd = new UnmarkCommand(new int[]{0, 2});
+        Storage storage = new Storage(TEST_FILE_PATH);
+        cmd.execute(tasks, storage);
+        assertFalse(tasks.get(0).isDone());
+        assertFalse(tasks.get(2).isDone());
     }
 }

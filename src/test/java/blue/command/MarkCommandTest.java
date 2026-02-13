@@ -26,9 +26,22 @@ public class MarkCommandTest {
     public void execute_validIndex_marksTask() throws BlueException {
         TaskList tasks = new TaskList();
         tasks.add(new Todo("test task"));
-        MarkCommand cmd = new MarkCommand(0);
+        MarkCommand cmd = new MarkCommand(new int[]{0});
         Storage storage = new Storage(TEST_FILE_PATH);
         cmd.execute(tasks, storage);
         assertTrue(tasks.get(0).isDone());
+    }
+
+    @Test
+    public void execute_multipleIndices_marksAllTasks() throws BlueException {
+        TaskList tasks = new TaskList();
+        tasks.add(new Todo("test task 1"));
+        tasks.add(new Todo("test task 2"));
+        tasks.add(new Todo("test task 3"));
+        MarkCommand cmd = new MarkCommand(new int[]{0, 2});
+        Storage storage = new Storage(TEST_FILE_PATH);
+        cmd.execute(tasks, storage);
+        assertTrue(tasks.get(0).isDone());
+        assertTrue(tasks.get(2).isDone());
     }
 }
