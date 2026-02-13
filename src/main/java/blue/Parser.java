@@ -47,17 +47,17 @@ public class Parser {
             if (rest.isEmpty()) {
                 throw new BlueException("[INVALID] Task number cannot be empty.");
             }
-            return new MarkCommand(Integer.parseInt(rest) - 1);
+            return new MarkCommand(parseIndices(rest));
         case "unmark":
             if (rest.isEmpty()) {
                 throw new BlueException("[INVALID] Task number cannot be empty.");
             }
-            return new UnmarkCommand(Integer.parseInt(rest) - 1);
+            return new UnmarkCommand(parseIndices(rest));
         case "delete":
             if (rest.isEmpty()) {
                 throw new BlueException("[INVALID] Task number cannot be empty.");
             }
-            return new DeleteCommand(Integer.parseInt(rest) - 1);
+            return new DeleteCommand(parseIndices(rest));
         case "todo":
             if (rest.isEmpty()) {
                 throw new BlueException("[INVALID] The description of a todo cannot be empty.");
@@ -87,6 +87,27 @@ public class Parser {
      */
     public static String[] parseCommand(String input) {
         return input.split(" ", 2);
+    }
+
+    /**
+     * Parses indexes from a space-separated string of numbers.
+     *
+     * @param indexes The space-separated indexes string (1-based).
+     * @return An array of 0-based indexes.
+     * @throws BlueException If any index is not a valid number.
+     */
+    public static int[] parseIndices(String indexes) throws BlueException {
+        assert indexes != null && !indexes.isEmpty() : "indexes should not be null or empty";
+        String[] parts = indexes.trim().split("\\s+");
+        int[] result = new int[parts.length];
+        for (int i = 0; i < parts.length; i++) {
+            try {
+                result[i] = Integer.parseInt(parts[i]) - 1;
+            } catch (NumberFormatException e) {
+                throw new BlueException("[INVALID] '" + parts[i] + "' is not a valid task number.");
+            }
+        }
+        return result;
     }
 
     /**
