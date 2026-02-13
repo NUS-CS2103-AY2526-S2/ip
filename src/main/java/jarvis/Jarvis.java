@@ -1,14 +1,14 @@
-package Jarvis;
+package jarvis;
 
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Command.Command;
-import Command.JarvisException;
-import Parser.Parser;
-import Storage.TaskStorage;
-import Task.Task;
-import Ui.Ui;
+import jarvis.command.Command;
+import jarvis.command.JarvisException;
+import jarvis.parser.Parser;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Task;
+import jarvis.ui.Ui;
 
 public class Jarvis {
 

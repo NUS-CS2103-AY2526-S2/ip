@@ -1,29 +1,29 @@
-package Command;
+package jarvis.command;
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Task;
-import Ui.Ui;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Task;
+import jarvis.ui.Ui;
 
 /**
- * Command to unmark a task as done.
+ * Command to add a deadline task.
  */
-public class UnmarkCommand extends Command {
+public class DeleteCommand extends Command {
     private final String arguments;
 
-    public UnmarkCommand(String arguments) {
+    public DeleteCommand(String arguments) {
         this.arguments = arguments;
     }
 
     @Override
     public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
-        int index = parseIndex(arguments, "Please specify the task number to unmark.");
+        int index = parseIndex(arguments, "Please specify the task number to delete.");
         if (index >= tasks.size()) {
             throw new JarvisException("Invalid task number.");
         }
-        tasks.get(index).markAsNotDone();
-        ui.showMessage("Task marked as not done.");
+        Task removedTask = tasks.remove(index);
+        ui.showMessage("Deleted task: " + removedTask);
         save(tasks, storage);
     }
 

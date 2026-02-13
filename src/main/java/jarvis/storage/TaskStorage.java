@@ -1,4 +1,4 @@
-package Storage;
+package jarvis.storage;
 
 import java.io.BufferedWriter;
 import java.io.File;
@@ -8,10 +8,10 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import Task.Deadline;
-import Task.Event;
-import Task.Task;
-import Task.ToDo;
+import jarvis.task.Deadline;
+import jarvis.task.Event;
+import jarvis.task.Task;
+import jarvis.task.ToDo;
 
 public class TaskStorage {
     public static final String FILE_PATH = "data/tasks.txt";

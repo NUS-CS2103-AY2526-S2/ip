@@ -28,7 +28,7 @@ test {
 }
 
 application {
-    mainClass.set("seedu.jarvis.Jarvis")
+    mainClass.set("jarvis.Jarvis")
 }
 
 shadowJar {

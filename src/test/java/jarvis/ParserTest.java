@@ -1,4 +1,4 @@
-package test.java;
+package jarvis;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -10,18 +10,18 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 
-import Command.Command;
-import Command.DeadlineCommand;
-import Command.EventCommand;
-import Command.JarvisException;
-import Command.TodoCommand;
-import Parser.Parser;
-import Storage.TaskStorage;
-import Task.Deadline;
-import Task.Event;
-import Task.Task;
-import Task.ToDo;
-import Ui.Ui;
+import jarvis.command.Command;
+import jarvis.command.DeadlineCommand;
+import jarvis.command.EventCommand;
+import jarvis.command.JarvisException;
+import jarvis.command.TodoCommand;
+import jarvis.parser.Parser;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Deadline;
+import jarvis.task.Event;
+import jarvis.task.Task;
+import jarvis.task.ToDo;
+import jarvis.ui.Ui;
 
 public class ParserTest {
     @Test

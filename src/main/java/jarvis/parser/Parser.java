@@ -1,15 +1,15 @@
-package Parser;
+package jarvis.parser;
 
-import Command.Command;
-import Command.DeadlineCommand;
-import Command.DeleteCommand;
-import Command.EventCommand;
-import Command.ExitCommand;
-import Command.JarvisException;
-import Command.ListCommand;
-import Command.MarkCommand;
-import Command.TodoCommand;
-import Command.UnmarkCommand;
+import jarvis.command.Command;
+import jarvis.command.DeadlineCommand;
+import jarvis.command.DeleteCommand;
+import jarvis.command.EventCommand;
+import jarvis.command.ExitCommand;
+import jarvis.command.JarvisException;
+import jarvis.command.ListCommand;
+import jarvis.command.MarkCommand;
+import jarvis.command.TodoCommand;
+import jarvis.command.UnmarkCommand;
 
 public class Parser {
     /**

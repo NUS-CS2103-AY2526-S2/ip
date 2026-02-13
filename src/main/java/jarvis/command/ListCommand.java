@@ -1,9 +1,9 @@
-package Command;
+package jarvis.command;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Task;
-import Ui.Ui;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Task;
+import jarvis.ui.Ui;
 
 /**
  * Command to list all tasks.

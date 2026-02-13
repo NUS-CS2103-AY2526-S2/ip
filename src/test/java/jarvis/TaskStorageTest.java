@@ -1,4 +1,4 @@
-package test.java;
+package jarvis;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;  
@@ -7,11 +7,11 @@ import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Deadline;
-import Task.Event;
-import Task.Task;
-import Task.ToDo;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Deadline;
+import jarvis.task.Event;
+import jarvis.task.Task;
+import jarvis.task.ToDo;
 
 public class TaskStorageTest {
     @Test 
@@ -50,5 +50,10 @@ public class TaskStorageTest {
         String nonExistentFilePath = "non_existent_file.txt";
         ArrayList<Task> tasks = TaskStorage.loadTasksFromFile(nonExistentFilePath);
         assertTrue(tasks.isEmpty(), "Expected empty task list for non-existent file");
+        // Clean up created file
+        File testFile = new File(nonExistentFilePath);
+        if (testFile.exists()) {
+            testFile.delete();
+        }
     }   
 }

@@ -1,12 +1,12 @@
-package Command;
+package jarvis.command;
 
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Task;
-import Task.ToDo;
-import Ui.Ui;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Task;
+import jarvis.task.ToDo;
+import jarvis.ui.Ui;
 
 /**
  * Command to add a todo task.

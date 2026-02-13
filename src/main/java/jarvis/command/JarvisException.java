@@ -1,4 +1,4 @@
-package Command;
+package jarvis.command;
 
 /**
  * Exception class for Jarvis application.

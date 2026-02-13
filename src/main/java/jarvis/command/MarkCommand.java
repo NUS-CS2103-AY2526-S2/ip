@@ -1,10 +1,10 @@
-package Command;
+package jarvis.command;
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Task;
-import Ui.Ui;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Task;
+import jarvis.ui.Ui;
 
 /**
  * Command to mark a task as done.

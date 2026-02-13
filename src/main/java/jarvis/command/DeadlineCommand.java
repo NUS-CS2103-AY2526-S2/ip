@@ -1,12 +1,12 @@
-package Command;
+package jarvis.command;
 
 import java.io.IOException;
 import java.util.ArrayList;
 
-import Storage.TaskStorage;
-import Task.Deadline;
-import Task.Task;
-import Ui.Ui;
+import jarvis.storage.TaskStorage;
+import jarvis.task.Deadline;
+import jarvis.task.Task;
+import jarvis.ui.Ui;
 
 /**
  * Command to add a deadline task.

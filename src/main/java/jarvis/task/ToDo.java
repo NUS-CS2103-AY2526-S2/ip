@@ -1,4 +1,4 @@
-package Task;
+package jarvis.task;
 
 public class ToDo extends Task {
     /**

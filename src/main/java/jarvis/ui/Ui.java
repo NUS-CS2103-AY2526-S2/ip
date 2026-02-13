@@ -1,8 +1,8 @@
-package Ui;
+package jarvis.ui;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import Task.Task;
+import jarvis.task.Task;
 
 public class Ui {
     private static final String LINE = "================================";
