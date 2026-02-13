@@ -19,6 +19,8 @@ public class DeadlineCommand extends Command {
      * @param by The deadline date and time in yyyy-MM-dd HHmm format.
      */
     public DeadlineCommand(String description, String by) {
+        assert description != null && !description.isEmpty() : "description should not be null or empty";
+        assert by != null && !by.isEmpty() : "by should not be null or empty";
         this.description = description;
         this.by = by;
     }

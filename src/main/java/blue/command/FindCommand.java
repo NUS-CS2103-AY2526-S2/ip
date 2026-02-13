@@ -11,6 +11,7 @@ public class FindCommand extends Command {
     private final String keyword;
 
     public FindCommand(String keyword) {
+        assert keyword != null && !keyword.isEmpty() : "keyword should not be null or empty";
         this.keyword = keyword;
     }
 

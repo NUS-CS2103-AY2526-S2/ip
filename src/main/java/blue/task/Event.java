@@ -22,6 +22,8 @@ public class Event extends Task {
      */
     public Event(String desc, String from, String to) {
         super(desc);
+        assert from != null && !from.isEmpty() : "from should not be null or empty";
+        assert to != null && !to.isEmpty() : "to should not be null or empty";
         this.from = LocalDateTime.parse(from, INPUT_FORMATTER);
         this.to = LocalDateTime.parse(to, INPUT_FORMATTER);
     }
@@ -35,6 +37,8 @@ public class Event extends Task {
      */
     public Event(String desc, LocalDateTime from, LocalDateTime to) {
         super(desc);
+        assert from != null : "from should not be null";
+        assert to != null : "to should not be null";
         this.from = from;
         this.to = to;
     }

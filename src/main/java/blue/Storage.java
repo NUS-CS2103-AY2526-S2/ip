@@ -23,6 +23,7 @@ public class Storage {
      * @param filePath The path to the file where tasks will be stored.
      */
     public Storage(String filePath) {
+        assert filePath != null && !filePath.isEmpty() : "filePath should not be null or empty";
         this.filePath = Paths.get(filePath);
     }
 
@@ -59,6 +60,7 @@ public class Storage {
      * @throws BlueException If an error occurs while writing to the file.
      */
     public void save(ArrayList<Task> tasks) throws BlueException {
+        assert tasks != null : "tasks should not be null";
         try (FileWriter writer = new FileWriter(filePath.toFile())) {
             for (Task task : tasks) {
                 String csvLine = Parser.taskToCsv(task);

@@ -20,6 +20,7 @@ public class Deadline extends Task {
      */
     public Deadline(String desc, String by) {
         super(desc);
+        assert by != null && !by.isEmpty() : "by should not be null or empty";
         this.by = LocalDateTime.parse(by, INPUT_FORMATTER);
     }
 
@@ -31,6 +32,7 @@ public class Deadline extends Task {
      */
     public Deadline(String desc, LocalDateTime by) {
         super(desc);
+        assert by != null : "by should not be null";
         this.by = by;
     }
 
