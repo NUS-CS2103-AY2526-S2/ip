@@ -33,6 +33,7 @@ public class Parser {
      * @throws BlueException If the input is invalid or cannot be parsed.
      */
     public static Command parse(String input) throws BlueException {
+        assert input != null : "input should not be null";
         String[] cmdb = parseCommand(input);
         String action = cmdb[0];
         String rest = cmdb.length > 1 ? cmdb[1] : "";
@@ -96,6 +97,7 @@ public class Parser {
      * @throws BlueException If the arguments are invalid or missing required parts.
      */
     public static String[] parseDeadline(String args) throws BlueException {
+        assert args != null : "args should not be null";
         String[] descBy = args.split(" /by ", 2);
         if (descBy.length < 2 || descBy[0].isEmpty()) {
             throw new BlueException("[INVALID] The description of a deadline cannot be empty.");
@@ -103,6 +105,7 @@ public class Parser {
         if (descBy[1].isEmpty()) {
             throw new BlueException("[INVALID] The deadline time cannot be empty.");
         }
+        assert descBy.length == 2 : "parseDeadline should return array of length 2";
         return descBy;
     }
 
@@ -114,6 +117,7 @@ public class Parser {
      * @throws BlueException If the arguments are invalid or missing required parts.
      */
     public static String[] parseEvent(String args) throws BlueException {
+        assert args != null : "args should not be null";
         String[] descFromTo = args.split(" /from | /to ", 3);
         if (descFromTo.length < 3 || descFromTo[0].isEmpty()) {
             throw new BlueException("[INVALID] The description of an event cannot be empty.");
@@ -124,6 +128,7 @@ public class Parser {
         if (descFromTo[2].isEmpty()) {
             throw new BlueException("[INVALID] The event end time cannot be empty.");
         }
+        assert descFromTo.length == 3 : "parseEvent should return array of length 3";
         return descFromTo;
     }
 
@@ -134,6 +139,7 @@ public class Parser {
      * @return A CSV string representation of the task.
      */
     public static String taskToCsv(Task task) {
+        assert task != null : "task should not be null";
         StringBuilder sb = new StringBuilder();
         if (task instanceof Todo) {
             sb.append("T,");
@@ -163,6 +169,7 @@ public class Parser {
      * @return The Task object created from the CSV string, or null if parsing fails.
      */
     public static Task csvToTask(String line) {
+        assert line != null : "line should not be null";
         String[] parts = line.split(",", -1);
         if (parts.length < 3) {
             return null;

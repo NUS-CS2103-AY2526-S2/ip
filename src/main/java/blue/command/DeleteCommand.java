@@ -17,6 +17,7 @@ public class DeleteCommand extends Command {
      * @param index The index of the task to delete (0-based).
      */
     public DeleteCommand(int index) {
+        assert index >= 0 : "index should be non-negative";
         this.index = index;
     }
 
