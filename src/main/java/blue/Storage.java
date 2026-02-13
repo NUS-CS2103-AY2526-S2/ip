@@ -41,11 +41,9 @@ public class Storage {
 
         try (Scanner scanner = new Scanner(filePath.toFile())) {
             while (scanner.hasNextLine()) {
-                String line = scanner.nextLine();
+                String line = scanner.nextLine().trim();
                 Task task = Parser.csvToTask(line);
-                if (task != null) {
-                    tasks.add(task);
-                }
+                tasks.add(task);
             }
         } catch (IOException e) {
             throw new BlueException("[ERROR] Could not read data file.");

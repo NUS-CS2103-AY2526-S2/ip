@@ -8,6 +8,8 @@ import java.time.format.DateTimeFormatter;
  * An event task has a description, a start date/time, and an end date/time.
  */
 public class Event extends Task {
+    private static final DateTimeFormatter INPUT_FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
+    private static final DateTimeFormatter OUTPUT_FORMATTER = DateTimeFormatter.ofPattern("dd MMM yyyy, h:mma");
     protected LocalDateTime from;
     protected LocalDateTime to;
 
@@ -20,9 +22,8 @@ public class Event extends Task {
      */
     public Event(String desc, String from, String to) {
         super(desc);
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
-        this.from = LocalDateTime.parse(from, formatter);
-        this.to = LocalDateTime.parse(to, formatter);
+        this.from = LocalDateTime.parse(from, INPUT_FORMATTER);
+        this.to = LocalDateTime.parse(to, INPUT_FORMATTER);
     }
 
     /**
@@ -48,8 +49,7 @@ public class Event extends Task {
 
     @Override
     public String toString() {
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd MMM yyyy, h:mma");
-        return "[E]" + status() + desc + " (from: " + from.format(formatter)
-                + " to: " + to.format(formatter) + ")";
+        return "[E]" + status() + desc + " (from: " + from.format(OUTPUT_FORMATTER)
+                + " to: " + to.format(OUTPUT_FORMATTER) + ")";
     }
 }
