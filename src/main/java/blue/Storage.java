@@ -56,12 +56,15 @@ public class Storage {
      */
     public void save(ArrayList<Task> tasks) throws BlueException {
         assert tasks != null : "tasks should not be null";
-        try (FileWriter writer = new FileWriter(filePath.toFile())) {
+        try {
+            Files.createDirectories(filePath.getParent());
             String content = tasks.stream()
                     .map(Parser::taskToCsv)
                     .map(line -> line + System.lineSeparator())
                     .collect(Collectors.joining());
-            writer.write(content);
+            try (FileWriter writer = new FileWriter(filePath.toFile())) {
+                writer.write(content);
+            }
         } catch (IOException e) {
             throw new BlueException("[ERROR] Could not save data file.");
         }
