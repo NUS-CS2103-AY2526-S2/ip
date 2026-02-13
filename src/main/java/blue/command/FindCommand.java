@@ -10,6 +10,11 @@ import blue.task.Task;
 public class FindCommand extends Command {
     private final String keyword;
 
+    /**
+     * Creates a new FindCommand with the specified keyword.
+     *
+     * @param keyword The keyword to search for in task descriptions.
+     */
     public FindCommand(String keyword) {
         assert keyword != null && !keyword.isEmpty() : "keyword should not be null or empty";
         this.keyword = keyword;
