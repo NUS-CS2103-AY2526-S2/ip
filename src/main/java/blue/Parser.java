@@ -9,6 +9,7 @@ import blue.command.DeadlineCommand;
 import blue.command.DeleteCommand;
 import blue.command.EventCommand;
 import blue.command.FindCommand;
+import blue.command.HelpCommand;
 import blue.command.ListCommand;
 import blue.command.MarkCommand;
 import blue.command.TodoCommand;
@@ -41,6 +42,8 @@ public class Parser {
         switch (action) {
         case "bye":
             return new ByeCommand();
+        case "help":
+            return new HelpCommand();
         case "list":
             return new ListCommand();
         case "mark":
