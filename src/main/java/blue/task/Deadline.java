@@ -8,6 +8,8 @@ import java.time.format.DateTimeFormatter;
  * A deadline task has a description and a specific date and time by which it must be completed.
  */
 public class Deadline extends Task {
+    private static final DateTimeFormatter INPUT_FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm");
+    private static final DateTimeFormatter OUTPUT_FORMATTER = DateTimeFormatter.ofPattern("dd MMM yyyy, h:mma");
     protected LocalDateTime by;
 
     /**
@@ -19,7 +21,7 @@ public class Deadline extends Task {
     public Deadline(String desc, String by) {
         super(desc);
         assert by != null && !by.isEmpty() : "by should not be null or empty";
-        this.by = LocalDateTime.parse(by, DateTimeFormatter.ofPattern("yyyy-MM-dd HHmm"));
+        this.by = LocalDateTime.parse(by, INPUT_FORMATTER);
     }
 
     /**
@@ -40,6 +42,6 @@ public class Deadline extends Task {
 
     @Override
     public String toString() {
-        return "[D]" + status() + desc + " (by: " + by.format(DateTimeFormatter.ofPattern("dd MMM yyyy, h:mma")) + ")";
+        return "[D]" + status() + desc + " (by: " + by.format(OUTPUT_FORMATTER) + ")";
     }
 }
