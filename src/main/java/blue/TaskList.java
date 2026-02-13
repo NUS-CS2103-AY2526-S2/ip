@@ -1,6 +1,7 @@
 package blue;
 
 import java.util.ArrayList;
+import java.util.stream.Collectors;
 
 import blue.task.Task;
 
@@ -65,12 +66,9 @@ public class TaskList {
      * @return a new TaskList containing all matching tasks
      */
     public TaskList find(String keyword) {
-        ArrayList<Task> matchingTasks = new ArrayList<>();
-        for (Task task : tasks) {
-            if (task.getDescription().contains(keyword)) {
-                matchingTasks.add(task);
-            }
-        }
+        ArrayList<Task> matchingTasks = tasks.stream()
+                .filter(task -> task.getDescription().contains(keyword))
+                .collect(Collectors.toCollection(ArrayList::new));
         return new TaskList(matchingTasks);
     }
 }
