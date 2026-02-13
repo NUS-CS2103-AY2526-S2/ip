@@ -6,7 +6,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
-import java.util.Scanner;
+import java.util.stream.Collectors;
 
 import blue.task.Task;
 
@@ -34,23 +34,18 @@ public class Storage {
      * @throws BlueException If an error occurs while reading the file.
      */
     public ArrayList<Task> load() throws BlueException {
-        ArrayList<Task> tasks = new ArrayList<>();
-
         if (!Files.exists(filePath)) {
-            return tasks;
+            return new ArrayList<>();
         }
 
-        try (Scanner scanner = new Scanner(filePath.toFile())) {
-            while (scanner.hasNextLine()) {
-                String line = scanner.nextLine().trim();
-                Task task = Parser.csvToTask(line);
-                tasks.add(task);
-            }
+        try {
+            return Files.lines(filePath)
+                    .map(Parser::csvToTask)
+                    .filter(task -> task != null)
+                    .collect(Collectors.toCollection(ArrayList::new));
         } catch (IOException e) {
             throw new BlueException("[ERROR] Could not read data file.");
         }
-
-        return tasks;
     }
 
     /**
@@ -62,10 +57,11 @@ public class Storage {
     public void save(ArrayList<Task> tasks) throws BlueException {
         assert tasks != null : "tasks should not be null";
         try (FileWriter writer = new FileWriter(filePath.toFile())) {
-            for (Task task : tasks) {
-                String csvLine = Parser.taskToCsv(task);
-                writer.write(csvLine + System.lineSeparator());
-            }
+            String content = tasks.stream()
+                    .map(Parser::taskToCsv)
+                    .map(line -> line + System.lineSeparator())
+                    .collect(Collectors.joining());
+            writer.write(content);
         } catch (IOException e) {
             throw new BlueException("[ERROR] Could not save data file.");
         }
