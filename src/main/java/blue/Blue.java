@@ -36,16 +36,7 @@ public class Blue {
      */
     public String getMenu() {
         return "Hello! I'm Blue\nWhat can I do for u?\n\n"
-                + "Available commands:\n"
-                + "  - list\n"
-                + "  - todo <description>\n"
-                + "  - deadline <description> /by <yyyy-MM-dd HHmm>\n"
-                + "  - event <description> /from <yyyy-MM-dd HHmm> /to <yyyy-MM-dd HHmm>\n"
-                + "  - mark <task number>\n"
-                + "  - unmark <task number>\n"
-                + "  - delete <task number>\n"
-                + "  - find <keyword>\n"
-                + "  - bye";
+                + "Type 'help' to see available commands.";
     }
 
     /**
