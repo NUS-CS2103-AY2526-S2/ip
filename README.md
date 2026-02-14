@@ -1,26 +1,37 @@
-# Duke project template
+# Sappy
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+Sappy is a desktop application for managing tasks, optimized for use via a Graphical User Interface (GUI) while maintaining the efficiency of a Command Line Interface (CLI). It allows users to manage ToDos, Deadlines, and Events through simple text commands.
 
-## Setting up in Intellij
+---
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Quick Start
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+1. Ensure you have **Java 17** or above installed on your computer.
+2. Download the latest `sappy.jar` from [here](https://github.com/izo-ong/ip/releases).
+3. Copy the file to the folder you want to use as the home folder for your task list.
+4. Open a command terminal, `cd` into the folder where the jar file is located, and run the command:
+   `java -jar sappy.jar`
+5. The GUI should appear in a few seconds.
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+---
+
+## Documentation
+
+* **[User Guide](docs/README.md)**: Detailed instructions on command syntax and application features.
+
+---
+
+## Features
+
+* **Task Management**: Support for three distinct task types: ToDo, Deadline, and Event.
+* **Persistence**: Automated saving and loading of tasks via a local text file.
+* **Keyword Search**: Built-in support for locating tasks using case-insensitive search logic.
+* **Robust Logic**: Input validation and error handling to ensure application stability.
+
+---
+
+## Acknowledgements
+
+Sappy is a project developed as part of the [SE-EDU initiative](https://se-education.org) and is based on the [Duke](https://github.com/se-edu/duke) project template.
+
+**Warning:** Keep the `src/main/java` folder as the root folder for Java files. Do not rename those folders or move Java files to another folder outside of this path, as this is the default location tools (e.g., Gradle) expect to find Java files.

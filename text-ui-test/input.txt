@@ -1,0 +1,22 @@
+hello
+todo 
+deadline finish cs2103t
+deadline /by friday
+event party /from 6pm
+list
+mark 10
+unmark 0
+blahblah
+deadline finish cs2103t /by 2026-01-23
+todo read book
+mark #?
+event meeting /from 2026-01-24 /to 2026-01-25
+list
+mark 2
+list
+unmark 2
+list
+remove 2
+list
+deadline invalid date /by tomorrow
+bye

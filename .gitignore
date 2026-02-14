@@ -2,6 +2,7 @@
 /.idea/
 /out/
 /*.iml
+META-INF/
 
 # Gradle build files
 /.gradle/
@@ -15,3 +16,6 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Data files
+data/
