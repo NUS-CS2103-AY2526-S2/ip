@@ -1,6 +1,8 @@
 package jarvis.ui;
 
 import java.util.ArrayList;
+import java.util.stream.Collectors;
+import java.util.stream.IntStream;
 
 import jarvis.task.Task;
 
@@ -23,10 +25,11 @@ public class Ui {
     }
 
     public String showTaskList(ArrayList<Task> tasks) {
-        StringBuilder builder = new StringBuilder("Here are your tasks:");
-        for (int i = 0; i < tasks.size(); i++) {
-            builder.append("\n").append(i + DISPLAY_INDEX_OFFSET).append(". ").append(tasks.get(i));
-        }
-        return builder.toString();
+        String taskLines = IntStream.range(0, tasks.size())
+                .mapToObj(i -> (i + 1) + ". " + tasks.get(i))
+                .collect(Collectors.joining("\n"));
+        return taskLines.isEmpty()
+                ? "Here are your tasks:"
+                : "Here are your tasks:\n" + taskLines;
     }
 }
