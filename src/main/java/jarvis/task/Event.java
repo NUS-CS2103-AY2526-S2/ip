@@ -54,6 +54,6 @@ public class Event extends Task {
 
     @Override
     public String toDataString() {
-        return "E | " + (isDone() ? "1" : "0") + " | " + getDescription() + " | " + from + " | " + to;
+        return "E | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG) + " | " + getDescription() + " | " + from + " | " + to;
     }
 }

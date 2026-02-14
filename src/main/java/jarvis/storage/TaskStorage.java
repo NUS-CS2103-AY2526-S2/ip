@@ -15,6 +15,12 @@ import jarvis.task.ToDo;
 
 public class TaskStorage {
     public static final String FILE_PATH = "data/tasks.txt";
+    private static final int TYPE_INDEX = 0;
+    private static final int DONE_INDEX = 1;
+    private static final int DESCRIPTION_INDEX = 2;
+    private static final int BY_INDEX = 3;
+    private static final int FROM_INDEX = 3;
+    private static final int TO_INDEX = 4;
     private final String filePath;
 
     public TaskStorage(String filePath) {
@@ -53,22 +59,22 @@ public class TaskStorage {
             while (scanner.hasNextLine()) {
                 String line = scanner.nextLine();
                 String[] parts = line.split("\\|");
-                String taskType = parts[0].trim();
-                String isDone = parts[1].trim();
-                String taskDescription = parts[2].trim();
+                String taskType = parts[TYPE_INDEX].trim();
+                String isDone = parts[DONE_INDEX].trim();
+                String taskDescription = parts[DESCRIPTION_INDEX].trim();
                 Task task = new ToDo(taskDescription, false);
                 switch (taskType) {
                     case "T":
-                        task = new ToDo(taskDescription, isDone.equals("1"));
+                        task = new ToDo(taskDescription, isDone.equals(Task.DONE_FLAG));
                         break;
                     case "D":
-                        String by = parts[3].trim();
-                        task = new Deadline(taskDescription, by, isDone.equals("1"));
+                        String by = parts[BY_INDEX].trim();
+                        task = new Deadline(taskDescription, by, isDone.equals(Task.DONE_FLAG));
                         break;
                     case "E":
-                        String from = parts[3].trim();
-                        String to = parts[4].trim();
-                        task = new Event(taskDescription, from, to, isDone.equals("1"));
+                        String from = parts[FROM_INDEX].trim();
+                        String to = parts[TO_INDEX].trim();
+                        task = new Event(taskDescription, from, to, isDone.equals(Task.DONE_FLAG));
                         break;
                 }
                 loadedTasks.add(task);
