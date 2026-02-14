@@ -1,3 +1,7 @@
+package jarvis.ui;
+
+import jarvis.Jarvis;
+import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.ScrollPane;
@@ -32,6 +36,9 @@ public class MainWindow extends AnchorPane {
     /** Injects the Jarvis instance */
     public void setJarvis(Jarvis j) {
         jarvis = j;
+        dialogContainer.getChildren().add(
+                DialogBox.getJarvisDialog(jarvis.getWelcomeMessage(), jarvisImage)
+        );
     }
 
     /**
@@ -47,5 +54,9 @@ public class MainWindow extends AnchorPane {
                 DialogBox.getJarvisDialog(response, jarvisImage)
         );
         userInput.clear();
+
+        if (jarvis.shouldExit()) {
+            Platform.exit();
+        }
     }
 }

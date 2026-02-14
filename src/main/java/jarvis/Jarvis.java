@@ -15,6 +15,7 @@ public class Jarvis {
     private final ArrayList<Task> tasks;
     private final Ui ui;
     private final TaskStorage storage;
+    private boolean shouldExit;
 
     /** Initializes the Jarvis application by setting up UI, storage, and loading tasks.
      * @throws IOException if there is an error loading tasks from storage.
@@ -23,34 +24,27 @@ public class Jarvis {
         this.ui = new Ui();
         this.storage = new TaskStorage(TaskStorage.FILE_PATH);
         this.tasks = storage.loadTasks();
+        this.shouldExit = false;
     }
 
-    /** Runs the main loop of the Jarvis application, 
-     * processing user commands until exit. */
-    public void run() {
-        ui.showWelcome();
-        boolean isExit = false;
-        while (!isExit) {
-            try {
-                String fullCommand = ui.readCommand();
-                ui.showLine();
-                Command c = Parser.parse(fullCommand);
-                c.execute(tasks, ui, storage);
-                isExit = c.isExit();
-            } catch (JarvisException e) {
-                ui.showError(e.getMessage());
-            } finally {
-                ui.showLine();
-            }
+    /** Returns the welcome message for first render in the GUI. */
+    public String getWelcomeMessage() {
+        return ui.showWelcome();
+    }
+
+    /** Processes user input and returns Jarvis's response for the GUI. */
+    public String getResponse(String input) {
+        try {
+            Command command = Parser.parse(input);
+            String response = command.execute(tasks, ui, storage);
+            shouldExit = command.isExit();
+            return response;
+        } catch (JarvisException e) {
+            return ui.showError(e.getMessage());
         }
     }
 
-    /** The main entry point of the Jarvis application.
-     * @param args Command-line arguments (not used).
-     * @throws IOException if there is an error during initialization.
-     */
-    public static void main(String[] args) throws IOException {
-        Jarvis jarvis = new Jarvis();
-        jarvis.run();
+    public boolean shouldExit() {
+        return shouldExit;
     }
 }

@@ -1,3 +1,5 @@
+package jarvis.ui;
+
 import javafx.application.Application;
 
 /**

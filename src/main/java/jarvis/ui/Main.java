@@ -1,5 +1,8 @@
+package jarvis.ui;
+
 import java.io.IOException;
 
+import jarvis.Jarvis;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
@@ -11,11 +14,10 @@ import javafx.stage.Stage;
  */
 public class Main extends Application {
 
-     private Jarvis jarvis = new Jarvis();
-
     @Override
     public void start(Stage stage) {
         try {
+            Jarvis jarvis = new Jarvis();
             FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("/view/MainWindow.fxml"));
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);

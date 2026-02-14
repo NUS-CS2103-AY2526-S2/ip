@@ -17,14 +17,14 @@ public class MarkCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         int index = parseIndex(arguments, "Please specify the task number to mark.");
         if (index >= tasks.size()) {
             throw new JarvisException("Invalid task number.");
         }
         tasks.get(index).markAsDone();
-        ui.showMessage("Task marked as done.");
         save(tasks, storage);
+        return ui.showMessage("Task marked as done.");
     }
 
     private int parseIndex(String arg, String emptyMessage) throws JarvisException {

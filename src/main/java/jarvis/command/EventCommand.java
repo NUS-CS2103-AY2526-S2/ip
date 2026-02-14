@@ -19,7 +19,7 @@ public class EventCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         if (arguments.isEmpty()) {
             throw new JarvisException("The description of an event cannot be empty.");
         }
@@ -39,8 +39,8 @@ public class EventCommand extends Command {
         }
 
         tasks.add(new Event(description, from, to));
-        ui.showMessage("Added Event: " + description + " (from: " + from + " to: " + to + ")");
         save(tasks, storage);
+        return ui.showMessage("Added Event: " + description + " (from: " + from + " to: " + to + ")");
     }
 
     private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {

@@ -2,6 +2,7 @@ plugins {
     id 'java'
     id 'application'
     id 'com.github.johnrengelman.shadow' version '7.1.2'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
 }
 
 repositories {
@@ -28,7 +29,12 @@ test {
 }
 
 application {
-    mainClass.set("ui.Launcher")
+    mainClass.set("jarvis.ui.Launcher")
+}
+
+javafx {
+    version = '17.0.8'
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
 }
 
 shadowJar {
@@ -36,6 +42,3 @@ shadowJar {
     archiveClassifier = null
 }
 
-run{
-    standardInput = System.in
-}

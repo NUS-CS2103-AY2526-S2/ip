@@ -17,14 +17,14 @@ public class DeleteCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         int index = parseIndex(arguments, "Please specify the task number to delete.");
         if (index >= tasks.size()) {
             throw new JarvisException("Invalid task number.");
         }
         Task removedTask = tasks.remove(index);
-        ui.showMessage("Deleted task: " + removedTask);
         save(tasks, storage);
+        return ui.showMessage("Deleted task: " + removedTask);
     }
 
     private int parseIndex(String arg, String emptyMessage) throws JarvisException {

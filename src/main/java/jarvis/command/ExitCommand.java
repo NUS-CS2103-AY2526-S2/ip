@@ -10,9 +10,8 @@ import jarvis.ui.Ui;
  */
 public class ExitCommand extends Command {
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) {
-        ui.showFarewell();
-        ui.close();
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) {
+        return ui.showFarewell();
     }
 
     @Override

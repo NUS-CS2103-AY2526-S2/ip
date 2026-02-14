@@ -10,7 +10,7 @@ import jarvis.ui.Ui;
  */
 public class ListCommand extends Command {
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) {
-        ui.showTaskList(tasks);
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) {
+        return ui.showTaskList(tasks);
     }
 }

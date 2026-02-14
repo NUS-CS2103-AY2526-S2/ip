@@ -19,7 +19,7 @@ public class DeadlineCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         if (arguments.isEmpty()) {
             throw new JarvisException("The description of a deadline cannot be empty.");
         }
@@ -30,8 +30,8 @@ public class DeadlineCommand extends Command {
         String description = parts[0].trim();
         String by = parts[1].trim();
         tasks.add(new Deadline(description, by));
-        ui.showMessage("Added Deadline: " + description + " (by: " + by + ")");
         save(tasks, storage);
+        return ui.showMessage("Added Deadline: " + description + " (by: " + by + ")");
     }
 
     private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {

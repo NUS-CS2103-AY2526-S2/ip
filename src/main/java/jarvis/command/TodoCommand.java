@@ -19,14 +19,14 @@ public class TodoCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         if (description.isEmpty()) {
             throw new JarvisException("The description of a todo cannot be empty.");
         }
         Task task = new ToDo(description);
         tasks.add(task);
-        ui.showMessage("Added ToDo: " + description);
         save(tasks, storage);
+        return ui.showMessage("Added ToDo: " + description);
     }
 
     private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {

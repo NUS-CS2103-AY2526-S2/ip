@@ -17,14 +17,14 @@ public class UnmarkCommand extends Command {
     }
 
     @Override
-    public void execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         int index = parseIndex(arguments, "Please specify the task number to unmark.");
         if (index >= tasks.size()) {
             throw new JarvisException("Invalid task number.");
         }
         tasks.get(index).markAsNotDone();
-        ui.showMessage("Task marked as not done.");
         save(tasks, storage);
+        return ui.showMessage("Task marked as not done.");
     }
 
     private int parseIndex(String arg, String emptyMessage) throws JarvisException {
