@@ -10,6 +10,8 @@ import jarvis.ui.Ui;
  * Command to unmark a task as done.
  */
 public class UnmarkCommand extends Command {
+    private static final int USER_INDEX_OFFSET = 1;
+    private static final int MIN_INDEX = 0;
     private final String arguments;
 
     public UnmarkCommand(String arguments) {
@@ -32,8 +34,8 @@ public class UnmarkCommand extends Command {
             throw new JarvisException(emptyMessage);
         }
         try {
-            int index = Integer.parseInt(arg) - 1;
-            if (index < 0) {
+            int index = Integer.parseInt(arg) - USER_INDEX_OFFSET;
+            if (index < MIN_INDEX) {
                 throw new JarvisException("Invalid task number.");
             }
             return index;

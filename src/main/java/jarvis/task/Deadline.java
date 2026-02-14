@@ -42,6 +42,6 @@ public class Deadline extends Task {
 
     @Override
     public String toDataString() {
-        return "D | " + (isDone() ? "1" : "0") + " | " + getDescription() + " | " + by;
+        return "D | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG) + " | " + getDescription() + " | " + by;
     }
 }

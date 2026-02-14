@@ -12,6 +12,8 @@ import jarvis.ui.Ui;
  * Command to add a deadline task.
  */
 public class DeadlineCommand extends Command {
+    private static final String BY_SEPARATOR = " /by ";
+    private static final int SPLIT_LIMIT = 2;
     private final String arguments;
 
     public DeadlineCommand(String arguments) {
@@ -23,7 +25,7 @@ public class DeadlineCommand extends Command {
         if (arguments.isEmpty()) {
             throw new JarvisException("The description of a deadline cannot be empty.");
         }
-        String[] parts = arguments.split(" /by ", 2);
+        String[] parts = arguments.split(BY_SEPARATOR, SPLIT_LIMIT);
         if (parts.length < 2 || parts[0].trim().isEmpty() || parts[1].trim().isEmpty()) {
             throw new JarvisException("Please specify a deadline using '/by'.");
         }

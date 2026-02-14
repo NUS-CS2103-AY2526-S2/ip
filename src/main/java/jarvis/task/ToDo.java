@@ -27,6 +27,6 @@ public class ToDo extends Task {
 
     @Override
     public String toDataString() {
-        return "T | " + (isDone() ? "1" : "0") + " | " + getDescription();
+        return "T | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG) + " | " + getDescription();
     }
 }
