@@ -99,6 +99,7 @@ public class TaskStorage {
                 writer.newLine();
             }
         }
+        assert new File(filePath).exists() : "File should exist after writing tasks.";
     }
 }
 
