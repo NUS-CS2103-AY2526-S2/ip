@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.List;
 
 import jarvis.storage.TaskStorage;
 import jarvis.task.Deadline;
@@ -27,7 +28,7 @@ public class TaskStorageTest {
             TaskStorage.writeTasksToFile(testFilePath, tasksToStore);
             
             // Retrieve tasks
-            ArrayList<Task> retrievedTasks = TaskStorage.loadTasksFromFile(testFilePath);
+            List<Task> retrievedTasks = TaskStorage.loadTasksFromFile(testFilePath);
             
             // Verify the stored and retrieved tasks are the same
             assertEquals(tasksToStore.size(), retrievedTasks.size());
@@ -48,7 +49,7 @@ public class TaskStorageTest {
     @Test
     public void testLoadFromNonExistentFile() {
         String nonExistentFilePath = "non_existent_file.txt";
-        ArrayList<Task> tasks = TaskStorage.loadTasksFromFile(nonExistentFilePath);
+        List<Task> tasks = TaskStorage.loadTasksFromFile(nonExistentFilePath);
         assertTrue(tasks.isEmpty(), "Expected empty task list for non-existent file");
         // Clean up created file
         File testFile = new File(nonExistentFilePath);

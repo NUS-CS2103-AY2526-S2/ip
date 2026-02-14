@@ -1,6 +1,6 @@
 package jarvis.command;
 import java.io.IOException;
-import java.util.ArrayList;
+import java.util.List;
 
 import jarvis.storage.TaskStorage;
 import jarvis.task.Task;
@@ -19,7 +19,7 @@ public class UnmarkCommand extends Command {
     }
 
     @Override
-    public String execute(ArrayList<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
+    public String execute(List<Task> tasks, Ui ui, TaskStorage storage) throws JarvisException {
         int index = parseIndex(arguments, "Please specify the task number to unmark.");
         if (index >= tasks.size()) {
             throw new JarvisException("Invalid task number.");
@@ -44,7 +44,7 @@ public class UnmarkCommand extends Command {
         }
     }
 
-    private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {
+    private void save(List<Task> tasks, TaskStorage storage) throws JarvisException {
         try {
             storage.saveTasks(tasks);
         } catch (IOException e) {

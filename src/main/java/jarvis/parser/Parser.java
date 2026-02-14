@@ -30,25 +30,16 @@ public class Parser {
         String commandWord = parts[0];
         String arguments = parts.length > 1 ? parts[1].trim() : "";
 
-        switch (commandWord) {
-            case "todo":
-                return new TodoCommand(arguments);
-            case "deadline":
-                return new DeadlineCommand(arguments);
-            case "event":
-                return new EventCommand(arguments);
-            case "list":
-                return new ListCommand();
-            case "mark":
-                return new MarkCommand(arguments);
-            case "unmark":
-                return new UnmarkCommand(arguments);
-            case "delete":
-                return new DeleteCommand(arguments);
-            case "bye":
-                return new ExitCommand();
-            default:
-                throw new JarvisException("Invalid command");
-        }
+        return switch (commandWord) {
+            case "todo" -> new TodoCommand(arguments);
+            case "deadline" -> new DeadlineCommand(arguments);
+            case "event" -> new EventCommand(arguments);
+            case "list" -> new ListCommand();
+            case "mark" -> new MarkCommand(arguments);
+            case "unmark" -> new UnmarkCommand(arguments);
+            case "delete" -> new DeleteCommand(arguments);
+            case "bye" -> new ExitCommand();
+            default -> throw new JarvisException("Invalid command");
+        };
     }
 }

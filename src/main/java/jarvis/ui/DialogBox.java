@@ -31,7 +31,11 @@ public class DialogBox extends HBox {
             fxmlLoader.setRoot(this);
             fxmlLoader.load();
         } catch (IOException e) {
-            e.printStackTrace();
+            Label fallbackLabel = new Label(text);
+            ImageView fallbackImage = new ImageView(img);
+            getChildren().setAll(fallbackImage, fallbackLabel);
+            setAlignment(Pos.TOP_RIGHT);
+            return;
         }
 
         dialog.setText(text);

@@ -1,7 +1,7 @@
 package jarvis;
 
-import java.io.IOException;
 import java.util.ArrayList;
+import java.util.List;
 
 import jarvis.command.Command;
 import jarvis.command.JarvisException;
@@ -12,20 +12,18 @@ import jarvis.ui.Ui;
 
 public class Jarvis {
 
-    private final ArrayList<Task> tasks;
+    private final List<Task> tasks;
     private final Ui ui;
     private final TaskStorage storage;
     private boolean shouldExit;
 
-    /** Initializes the Jarvis application by setting up UI, storage, and loading tasks.
-     * @throws IOException if there is an error loading tasks from storage.
-     */
-    public Jarvis() throws IOException {
+    /** Initializes the Jarvis application by setting up UI, storage, and loading tasks. */
+    public Jarvis() {
         this(TaskStorage.FILE_PATH);
     }
 
     /** Initializes Jarvis with a specific data file path. */
-    public Jarvis(String filePath) throws IOException {
+    public Jarvis(String filePath) {
         this.ui = new Ui();
         this.storage = new TaskStorage(filePath);
         this.tasks = storage.loadTasks();
@@ -45,6 +43,8 @@ public class Jarvis {
             shouldExit = command.isExit();
             return response;
         } catch (JarvisException e) {
+            return ui.showError(e.getMessage());
+        } catch (Exception e) {
             return ui.showError(e.getMessage());
         }
     }

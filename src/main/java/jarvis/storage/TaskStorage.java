@@ -7,6 +7,8 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardOpenOption;
 import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -23,11 +25,11 @@ public class TaskStorage {
         this.filePath = filePath;
     }
 
-    public ArrayList<Task> loadTasks() {
+    public List<Task> loadTasks() {
         return loadTasksFromFile(filePath);
     }
 
-    public void saveTasks(ArrayList<Task> tasks) throws IOException {
+    public void saveTasks(List<Task> tasks) throws IOException {
         writeTasksToFile(filePath, tasks);
     }
     
@@ -36,9 +38,9 @@ public class TaskStorage {
      * If the file does not exist, it creates a new file and returns an empty task list.
      *
      * @param filePath The path to the file from which to load tasks.
-     * @return An ArrayList of Task objects loaded from the file.
+    * @return A list of Task objects loaded from the file.
      */
-    public static ArrayList<Task> loadTasksFromFile(String filePath) {
+    public static List<Task> loadTasksFromFile(String filePath) {
         Path path = Paths.get(filePath);
         try {
             Path parentDir = path.getParent();
@@ -49,43 +51,43 @@ public class TaskStorage {
                 Files.createFile(path);
             }
         } catch (IOException e) {
-            System.out.println("Error creating new file: " + e.getMessage());
+            System.err.println("Error creating task file: " + e.getMessage());
+            return new ArrayList<>();
         }
 
         try (Stream<String> lines = Files.lines(path)) {
             return lines
                     .filter(line -> !line.trim().isEmpty())
                     .map(TaskStorage::parseTaskFromLine)
+                    .flatMap(Optional::stream)
                     .collect(Collectors.toCollection(ArrayList::new));
         } catch (IOException e) {
-            System.out.println("Error: File not found.");
+            System.err.println("Error reading task file: " + e.getMessage());
             return new ArrayList<>();
         }
     }
 
-    private static Task parseTaskFromLine(String line) {
+    private static Optional<Task> parseTaskFromLine(String line) {
         String[] parts = line.split("\\|");
-        String taskType = parts[0].trim();
-        String isDone = parts[1].trim();
-        String taskDescription = parts[2].trim();
-        Task task = new ToDo(taskDescription, false);
-        switch (taskType) {
-            case "T":
-                task = new ToDo(taskDescription, isDone.equals("1"));
-                break;
-            case "D":
-                String by = parts[3].trim();
-                task = new Deadline(taskDescription, by, isDone.equals("1"));
-                break;
-            case "E":
-                String from = parts[3].trim();
-                String to = parts[4].trim();
-                task = new Event(taskDescription, from, to, isDone.equals("1"));
-                break;
-            default:
-                break;
+        if (parts.length < 3) {
+            return Optional.empty();
         }
-        return task;
+
+        String taskType = parts[0].trim();
+        String isDoneToken = parts[1].trim();
+        String taskDescription = parts[2].trim();
+        boolean isDone = Task.DONE_FLAG.equals(isDoneToken);
+
+        return switch (taskType) {
+            case "T" -> Optional.of(new ToDo(taskDescription, isDone));
+            case "D" -> parts.length >= 4
+                    ? Optional.of(new Deadline(taskDescription, parts[3].trim(), isDone))
+                    : Optional.empty();
+            case "E" -> parts.length >= 5
+                    ? Optional.of(new Event(taskDescription, parts[3].trim(), parts[4].trim(), isDone))
+                    : Optional.empty();
+            default -> Optional.empty();
+        };
     }
     
     /**
@@ -95,7 +97,7 @@ public class TaskStorage {
      * @param tasks The list of Task objects to write to the file.
      * @throws IOException If an I/O error occurs.
      */
-    public static void writeTasksToFile(String filePath, ArrayList<Task> tasks) throws IOException {
+    public static void writeTasksToFile(String filePath, List<Task> tasks) throws IOException {
         Path path = Paths.get(filePath);
         Path parentDir = path.getParent();
         if (parentDir != null) {
@@ -109,7 +111,6 @@ public class TaskStorage {
                 .collect(Collectors.joining(System.lineSeparator()));
         Files.write(path, content.getBytes(StandardCharsets.UTF_8),
                 StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING);
-        assert Files.exists(path) : "File should exist after writing tasks.";
     }
 }
 
