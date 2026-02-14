@@ -2,7 +2,10 @@ package jarvis.ui;
 
 import java.io.IOException;
 
+import java.util.List;
+
 import jarvis.Jarvis;
+import jarvis.storage.TaskStorage;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
@@ -17,7 +20,9 @@ public class Main extends Application {
     @Override
     public void start(Stage stage) {
         try {
-            Jarvis jarvis = new Jarvis();
+            List<String> rawArgs = getParameters().getRaw();
+            String dataPath = rawArgs.isEmpty() ? TaskStorage.FILE_PATH : rawArgs.get(0);
+            Jarvis jarvis = new Jarvis(dataPath);
             FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("/view/MainWindow.fxml"));
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);

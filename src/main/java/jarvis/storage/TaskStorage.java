@@ -39,10 +39,12 @@ public class TaskStorage {
      * @return An ArrayList of Task objects loaded from the file.
      */
     public static ArrayList<Task> loadTasksFromFile(String filePath) {
-        Path dataDir = Paths.get("data");
         Path path = Paths.get(filePath);
         try {
-            Files.createDirectories(dataDir);
+            Path parentDir = path.getParent();
+            if (parentDir != null) {
+                Files.createDirectories(parentDir);
+            }
             if (!Files.exists(path)) {
                 Files.createFile(path);
             }
@@ -95,6 +97,10 @@ public class TaskStorage {
      */
     public static void writeTasksToFile(String filePath, ArrayList<Task> tasks) throws IOException {
         Path path = Paths.get(filePath);
+        Path parentDir = path.getParent();
+        if (parentDir != null) {
+            Files.createDirectories(parentDir);
+        }
         if (!Files.exists(path)) {
             Files.createFile(path);
         }

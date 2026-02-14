@@ -21,8 +21,13 @@ public class Jarvis {
      * @throws IOException if there is an error loading tasks from storage.
      */
     public Jarvis() throws IOException {
+        this(TaskStorage.FILE_PATH);
+    }
+
+    /** Initializes Jarvis with a specific data file path. */
+    public Jarvis(String filePath) throws IOException {
         this.ui = new Ui();
-        this.storage = new TaskStorage(TaskStorage.FILE_PATH);
+        this.storage = new TaskStorage(filePath);
         this.tasks = storage.loadTasks();
         this.shouldExit = false;
     }
