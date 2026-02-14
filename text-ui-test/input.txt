@@ -1,8 +1,0 @@
-todo read book
-deadline submit assignment /by 2023-10-01
-event team meeting /from 2023-10-01 10:00 /to 2023-10-01 11:00
-list
-mark 1
-unmark 1
-delete 2
-bye

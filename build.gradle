@@ -28,7 +28,7 @@ test {
 }
 
 application {
-    mainClass.set("jarvis.Jarvis")
+    mainClass.set("ui.Launcher")
 }
 
 shadowJar {
