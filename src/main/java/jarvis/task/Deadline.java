@@ -1,10 +1,7 @@
 package jarvis.task;
 
-import java.time.LocalDateTime;
-
 public class Deadline extends Task {
-    private final String by;
-    private final LocalDateTime byDateTime;
+    private final TaskDateTime by;
 
     /**
      * Constructs a Deadline task with a description and deadline.
@@ -14,12 +11,15 @@ public class Deadline extends Task {
      */
     public Deadline(String description, String by) {
         super(description);
-        this.by = by;
-        this.byDateTime = null;
+        this.by = TaskDateTime.parse(by);
     }
 
     public String getBy() {
-        return by;
+        return by.toStorageString();
+    }
+
+    public String getByDisplay() {
+        return by.toDisplayString();
     }
 
     /**
@@ -31,17 +31,17 @@ public class Deadline extends Task {
      */
     public Deadline(String description, String by, boolean isDone) {
         super(description, isDone);
-        this.by = by;
-        this.byDateTime = LocalDateTime.parse(by);
+        this.by = TaskDateTime.parse(by);
     }
 
     @Override
     public String toString() {
-        return "[D]" + super.toString() + " (by: " + by + ")";
+        return "[D]" + super.toString() + " (by: " + by.toDisplayString() + ")";
     }
 
     @Override
     public String toDataString() {
-        return "D | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG) + " | " + getDescription() + " | " + by;
+        return "D | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG)
+                + " | " + getDescription() + " | " + by.toStorageString();
     }
 }

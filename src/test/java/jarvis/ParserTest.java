@@ -83,7 +83,7 @@ public class ParserTest {
             Ui ui = new Ui();
             TaskStorage storage = new TaskStorage(tempFile.toString());
 
-            Command command = Parser.parse("deadline Submit report /by 2023-12-01");
+            Command command = Parser.parse("deadline Submit report /by 1 Dec 2023 6pm");
             assertTrue(command instanceof DeadlineCommand);
 
             command.execute(tasks, ui, storage);
@@ -91,7 +91,7 @@ public class ParserTest {
             assertEquals(1, tasks.size());
             assertTrue(tasks.get(0) instanceof Deadline);
             assertEquals("Submit report", tasks.get(0).getDescription());
-            assertEquals("2023-12-01", ((Deadline) tasks.get(0)).getBy());
+            assertEquals("2023-12-01T18:00:00", ((Deadline) tasks.get(0)).getBy());
             assertFalse(tasks.get(0).isDone());
         } catch (Exception e) {
             fail("Exception should not be thrown for valid deadline command");
@@ -134,7 +134,7 @@ public class ParserTest {
             Ui ui = new Ui();
             TaskStorage storage = new TaskStorage(tempFile.toString());
 
-            Command command = Parser.parse("event Team meeting /from 2023-11-15T10:00 /to 2023-11-15T12:00");
+            Command command = Parser.parse("event Team meeting /from 15/11/2023 10:00 /to 15/11/2023 12:00");
             assertTrue(command instanceof EventCommand);
 
             command.execute(tasks, ui, storage);
@@ -142,8 +142,8 @@ public class ParserTest {
             assertEquals(1, tasks.size());
             assertTrue(tasks.get(0) instanceof Event);
             assertEquals("Team meeting", tasks.get(0).getDescription());
-            assertEquals("2023-11-15T10:00", ((Event) tasks.get(0)).getFrom());
-            assertEquals("2023-11-15T12:00", ((Event) tasks.get(0)).getTo());
+            assertEquals("2023-11-15T10:00:00", ((Event) tasks.get(0)).getFrom());
+            assertEquals("2023-11-15T12:00:00", ((Event) tasks.get(0)).getTo());
             assertFalse(tasks.get(0).isDone());
         } catch (Exception e) {
             fail("Exception should not be thrown for valid event command");

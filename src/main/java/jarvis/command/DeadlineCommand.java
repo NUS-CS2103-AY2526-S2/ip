@@ -31,9 +31,10 @@ public class DeadlineCommand extends Command {
         }
         String description = parts[0].trim();
         String by = parts[1].trim();
-        tasks.add(new Deadline(description, by));
+        Deadline deadline = new Deadline(description, by);
+        tasks.add(deadline);
         save(tasks, storage);
-        return ui.showMessage("Added Deadline: " + description + " (by: " + by + ")");
+        return ui.showMessage("Added Deadline: " + description + " (by: " + deadline.getByDisplay() + ")");
     }
 
     private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {

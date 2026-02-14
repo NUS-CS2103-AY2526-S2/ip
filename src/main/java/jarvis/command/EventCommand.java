@@ -42,9 +42,11 @@ public class EventCommand extends Command {
             throw new JarvisException("Please specify an event using '/from' and '/to'.");
         }
 
-        tasks.add(new Event(description, from, to));
+        Event event = new Event(description, from, to);
+        tasks.add(event);
         save(tasks, storage);
-        return ui.showMessage("Added Event: " + description + " (from: " + from + " to: " + to + ")");
+        return ui.showMessage("Added Event: " + description
+            + " (from: " + event.getFromDisplay() + " to: " + event.getToDisplay() + ")");
     }
 
     private void save(ArrayList<Task> tasks, TaskStorage storage) throws JarvisException {

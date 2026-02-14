@@ -1,12 +1,8 @@
 package jarvis.task;
 
-import java.time.LocalDateTime;
-
 public class Event extends Task {
-    private final String from;
-    private final String to;
-    private final LocalDateTime fromDateTime;
-    private final LocalDateTime toDateTime;
+    private final TaskDateTime from;
+    private final TaskDateTime to;
 
     /**
      * Constructs an Event task with a description, start time, and end time.
@@ -17,10 +13,8 @@ public class Event extends Task {
      */
     public Event(String description, String from, String to) {
         super(description);
-        this.from = from;
-        this.to = to;
-        this.fromDateTime = LocalDateTime.parse(from);
-        this.toDateTime = LocalDateTime.parse(to);
+        this.from = TaskDateTime.parse(from);
+        this.to = TaskDateTime.parse(to);
     }
 
     /**
@@ -33,27 +27,36 @@ public class Event extends Task {
      */
     public Event(String description, String from, String to, boolean isDone) {
         super(description, isDone);
-        this.from = from;
-        this.to = to;
-        this.fromDateTime = LocalDateTime.parse(from);
-        this.toDateTime = LocalDateTime.parse(to);
+        this.from = TaskDateTime.parse(from);
+        this.to = TaskDateTime.parse(to);
     }
 
     public String getFrom() {
-        return from;
+        return from.toStorageString();
     }
 
     public String getTo() {
-        return to;
+        return to.toStorageString();
+    }
+
+    public String getFromDisplay() {
+        return from.toDisplayString();
+    }
+
+    public String getToDisplay() {
+        return to.toDisplayString();
     }
 
     @Override 
     public String toString() {
-        return "[E]" + super.toString() + " (from: " + from + " to " + to + ")";
+        return "[E]" + super.toString() + " (from: " + from.toDisplayString()
+                + " to " + to.toDisplayString() + ")";
     }
 
     @Override
     public String toDataString() {
-        return "E | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG) + " | " + getDescription() + " | " + from + " | " + to;
+        return "E | " + (isDone() ? DONE_FLAG : NOT_DONE_FLAG)
+                + " | " + getDescription() + " | " + from.toStorageString()
+                + " | " + to.toStorageString();
     }
 }
