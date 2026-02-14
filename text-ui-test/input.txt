@@ -1,0 +1,28 @@
+todo read book
+deadline return book
+deadline return book /by 06-06-2026_12:00
+event project meeting /from 06-06-2026_12:00
+event project meeting /from 06-06-2026_12:00 /to 06-06-2026_16:00
+list
+mark 1
+list
+todo join sports club
+todo borrow book
+list
+mark 4
+list
+unmark 1
+list
+deadline return book /by 31-05-2026_00:00
+event project meeting /from 14-03-2026_14:00 /to 14-03-2026_16:00
+list
+mark 6
+list
+mark 6
+list
+delete 3
+list
+mark 8
+unmark hello
+delete 7
+bye
