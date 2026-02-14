@@ -1,6 +1,8 @@
 package jarvis.task;
 
 public abstract class Task {
+    public static final String DONE_FLAG = "1";
+    public static final String NOT_DONE_FLAG = "0";
     private final String description;
     private boolean isDone;
 

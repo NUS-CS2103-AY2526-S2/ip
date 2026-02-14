@@ -17,6 +17,12 @@ import jarvis.task.ToDo;
 
 public class TaskStorage {
     public static final String FILE_PATH = "data/tasks.txt";
+    private static final int TYPE_INDEX = 0;
+    private static final int DONE_INDEX = 1;
+    private static final int DESCRIPTION_INDEX = 2;
+    private static final int BY_INDEX = 3;
+    private static final int FROM_INDEX = 3;
+    private static final int TO_INDEX = 4;
     private final String filePath;
 
     public TaskStorage(String filePath) {
@@ -103,6 +109,7 @@ public class TaskStorage {
                 .collect(Collectors.joining(System.lineSeparator()));
         Files.write(path, content.getBytes(StandardCharsets.UTF_8),
                 StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING);
+        assert new File(filePath).exists() : "File should exist after writing tasks.";
     }
 }
 

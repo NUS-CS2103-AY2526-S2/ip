@@ -12,6 +12,7 @@ import jarvis.command.TodoCommand;
 import jarvis.command.UnmarkCommand;
 
 public class Parser {
+    private static final int COMMAND_SPLIT_LIMIT = 2;
     /**
      * Parses the user input and returns the corresponding Command object.
      *
@@ -25,7 +26,7 @@ public class Parser {
         }
 
         String trimmed = fullCommand.trim();
-        String[] parts = trimmed.split(" ", 2);
+        String[] parts = trimmed.split(" ", COMMAND_SPLIT_LIMIT);
         String commandWord = parts[0];
         String arguments = parts.length > 1 ? parts[1].trim() : "";
 

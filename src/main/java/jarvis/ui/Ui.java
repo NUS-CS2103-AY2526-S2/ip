@@ -7,6 +7,7 @@ import java.util.stream.IntStream;
 import jarvis.task.Task;
 
 public class Ui {
+    private static final int DISPLAY_INDEX_OFFSET = 1;
     public String showWelcome() {
         return "Welcome to Jarvis! How can I assist you today?";
     }
