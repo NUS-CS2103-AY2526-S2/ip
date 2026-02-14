@@ -1,5 +1,7 @@
 package ani;
 
+import java.util.Arrays;
+
 /**
  * FindCommand class to execute the finding of a task from the taskList.
  */
@@ -32,19 +34,19 @@ public class FindCommand extends Command {
 
         for (int i = 0; i < tasks.len(); i++) {
             String nameTask = tasks.getTask(i).getTaskName();
-            String[] words = nameTask.split(" ");
-            for (String word : words) {
-                if (word.equals(keyword)) {
-                    output.append(count)
-                            .append(". ")
-                            .append(tasks.getTask(i).toString())
-                            .append("\n");
-                    count++;
-                    break;
-                }
-            }
-        }
 
+            boolean contains = Arrays.stream(nameTask.split(" "))
+                    .anyMatch(word -> word.equals(keyword));
+
+            if (!contains) {
+                continue;
+            }
+            output.append(count)
+                    .append(". ")
+                    .append(tasks.getTask(i))
+                    .append("\n");
+            count++;
+        }
         output.append(ui.showLine());
         return output.toString();
     }

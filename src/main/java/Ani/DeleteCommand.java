@@ -27,11 +27,16 @@ public class DeleteCommand extends Command {
      * @throws AniException Exception thrown for invalid task number.
      */
     public String execute(TaskList tasks, Ui ui, Storage storage) throws IOException {
+
         if (deleteNum > Task.count) {
             throw new AniException("Please enter a valid task number");
         }
 
+        assert deleteNum > 0 : "deleteNum should be positive";
+        assert deleteNum <= tasks.len() : "deleteNum should be within the task list size";
+
         Task removed = tasks.getTask(deleteNum - 1);
+        assert removed != null: "Removed tasks should not be null";
         tasks.removeTask(deleteNum - 1);
         Task.count--;
 
