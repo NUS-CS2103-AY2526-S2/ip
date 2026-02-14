@@ -26,6 +26,8 @@ public class MarkCommand extends Command {
      * @throws IOException
      */
     public String execute(TaskList tasks, Ui ui, Storage storage) throws IOException {
+        assert tasks != null : "TaskList should not be null";
+
         if (num > Task.count) {
             throw new AniException("Please provide a valid task number");
         }

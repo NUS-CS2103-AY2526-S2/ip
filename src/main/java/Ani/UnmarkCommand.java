@@ -26,6 +26,7 @@ public class UnmarkCommand extends Command {
      * @throws IOException
      */
     public String execute(TaskList tasks, Ui ui, Storage storage) throws IOException {
+        assert tasks != null : "TaskList should not be null";
         tasks.getTask(num - 1).changeToUnmark();
 
         StringBuilder output = new StringBuilder();
