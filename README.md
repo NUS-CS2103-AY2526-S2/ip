@@ -104,5 +104,5 @@ bye
 ```
 Expected output:
 ```
-Goodbye! Have a great day!
+Goodbye! Have a great day
 ```
