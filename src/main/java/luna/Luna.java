@@ -3,11 +3,12 @@ package luna;
 import java.util.Scanner;
 import java.util.ArrayList;
 
-import luna.exception.LunaException;
 import luna.task.Task;
 import luna.task.Todo;
 import luna.task.Deadline;
 import luna.task.Event;
+import luna.exception.LunaException;
+import luna.storage.Storage;
 
 /**
  * Runs the Luna task manager.
@@ -15,6 +16,8 @@ import luna.task.Event;
  */
 public class Luna {
     private final ArrayList<Task> tasks = new ArrayList<>(100);
+    private final Storage storage = new Storage();
+
     private static final String LINE = "____________________________________________________________\n";
 
     private static final String DEADLINE_FORMAT_MESSAGE = "A deadline must include a description and end date in "
@@ -25,6 +28,18 @@ public class Luna {
             + "this format: event <desc> /from <start> /to <end>\n"
             + "Example: event project meeting /from Mon 2pm /to 4pm";
     
+    /**
+     * Creates a Luna instance and loads saved tasks from storage.
+     */
+    public Luna() {
+        System.out.println("DEBUG user.dir = " + System.getProperty("user.dir"));
+        try {
+            tasks.addAll(storage.load());
+        } catch (LunaException e) {
+            System.out.println("Warning: could not load saved tasks.");
+        }
+    }
+
     /**
      * Starts the application.
      *
@@ -109,6 +124,7 @@ public class Luna {
         }
 
         task.markDone();
+        storage.save(tasks);
         System.out.println("Nice! I've marked this task as done:");
         System.out.println(task);
     }
@@ -128,6 +144,7 @@ public class Luna {
         }
 
         task.markUndone();
+        storage.save(tasks);
         System.out.println("OK, I've marked this task as not done yet:");
         System.out.println(task);
     }
@@ -141,6 +158,7 @@ public class Luna {
     private void deleteTask(String input) throws LunaException {
         int index = parseIndex(input, "delete");
         Task task = tasks.remove(index);
+        storage.save(tasks);
 
         System.out.println("Noted. I've removed this task:");
         System.out.println(task);
@@ -254,6 +272,7 @@ public class Luna {
      */
     public void addTask(Task task) throws LunaException {
         tasks.add(task);
+        storage.save(tasks);
         System.out.println("Got it. I've added this task:");
         System.out.println(tasks.get(tasks.size() - 1));
         System.out.println("Now you have " + tasks.size() + " tasks in the list.");
