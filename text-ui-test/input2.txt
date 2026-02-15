@@ -1,0 +1,14 @@
+tldr
+todo eat food
+todo play soccer
+todo play piano
+mark 1
+list
+delete
+mark
+unmark
+delete 3
+list
+delete 1
+delete 1
+list
