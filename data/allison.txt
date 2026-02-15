@@ -1,0 +1,4 @@
+T|0|read book
+T|1|do notes
+T|0|send gift to xyz
+D|0|complete 3210|2026-01-30T23:59
