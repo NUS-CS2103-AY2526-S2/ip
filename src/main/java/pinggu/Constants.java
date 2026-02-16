@@ -20,4 +20,8 @@ public class Constants {
     //command types for GUI
     public static final String COMMAND_TYPE_DEFAULT = "default";
     public static final String COMMAND_TYPE_ADD = "add";
+
+    //image path
+    public static final String PINGGU_IMAGE_PATH = "/images/Pinggu.png";
+    public static final String TEEMO_IMAGE_PATH = "/images/Teemo.png";
 }

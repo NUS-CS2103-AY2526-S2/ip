@@ -10,6 +10,7 @@ import javafx.scene.image.Image;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.VBox;
 import javafx.util.Duration;
+import pinggu.Constants;
 import pinggu.Pinggu;
 
 /**
@@ -27,8 +28,8 @@ public class MainWindow extends AnchorPane {
 
     private Pinggu pinggu;
 
-    private Image userImage = new Image(this.getClass().getResourceAsStream("/images/Teemo.png"));
-    private Image pingguImage = new Image(this.getClass().getResourceAsStream("/images/Pinggu.png"));
+    private Image userImage = new Image(this.getClass().getResourceAsStream(Constants.TEEMO_IMAGE_PATH));
+    private Image pingguImage = new Image(this.getClass().getResourceAsStream(Constants.PINGGU_IMAGE_PATH));
 
     /**
      * Initializes scrollPane.
