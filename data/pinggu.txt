@@ -5,3 +5,4 @@ TODO | 0 | test2
 DEADLINE | 0 | test5 | 0000-01-26
 DEADLINE | 0 | test5 | 2026-03-31
 DEADLINE | 0 | test6 | 2026-02-28
+EVENT | 0 | test7 | 2027-01-28 | 2028-01-29
