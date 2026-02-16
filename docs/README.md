@@ -1,6 +1,6 @@
 # PingguPro User Guide
 
-![Product screenshot](docs/Ui.png)
+![Product screenshot](Ui.png)
 
 Meet **PingguPro**, a chatbot meant to keep track of your tasks!
 It's 
