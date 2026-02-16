@@ -83,8 +83,12 @@ public class TaskList {
      */
     public TaskList findTasks(String keyword) {
         assert keyword != null : "Keyword for finding tasks cannot be null";
+        //by ChatGPT: tweak to remove case-sensitivity for keywords
+        final String keywordLowerCase = keyword.toLowerCase();
+
         List<Task> filteredTasks = tasks.stream()
-                .filter(task -> task.getDescription().contains(keyword))
+                //by ChatGPT: tweak to be remove case sensitivity when looking through descriptions
+                .filter(task -> task.getDescription().toLowerCase().contains(keywordLowerCase))
                 .collect(Collectors.toList());
         return new TaskList(filteredTasks);
     }

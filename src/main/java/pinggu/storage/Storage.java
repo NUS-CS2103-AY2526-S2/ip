@@ -3,8 +3,11 @@ package pinggu.storage;
 import java.io.File;
 import java.io.FileWriter;
 import java.io.IOException;
-import java.util.Scanner;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 import pinggu.Constants;
 import pinggu.exception.PingguException;
@@ -48,20 +51,22 @@ public class Storage {
         return readTasksFromFile(file);
     }
 
+    //ChatGPT: Rewrite using java.nio.file.Files for cleaner IO and resource management
     private TaskList readTasksFromFile(File file) throws PingguException {
         TaskList taskList = new TaskList();
-        try (Scanner scanner = new Scanner(file)) {
-            while (scanner.hasNextLine()) {
-                String line = scanner.nextLine();
+        Path path = Paths.get(file.getPath());
+
+        try (Stream<String> stream = Files.lines(path)) {
+            stream.forEach(line -> {
                 try {
                     Task task = parseLine(line);
                     if (task != null) {
                         taskList.addTask(task);
                     }
                 } catch (Exception e) {
-                    System.out.println("Error parsing line" + line);
+                    System.out.println("Error parsing line " + line);
                 }
-            }
+            });
         } catch (Exception e) {
             throw new PingguException("Error reading file" + e.getMessage());
         }
