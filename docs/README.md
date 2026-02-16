@@ -1,6 +1,6 @@
 # PingguPro User Guide
 
-![Product screenshot](/docs/Ui.png)
+![Product screenshot](docs/Ui.png)
 
 Meet **PingguPro**, a chatbot meant to keep track of your tasks!
 It's 
@@ -114,8 +114,8 @@ Example input:
 Find a task based on keywords.
 
 Format: `find KEYWORD`
-- Keyword is case-insensitive, e.g `BOOK` will match to `book`
-- All tasks containing the keyword will be shown<br> e.g `book` will show
+- Keyword is case-insensitive, e.g. `BOOK` will match to `book`
+- All tasks containing the keyword will be shown<br> e.g. `book` will show
 results containing `book` and `books`
 
 ## Exit
