@@ -8,6 +8,11 @@
 /build/
 src/main/resources/docs/
 
+# Temporary files
+/temp/*
+*.class
+*.jar
+
 # MacOS custom attributes files created by Finder
 .DS_Store
 *.iml

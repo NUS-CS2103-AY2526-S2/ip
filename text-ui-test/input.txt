@@ -1,0 +1,29 @@
+list
+todo read book
+deadline return book /by 3/12/2019 18:00
+event meeting /from 2/12/2019 18:00 /to 5/8/2020 1:00
+list
+mark 1
+todo join sports club
+mark 4
+todo borrow book
+list
+deadline return book /by 5/12/2019 23:59
+sort
+todo
+unmark
+blah
+event project /from /to 5/8/2020 1:00
+event project /to 5/8/2020 1:00
+event project /from 2/12/2019 18:00
+event project /from 2/12/2019 18:00 /to
+event /from 2/12/2019 18:00 /to 5/8/2020 1:00
+event project /from 2-12-2019 18:00 /to 5-8-2020 1:00
+mark 10
+unmark 0
+delete read book
+delete 3
+delete 0
+find book
+clear
+bye

@@ -1,26 +1,27 @@
-# Duke project template
+[![Java CI](https://github.com/DenseLance-alt/ip/actions/workflows/gradle.yml/badge.svg)](https://github.com/DenseLance-alt/ip/actions/workflows/gradle.yml)
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+# Acknowledgements
 
-## Setting up in Intellij
+## Code Reuse
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+* For small code snippets that were reused, I have provided the relevant credits inline.
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+## AI Use
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+* I have used GitHub Copilot (Claude Haiku 4.5) to improve my code quality and create more JUnit tests. The prompt as well as the code that was added/modified is detailed in `AI.md`.
+
+## Image Resources
+
+* The images used are indirectly derived from the animation "JoJo's Bizarre Adventure: Diamond Is Unbreakable" by David Productions, based on the original manga series by Hirohiko Araki. The direct source of the images are listed below:
+  
+  * `hands.png`: https://www.youtube.com/watch?v=SJcP-qnYRMI
+  
+  * `hayato_kawajiri.png`: https://jojowiki.com/index.php?title=Category:Images_of_Hayato_Kawajiri&fileuntil=WSJDiUCards.jpg
+  
+  * `yoshikage_kira.png`: https://www.youtube.com/watch?v=hCqUw7g7KJg
+
+## User Guide Reuse
+
+* The `Quick Start` and `Usage` section is reused from [AB3 User Guide](https://se-education.org/addressbook-level3/UserGuide.html).
+
+* The table of contents, headers, overall structure of the user guide, and `FAQ` section is reused from [Dwight User Guide](https://lim-james.github.io/ip/).
