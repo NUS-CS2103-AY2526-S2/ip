@@ -15,3 +15,11 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+*.class
+.prettierrc
+node_modules
+package-lock.json
+package.json
+data
+gradle.properties
