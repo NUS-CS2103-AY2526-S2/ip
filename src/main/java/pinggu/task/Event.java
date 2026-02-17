@@ -5,6 +5,7 @@ import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 
 import pinggu.Constants;
+import pinggu.Pinggu;
 import pinggu.exception.PingguException;
 import pinggu.parser.Parser;
 
@@ -49,6 +50,10 @@ public class Event extends Task {
         this.setDescription(description);
         this.from = LocalDate.parse(from);
         this.to = LocalDate.parse(to);
+
+        if (this.to.isBefore(this.from)) {
+            throw new PingguException("End date must be before start date!");
+        }
     }
 
     /**

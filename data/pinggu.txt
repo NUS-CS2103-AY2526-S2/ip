@@ -1,6 +1,6 @@
 TODO | 1 | Read a book
 DEADLINE | 0 | submit homeworky | 2026-02-28
-EVENT | 0 | family gathering | 2026-02-17 | 2026-02-18
 TODO | 0 | complete homework
-DEADLINE | 0 | Math project | 2026-01-20
 EVENT | 0 | Science Fair | 2026-01-20 | 2026-01-21
+EVENT | 0 | test1 | 2026-01-26 | 2026-01-26
+EVENT | 0 | test1 | 2026-01-26 | 2026-01-28
