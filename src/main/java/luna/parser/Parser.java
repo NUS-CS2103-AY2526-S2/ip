@@ -133,4 +133,20 @@ public class Parser {
 
         return num - 1;
     }
+
+    /**
+     * Parses the keyword for the user command {@code find}.
+     *
+     * @param rest rest of user input after {@code find}
+     * @return keyword to search for
+     * @throws LunaException if the keyword is missing
+     */
+    public static String parseKeyword(String rest) throws LunaException {
+        String keyword = (rest == null) ? "" : rest.trim();
+        if (keyword.isEmpty()) {
+            throw new LunaException("Please provide a keyword to search for. Example: find book");
+        }
+        return keyword;
+    }
+
 }

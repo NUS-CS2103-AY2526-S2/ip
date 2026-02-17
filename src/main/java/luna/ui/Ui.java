@@ -1,5 +1,6 @@
 package luna.ui;
 
+import java.util.List;
 import java.util.Scanner;
 
 import luna.task.Task;
@@ -69,6 +70,22 @@ public class Ui {
         System.out.println("Here are the tasks in your list:");
         for (int i = 0; i < tasks.size(); i++) {
             System.out.println((i + 1) + ". " + tasks.get(i));
+        }
+    }
+
+    /**
+     * Prints all tasks in {@code matchingTasks}.
+     *
+     * @param matchingTasks list of matching tasks
+     */
+    public void showMatchingTasks(List<Task> matchingTasks) {
+        if (matchingTasks.isEmpty()) {
+            System.out.println("(No matching tasks found.)");
+            return;
+        }
+        System.out.println("Here are the matching tasks in your list:");
+        for (int i = 0; i < matchingTasks.size(); i++) {
+            System.out.println((i + 1) + ". " + matchingTasks.get(i));
         }
     }
 
