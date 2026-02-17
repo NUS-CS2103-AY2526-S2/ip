@@ -2,15 +2,15 @@ package luna;
 
 import java.time.LocalDate;
 
-import luna.task.Task;
-import luna.task.Todo;
+import luna.exception.LunaException;
+import luna.parser.Parser;
+import luna.storage.Storage;
 import luna.task.Deadline;
 import luna.task.Event;
+import luna.task.Task;
 import luna.task.TaskList;
+import luna.task.Todo;
 import luna.ui.Ui;
-import luna.parser.Parser;
-import luna.exception.LunaException;
-import luna.storage.Storage;
 
 /**
  * Runs the Luna task manager.
@@ -20,7 +20,7 @@ public class Luna {
     private final TaskList tasks;
     private final Storage storage = new Storage();
     private final Ui ui = new Ui();
-    
+
     /**
      * Creates a Luna instance and loads saved tasks from storage.
      */

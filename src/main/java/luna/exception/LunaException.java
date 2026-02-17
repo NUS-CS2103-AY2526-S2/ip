@@ -2,7 +2,7 @@ package luna.exception;
 
 /**
  * Represents exceptions thrown by Luna.
- * 
+ *
  * <p>Typical error scenarios include:
  * <ul>
  *   <li>User enters an unrecognized command</li>
