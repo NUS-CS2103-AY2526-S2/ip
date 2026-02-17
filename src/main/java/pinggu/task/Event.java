@@ -5,7 +5,6 @@ import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 
 import pinggu.Constants;
-import pinggu.Pinggu;
 import pinggu.exception.PingguException;
 import pinggu.parser.Parser;
 
@@ -62,14 +61,19 @@ public class Event extends Task {
      * @param description The description of the event.
      * @param from The start date of the event.
      * @param to The end date of the event.
+     * @throws PingguException If end date in save file has a date before start date.
      */
-    public Event(String description, String from, String to) {
+    public Event(String description, String from, String to) throws PingguException {
         super(description);
         assert from != null : "From date string should not be null";
         assert to != null : "To date string should not be null";
         //expects yyyy-mm-dd format
         this.from = LocalDate.parse(from);
         this.to = LocalDate.parse(to);
+
+        if (this.to.isBefore(this.from)) {
+            throw new PingguException("End date is before start date in save file.");
+        }
     }
     @Override
     public String toString() {

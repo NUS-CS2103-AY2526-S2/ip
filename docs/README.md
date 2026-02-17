@@ -56,6 +56,7 @@ Events have a description, start and end date.
 
 Format: `event DESCRIPTION /from YYYY-MM-DD /to YYYY-MM-DD`
 - All fields must be provided.
+- Date for `/to YYYY-MM-DD` must end after the start date `/from YYYY-MM-DD`
 
 Example input:
 - `event Science Fair /from 2026-01-20 /to 2026-01-21`

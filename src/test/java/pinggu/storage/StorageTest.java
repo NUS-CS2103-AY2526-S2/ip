@@ -23,7 +23,7 @@ public class StorageTest {
     Path tempDirectory;
 
     @Test
-    public void saveAndLoad_validTasks_success() {
+    public void saveAndLoad_validTasks_success() throws PingguException {
         String fileName = "test_save.txt";
         Storage storage = new Storage(tempDirectory.toString(), fileName);
 

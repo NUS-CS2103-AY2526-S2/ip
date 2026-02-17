@@ -104,7 +104,7 @@ public class Storage {
         }
     }
 
-    private Task parseLine(String line) {
+    private Task parseLine(String line) throws PingguException {
         assert line != null : "Line from file should not be null";
         String[] parts = line.split(Constants.SAVEFILE_DELIMITER);
         if (parts.length < 3) {
