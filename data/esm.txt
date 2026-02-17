@@ -1,0 +1,6 @@
+T |  | read
+T | X | write a book
+T |  | cook
+D | X | write a book | 2026-02-03
+D |  | do assignment | 2026-03-04
+E |  | festival | 2026-03-04 | 2026-03-05
