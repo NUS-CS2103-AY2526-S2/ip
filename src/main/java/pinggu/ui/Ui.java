@@ -111,6 +111,9 @@ public class Ui {
      * @return Message showing tasks with the keyword.
      */
     public String showFindMessage(TaskList tasks) {
+        if (tasks.getSize() == 0) {
+            return format("Pinggu has no tasks to show you.");
+        }
         return formatTaskList(tasks);
     }
 
