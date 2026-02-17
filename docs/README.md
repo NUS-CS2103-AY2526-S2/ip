@@ -7,7 +7,9 @@ It's
 - text-based
 - easy to learn
 - *SUPER FAST* to use!
+
 ***
+
 # Features
 - Add tasks (Todos, Deadlines, Events)
 - List tasks
