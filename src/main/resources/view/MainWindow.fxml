@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import originalnamebot.ui.*?>
+
+<AnchorPane maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="600.0"
+            prefWidth="400.0"
+            styleClass="root"
+            stylesheets="@../css/main.css"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="originalnamebot.ui.MainWindow">
+    <children>
+        <ChatView fx:id="chatView"
+                  prefHeight="558.0"
+                  prefWidth="400.0"
+                  AnchorPane.bottomAnchor="43.0"
+                  AnchorPane.leftAnchor="0.0"
+                  AnchorPane.rightAnchor="0.0"
+                  AnchorPane.topAnchor="0.0"/>
+        <TextField fx:id="userInput"
+                   layoutX="-1.0" layoutY="558.0"
+                   onAction="#handleUserInput"
+                   prefHeight="43.0"
+                   prefWidth="335.0"
+                   styleClass="text-field"
+                   AnchorPane.bottomAnchor="1.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="76.0"/>
+        <Button fx:id="sendButton"
+                layoutX="333.0"
+                layoutY="558.0"
+                mnemonicParsing="false"
+                onAction="#handleUserInput"
+                prefHeight="43.0"
+                prefWidth="76.0"
+                styleClass="button"
+                text="Send"
+                AnchorPane.bottomAnchor="1.0"
+                AnchorPane.rightAnchor="0.0"/>
+
+    </children>
+</AnchorPane>
