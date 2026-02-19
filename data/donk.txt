@@ -1,0 +1,6 @@
+D | 0 | AAA | tmr
+D | 1 | DEADLINE | Sunday
+D | 0 | kms | tomorrow
+E | 1 | project meeting | Mon 2pm | 4pm
+T | 0 | task 1
+D | 0 | too much work | Today
