@@ -83,7 +83,7 @@ public class Parser {
         String[] deadlineParts = input.split(ARGUMENT_DELIMITER, DEADLINE_PARTS);
 
         if (deadlineParts.length < DEADLINE_PARTS) {
-            throw new InvalidInputException("(format) deadline <description> /by <deadline>");
+            throw new InvalidInputException("(format) deadline <description> /by <due date>");
         }
 
         String description = parseDescription(deadlineParts[0]);

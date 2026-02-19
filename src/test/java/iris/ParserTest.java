@@ -35,7 +35,7 @@ public class ParserTest {
                     Parser.parse("deadline description"));
             fail();
         } catch (InvalidInputException e) {
-            assertEquals("Invalid input: (format) deadline <description> /by <deadline>", e.getMessage());
+            assertEquals("Invalid input: (format) deadline <description> /by <due date>", e.getMessage());
         }
     }
 
