@@ -1,0 +1,25 @@
+list
+todo read book
+deadline return book /by Sunday
+event project meeting /from Mon 2pm /to 4pm
+list
+blah
+todo
+deadline return book
+event project meeting /from Mon 2pm
+mark
+mark xyz
+mark 100
+unmark
+unmark xyz
+unmark 100
+list
+mark 1
+unmark 1
+delete
+delete xyz
+delete 100
+list
+delete 1
+list
+bye

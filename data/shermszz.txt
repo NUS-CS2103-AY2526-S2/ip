@@ -1,0 +1,4 @@
+E | 1 | say hello | 2025-01-01 | 2026-01-01
+D | 1 | setup gradle | 2025-01-29
+D | 0 | hello | 2026-02-05
+T | 0 | read book

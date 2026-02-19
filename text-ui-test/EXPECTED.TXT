@@ -1,7 +1,70 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+--------------------------------------
+Hello! I'm Shermszz
+What can I do for you?
 
+--------------------------------------
+Here are the tasks in your list:
+Got it. I've added this task:
+[T][] read book
+Now you have 1 tasks in the list
+--------------------------------------
+Got it. I've added this task:
+[D][] return book (by: Sunday)
+Now you have 2 tasks in the list
+--------------------------------------
+Got it. I've added this task:
+[E][] project meeting (from: Mon 2pm to: 4pm)
+Now you have 3 tasks in the list
+--------------------------------------
+Here are the tasks in your list:
+1. [T][] read book
+2. [D][] return book (by: Sunday)
+3. [E][] project meeting (from: Mon 2pm to: 4pm)
+Unknown Command Error: Your command "blah" is invalid.
+--------------------------------------
+Todo Format Error: Please enter a valid todo format as follows: todo <description>
+--------------------------------------
+Deadline Format Error: Please enter a valid deadline format as follows: deadline <description> /by <due date>
+--------------------------------------
+Event Format Error: Please enter a valid event format as follows: event <description>  /from <start date> /to <due date>
+--------------------------------------
+Mark Format Error: You must specify a task to mark after typing "mark"
+--------------------------------------
+Mark Format Error: Please specify a valid task ID number.
+--------------------------------------
+Mark Format Error: Cannot mark task with ID = 100. It does not exist.
+--------------------------------------
+Mark Format Error: You must specify a task to unmark after typing "unmark"
+--------------------------------------
+Mark Format Error: Please specify a valid task ID number.
+--------------------------------------
+Mark Format Error: Cannot unmark task with ID =  100. It does not exist.
+--------------------------------------
+Here are the tasks in your list:
+1. [T][] read book
+2. [D][] return book (by: Sunday)
+3. [E][] project meeting (from: Mon 2pm to: 4pm)
+Nice! I've marked this task as done:
+[T][X] read book
+Ok, I've unmarked this task to be not done yet:
+[T][] read book
+Delete Format Exception: You must specify a task to delete after typing "delete"
+--------------------------------------
+Delete Format Exception: Please specify a valid task ID number.
+--------------------------------------
+Delete Format Exception: Cannot delete task with ID =  100. It does not exist.
+--------------------------------------
+Here are the tasks in your list:
+1. [T][] read book
+2. [D][] return book (by: Sunday)
+3. [E][] project meeting (from: Mon 2pm to: 4pm)
+Noted. I've removed this task:
+[T][] read book
+Now you have 2 tasks in the list.
+Here are the tasks in your list:
+1. [D][] return book (by: Sunday)
+2. [E][] project meeting (from: Mon 2pm to: 4pm)
+--------------------------------------
+Bye. Hope to see you again soon!
+
+--------------------------------------
