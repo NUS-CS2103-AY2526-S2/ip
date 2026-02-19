@@ -2,7 +2,7 @@
 
 ![Product Screenshot](https://lzynatalie.github.io/ip/Ui.png)
 
-Need an assistant to help you manage your tasks? **Iris** has got you covered!
+Need an assistant to help you manage your tasks? _**Iris** has got you covered!_
 
 Iris is an interactive chatbot designed to help you manage your tasks efficiently. 
 With Iris, you can easily **add, view, and find** your tasks using simple commands.
@@ -20,7 +20,7 @@ With Iris, you can easily **add, view, and find** your tasks using simple comman
   * [Clearing all tasks: `clear`](#clearing-all-tasks-clear)
   * [Saving the data](#saving-the-data)
 * [Command summary](#command-summary)
-___
+
 
 # Features
 
@@ -126,7 +126,7 @@ Format: `clear`
 
 Task data are saved in the hard disk automatically after any command that changes the data. 
 There is no need to save manually.
-___
+
 
 # Command summary
 
