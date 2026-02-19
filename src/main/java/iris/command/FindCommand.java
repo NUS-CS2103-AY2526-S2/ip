@@ -28,7 +28,7 @@ public class FindCommand extends Command {
         TaskList matchingTasks = taskList.getMatchingTasks(description);
 
         if (matchingTasks.getNumTasks() == 0) {
-            return "There are no tasks containing the description \"" + description + "\".";
+            return "There are no tasks containing the description '" + description + "'.";
         } else {
             return "Here are the matching tasks in your list:\n" + matchingTasks;
         }

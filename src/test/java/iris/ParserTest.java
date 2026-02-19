@@ -17,6 +17,9 @@ public class ParserTest {
 
         assertEquals(new DeadlineCommand("description", "2025-01-01 00:00"),
                 Parser.parse("deadline description/by 2025-01-01 00:00"));
+
+        assertEquals(new DeadlineCommand("description", "2025-01-01 00:00"),
+                Parser.parse("deadline description /by2025-01-01 00:00"));
     }
 
     @Test
@@ -32,29 +35,18 @@ public class ParserTest {
                     Parser.parse("deadline description"));
             fail();
         } catch (InvalidInputException e) {
-            assertEquals("Invalid input: Please provide a deadline.", e.getMessage());
+            assertEquals("Invalid input: (format) deadline <description> /by <deadline>", e.getMessage());
         }
     }
 
     @Test
-    public void parseDeadline_missingCommand_exceptionThrown() {
+    public void parseDeadline_missingPrefix_exceptionThrown() {
         try {
             assertEquals(new DeadlineCommand("", ""),
                     Parser.parse("deadline description /"));
             fail();
         } catch (InvalidInputException e) {
-            assertEquals("Invalid input: Please provide a deadline.", e.getMessage());
-        }
-    }
-
-    @Test
-    public void parseDeadline_missingSpace_exceptionThrown() {
-        try {
-            assertEquals(new DeadlineCommand("", ""),
-                    Parser.parse("deadline description /by2025-01-01 00:00"));
-            fail();
-        } catch (InvalidInputException e) {
-            assertEquals("Invalid input: Please provide a deadline.", e.getMessage());
+            assertEquals("Invalid input: Please provide a deadline using '/by'.", e.getMessage());
         }
     }
 
@@ -65,7 +57,7 @@ public class ParserTest {
                     Parser.parse("deadline description /due 2025-01-01 00:00"));
             fail();
         } catch (InvalidInputException e) {
-            assertEquals("Invalid input: Please provide a deadline.", e.getMessage());
+            assertEquals("Invalid input: Please provide a deadline using '/by'.", e.getMessage());
         }
     }
 }
