@@ -16,9 +16,16 @@ import iris.command.UnmarkCommand;
 import iris.exception.InvalidInputException;
 
 /**
- * This class provides a single static method to parse user commands.
+ * Parses raw user input into executable {@link Command} objects.
  */
 public class Parser {
+    private static final int COMMAND_PARTS = 2;
+    private static final int DEADLINE_PARTS = 2;
+    private static final int EVENT_PARTS = 3;
+    private static final String DEADLINE_PREFIX = "by";
+    private static final String EVENT_FROM_PREFIX = "from";
+    private static final String EVENT_TO_PREFIX = "to";
+    private static final String ARGUMENT_DELIMITER = "/";
 
     /**
      * Parses command input by the user.
@@ -28,8 +35,8 @@ public class Parser {
      * @throws InvalidInputException If an invalid input was provided.
      */
     public static Command parse(String fullCommand) throws InvalidInputException {
-        String[] inputs = splitCommand(fullCommand);
-        String command = inputs[0];
+        String[] inputs = fullCommand.split(" ", COMMAND_PARTS);
+        String command = inputs[0].toLowerCase();
         String input = inputs.length > 1 ? inputs[1] : "";
 
         return switch (command) {
@@ -60,42 +67,42 @@ public class Parser {
         return input.strip();
     }
 
-    private static String parseArgument(String input) {
-        return input.split(" ", 2)[1].strip();
+    private static String parseArgument(String input, String prefix) throws InvalidInputException {
+        if (!input.startsWith(prefix)) {
+            switch (prefix) {
+            case DEADLINE_PREFIX -> throw new InvalidInputException("Please provide a deadline using '/by'.");
+            case EVENT_FROM_PREFIX -> throw new InvalidInputException("Please provide a start time using '/from'.");
+            case EVENT_TO_PREFIX -> throw new InvalidInputException("Please provide an end time using '/to'.");
+            default -> throw new InvalidInputException("Invalid argument prefix.");
+            }
+        }
+        return input.substring(prefix.length()).strip();
     }
 
     private static DeadlineCommand parseDeadline(String input) throws InvalidInputException {
-        String[] deadlineParts = splitArguments(input, 2);
+        String[] deadlineParts = input.split(ARGUMENT_DELIMITER, DEADLINE_PARTS);
 
-        if (deadlineParts.length < 2 || !deadlineParts[1].startsWith("by ")) {
-            throw new InvalidInputException("Please provide a deadline.");
+        if (deadlineParts.length < DEADLINE_PARTS) {
+            throw new InvalidInputException("(format) deadline <description> /by <deadline>");
         }
 
         String description = parseDescription(deadlineParts[0]);
-        String by = parseArgument(deadlineParts[1]);
+        String by = parseArgument(deadlineParts[1], DEADLINE_PREFIX);
 
         return new DeadlineCommand(description, by);
     }
 
     private static EventCommand parseEvent(String input) throws InvalidInputException {
-        String[] eventParts = splitArguments(input, 3);
+        String[] eventParts = input.split(ARGUMENT_DELIMITER, EVENT_PARTS);
 
-        if (eventParts.length < 3 || !eventParts[1].startsWith("from ") || !eventParts[2].startsWith("to ")) {
-            throw new InvalidInputException("Please provide a start and end time.");
+        if (eventParts.length < EVENT_PARTS) {
+            throw new InvalidInputException("(format) event <description> /from <start> /to <end>");
         }
 
         String description = parseDescription(eventParts[0]);
-        String from = parseArgument(eventParts[1]);
-        String to = parseArgument(eventParts[2]);
+        String from = parseArgument(eventParts[1], EVENT_FROM_PREFIX);
+        String to = parseArgument(eventParts[2], EVENT_TO_PREFIX);
 
         return new EventCommand(description, from, to);
-    }
-
-    private static String[] splitCommand(String fullCommand) {
-        return fullCommand.split(" ", 2);
-    }
-
-    private static String[] splitArguments(String input, int numArgs) {
-        return input.split("/", numArgs);
     }
 }
