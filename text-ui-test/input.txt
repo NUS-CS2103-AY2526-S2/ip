@@ -1,0 +1,13 @@
+todo Buy Milk
+deadline Homework /by 2/12/2019 1800
+deadline Return book /by 2019-12-15 14:30
+event Project /from 2/1/2020 0900 /to 3/1/2020 1700
+list
+mark 1
+unmark 1
+event Meeting /from 2019-12-02 10:00 /to 2019-12-02 11:00
+list
+delete 2
+list
+help
+bye
