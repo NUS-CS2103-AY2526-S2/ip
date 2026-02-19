@@ -33,14 +33,14 @@ public class Storage {
     public List<Task> load() throws IrisException {
         ArrayList<Task> tasks = new ArrayList<>();
 
-        boolean fileCreated;
+        boolean isFileCreated;
         try {
-            fileCreated = createFile();
+            isFileCreated = createFile();
         } catch (IOException e) {
             throw new IrisException("Oops, failed to load tasks.");
         }
 
-        if (fileCreated) {
+        if (isFileCreated) {
             return tasks;
         }
 

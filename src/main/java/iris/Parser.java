@@ -9,6 +9,7 @@ import iris.command.ExitCommand;
 import iris.command.FindCommand;
 import iris.command.ListCommand;
 import iris.command.MarkCommand;
+import iris.command.RemindCommand;
 import iris.command.ToDoCommand;
 import iris.command.UnknownCommand;
 import iris.command.UnmarkCommand;
@@ -41,6 +42,7 @@ public class Parser {
         case "event" -> parseEvent(input);
         case "delete" -> new DeleteCommand(parseIndex(input));
         case "find" -> new FindCommand(parseDescription(input));
+        case "remind" -> new RemindCommand();
         case "clear" -> new ClearCommand();
         default -> new UnknownCommand();
         };
