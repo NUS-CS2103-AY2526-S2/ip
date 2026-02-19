@@ -27,7 +27,7 @@ public class Deadline extends Task {
 
     @Override
     public String toString() {
-        String formattedDate = by.format(DateTimeFormatter.ofPattern("MMM dd yyyy"));
-        return "[D]" + super.toString() + " (by: " + formattedDate + ")";
+        return "[D]" + super.toString() + " (by: " + by + ")";
     }
+
 }

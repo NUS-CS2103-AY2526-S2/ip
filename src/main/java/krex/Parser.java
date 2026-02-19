@@ -16,8 +16,8 @@ public class Parser {
      * @return A Command representing the user's instruction.
      * @throws KrexException If the input command is invalid.
      */
-
     public static Command parse(String input) throws KrexException {
+        assert input != null : "input must not be null";
         String trimmed = input.trim();
 
         if (trimmed.equals("bye")) {
@@ -48,14 +48,22 @@ public class Parser {
         }
 
         if (trimmed.startsWith("deadline")) {
-            String[] parts = parseDeadline(trimmed); // [desc, by]
+            String[] parts = parseDeadline(trimmed); // [desc, byStr, placeOrNull]
             LocalDate by = parseDate(parts[1]);
-            return Command.add(CommandType.DEADLINE, new Deadline(parts[0], by));
+            Deadline d = new Deadline(parts[0], by);
+            if (parts[2] != null) {
+                d.setPlace(parts[2]);
+            }
+            return Command.add(CommandType.DEADLINE, d);
         }
 
         if (trimmed.startsWith("event")) {
-            String[] parts = parseEvent(trimmed); // [desc, from, to]
-            return Command.add(CommandType.EVENT, new Event(parts[0], parts[1], parts[2]));
+            String[] parts = parseEvent(trimmed); // [desc, from, to, placeOrNull]
+            Event e = new Event(parts[0], parts[1], parts[2]);
+            if (parts[3] != null) {
+                e.setPlace(parts[3]);
+            }
+            return Command.add(CommandType.EVENT, e);
         }
 
         if (trimmed.startsWith("find ")) {
@@ -89,27 +97,71 @@ public class Parser {
         return desc;
     }
 
+    // Returns [desc, byStr, placeOrNull]
     private static String[] parseDeadline(String input) throws KrexException {
         String body = input.substring("deadline".length()).trim();
         String[] split = body.split(" /by ", 2);
         if (split.length < 2 || split[0].trim().isEmpty() || split[1].trim().isEmpty()) {
-            throw new KrexException("OOPS!!! Usage: deadline <desc> /by <yyyy-mm-dd>");
+            throw new KrexException("OOPS!!! Usage: deadline <desc> /by <yyyy-mm-dd> [/at <place>]");
         }
-        return new String[] { split[0].trim(), split[1].trim() };
+
+        String desc = split[0].trim();
+        String byAndMaybePlace = split[1].trim();
+
+        String byStr = byAndMaybePlace;
+        String place = null;
+
+        if (byAndMaybePlace.contains(" /at ")) {
+            String[] parts = byAndMaybePlace.split(" /at ", 2);
+            byStr = parts[0].trim();
+            place = parts[1].trim();
+            if (place.isEmpty()) {
+                throw new KrexException("OOPS!!! Place after /at cannot be empty.");
+            }
+        }
+
+        if (byStr.isEmpty()) {
+            throw new KrexException("OOPS!!! Usage: deadline <desc> /by <yyyy-mm-dd> [/at <place>]");
+        }
+
+        return new String[] { desc, byStr, place };
     }
 
+    // Returns [desc, from, to, placeOrNull]
     private static String[] parseEvent(String input) throws KrexException {
         String body = input.substring("event".length()).trim();
         String[] first = body.split(" /from ", 2);
         if (first.length < 2 || first[0].trim().isEmpty()) {
-            throw new KrexException("OOPS!!! Usage: event <desc> /from <start> /to <end>");
+            throw new KrexException("OOPS!!! Usage: event <desc> /from <start> /to <end> [/at <place>]");
         }
+
         String desc = first[0].trim();
+
         String[] second = first[1].split(" /to ", 2);
         if (second.length < 2 || second[0].trim().isEmpty() || second[1].trim().isEmpty()) {
-            throw new KrexException("OOPS!!! Usage: event <desc> /from <start> /to <end>");
+            throw new KrexException("OOPS!!! Usage: event <desc> /from <start> /to <end> [/at <place>]");
         }
-        return new String[] { desc, second[0].trim(), second[1].trim() };
+
+        String from = second[0].trim();
+        String toAndMaybePlace = second[1].trim();
+
+        String to = toAndMaybePlace;
+        String place = null;
+
+        if (toAndMaybePlace.contains(" /at ")) {
+            String[] parts = toAndMaybePlace.split(" /at ", 2);
+            to = parts[0].trim();
+            place = parts[1].trim();
+            if (place.isEmpty()) {
+                throw new KrexException("OOPS!!! Place after /at cannot be empty.");
+            }
+        }
+
+        if (to.isEmpty()) {
+            throw new KrexException("OOPS!!! Usage: event <desc> /from <start> /to <end> [/at <place>]");
+        }
+
+        return new String[] { desc, from, to, place };
     }
 
     public static LocalDate parseDate(String s) throws KrexException {

@@ -120,7 +120,7 @@ public class Storage {
     }
 
     private String formatTaskForSave(Task t) {
-        String doneFlag = t.isDone() ? "1" : "0";
+        String doneFlag = t.getStatusIcon().equals("X") ? "1" : "0";
 
         if (t instanceof Todo) {
             Todo todo = (Todo) t;
