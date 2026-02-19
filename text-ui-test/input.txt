@@ -1,0 +1,22 @@
+list
+unmark 3
+list
+mark 1
+mark 3
+list
+unmark 3
+unmark 1
+list
+todo
+blah
+delete 3
+delete 1
+delete 1
+list
+todo borrow book
+deadline return book /by 2019-10-15
+event project meeting /from 2019-10-15 /to 2019-10-16
+deadline do homework /by no idea :-p
+mark 3
+list
+bye
