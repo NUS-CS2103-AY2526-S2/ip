@@ -1,5 +1,7 @@
 package iris.task;
 
+import java.time.LocalDateTime;
+
 /**
  * Represents a task to be done.
  */
@@ -35,9 +37,13 @@ public abstract class Task {
         return isDone;
     }
 
+    public abstract boolean isWithinTimeRange(LocalDateTime start, LocalDateTime end);
+
     public String getDescription() {
         return description;
     }
+
+    public abstract TaskType getTaskType();
 
     public abstract String toSaveDataFormat();
 

@@ -33,14 +33,14 @@ public class Storage {
     public List<Task> load() throws IrisException {
         ArrayList<Task> tasks = new ArrayList<>();
 
-        boolean fileCreated;
+        boolean isFileCreated;
         try {
-            fileCreated = createFile();
+            isFileCreated = createFile();
         } catch (IOException e) {
             throw new IrisException("Oops, failed to load tasks.");
         }
 
-        if (fileCreated) {
+        if (isFileCreated) {
             return tasks;
         }
 
@@ -56,10 +56,10 @@ public class Storage {
             String[] taskParts = task.split(" \\| ");
             boolean isDone = taskParts[1].equals("1");
             switch (taskParts[0]) {
-                case "T" -> loadToDoTask(tasks, taskParts[2], isDone);
-                case "D" -> loadDeadlineTask(tasks, taskParts[2], isDone, taskParts[3]);
-                case "E" -> loadEventTask(tasks, taskParts[2], isDone, taskParts[3], taskParts[4]);
-                default -> throw new IrisException("Unknown task type");
+            case "T" -> loadToDoTask(tasks, taskParts[2], isDone);
+            case "D" -> loadDeadlineTask(tasks, taskParts[2], isDone, taskParts[3]);
+            case "E" -> loadEventTask(tasks, taskParts[2], isDone, taskParts[3], taskParts[4]);
+            default -> throw new IrisException("Unknown task type");
             }
         }
 

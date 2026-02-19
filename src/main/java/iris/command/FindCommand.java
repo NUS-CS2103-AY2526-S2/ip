@@ -25,12 +25,12 @@ public class FindCommand extends Command {
             throw new InvalidCommandException("There are no tasks right now.");
         }
 
-        TaskList tasks = taskList.findTasks(description);
+        TaskList matchingTasks = taskList.getMatchingTasks(description);
 
-        if (tasks.getNumTasks() == 0) {
+        if (matchingTasks.getNumTasks() == 0) {
             return "There are no tasks containing the description \"" + description + "\".";
         } else {
-            return "Here are the matching tasks in your list:\n" + tasks;
+            return "Here are the matching tasks in your list:\n" + matchingTasks;
         }
     }
 }

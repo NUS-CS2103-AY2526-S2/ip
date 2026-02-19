@@ -27,6 +27,16 @@ public class DeadlineTask extends Task {
     }
 
     @Override
+    public boolean isWithinTimeRange(LocalDateTime start, LocalDateTime end) {
+        return by.isAfter(start) && by.isBefore(end);
+    }
+
+    @Override
+    public TaskType getTaskType() {
+        return TaskType.DEADLINE;
+    }
+
+    @Override
     public String toSaveDataFormat() {
         String status = super.isDone() ? "1" : "0";
         return "D | " + status + " | " + super.getDescription() + " | " + StringFormatter.toInputDateTimeFormat(by);

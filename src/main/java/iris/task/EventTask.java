@@ -30,6 +30,16 @@ public class EventTask extends Task {
     }
 
     @Override
+    public boolean isWithinTimeRange(LocalDateTime start, LocalDateTime end) {
+        return from.isAfter(start) && from.isBefore(end);
+    }
+
+    @Override
+    public TaskType getTaskType() {
+        return TaskType.EVENT;
+    }
+
+    @Override
     public String toSaveDataFormat() {
         String status = super.isDone() ? "1" : "0";
         return "E | " + status + " | " + super.getDescription() + " | "

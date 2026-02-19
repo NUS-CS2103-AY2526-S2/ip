@@ -1,5 +1,7 @@
 package iris;
 
+import java.time.Duration;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -55,7 +57,7 @@ public class TaskList {
      * @param description Task description string.
      * @return TaskList containing matching tasks.
      */
-    public TaskList findTasks(String description) {
+    public TaskList getMatchingTasks(String description) {
         assert !description.isEmpty() : "Description should not be empty";
 
         TaskList matchingTasks = new TaskList();
@@ -65,6 +67,23 @@ public class TaskList {
             }
         }
         return matchingTasks;
+    }
+
+    public TaskList getTasksDue(Duration duration) {
+        LocalDateTime now = LocalDateTime.now();
+        LocalDateTime durationFromNow = now.plus(duration);
+
+        return getTasksWithinTimeRange(now, durationFromNow);
+    }
+
+    private TaskList getTasksWithinTimeRange(LocalDateTime start, LocalDateTime end) {
+        TaskList tasksWithinTimeRange = new TaskList();
+        for (Task task : tasks) {
+            if (task.isWithinTimeRange(start, end)) {
+                tasksWithinTimeRange.addTask(task);
+            }
+        }
+        return tasksWithinTimeRange;
     }
 
     /**
