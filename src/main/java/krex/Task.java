@@ -3,7 +3,7 @@ package krex;
 public abstract class Task {
     protected String description;
     protected boolean isDone;
-    protected String place; // NEW
+    protected String place;
 
     public Task(String description) {
         assert description != null : "description must not be null";
@@ -12,17 +12,27 @@ public abstract class Task {
         this.place = null;
     }
 
-    public void setPlace(String place) {
-        this.place = place;
+    // ===== Getters =====
+
+    public String getDescription() {
+        return description;
+    }
+
+    public boolean isDone() {   // <-- added
+        return isDone;
     }
 
     public String getPlace() {
         return place;
     }
 
-    public String getDescription() {
-        return description;
+    // ===== Setters =====
+
+    public void setPlace(String place) {
+        this.place = place;
     }
+
+    // ===== Marking =====
 
     public void markDone() {
         isDone = true;
@@ -31,6 +41,12 @@ public abstract class Task {
     public void markUndone() {
         isDone = false;
     }
+
+    public void unmarkDone() {   // <-- added (compatibility method)
+        markUndone();
+    }
+
+    // ===== Display Helpers =====
 
     public String getStatusIcon() {
         return (isDone ? "X" : " ");

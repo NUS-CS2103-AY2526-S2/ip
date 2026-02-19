@@ -62,7 +62,7 @@ public class Krex {
 
             case UNMARK: {
                 Task t = taskList.get(cmd.index);
-                t.markUndone();
+                t.markUndone(); // was unmarkDone()
                 storage.save(taskList.getTasks());
                 return "OK, I've marked this task as not done yet:\n  " + t;
             }
