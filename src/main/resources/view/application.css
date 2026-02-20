@@ -1,0 +1,62 @@
+/* Chill and Reliable Task Buddy: soft palette, relaxed feel */
+
+/* Chat container: padding and consistent spacing; allow asymmetric alignment */
+#dialogContainer {
+    -fx-padding: 12 14 12 14;
+    -fx-spacing: 6;
+}
+
+/* Bubble base: padding and line spacing; clean sans-serif for readability */
+.dialog-box .label {
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 12;
+    -fx-background-color: #f5f5f5;
+    -fx-font-size: 13px;
+    -fx-line-spacing: 2px;
+    -fx-wrap-text: true;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+/* Tanka/duke messages: left-aligned, soft teal tint, readable sans-serif */
+.dialog-box.duke {
+    -fx-alignment: center-left;
+}
+.dialog-box.duke .label {
+    -fx-background-color: #e0f2f1;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+    -fx-max-width: 520px;
+}
+
+/* Welcome dialog: keep monospace for ASCII logo; wider so message lines don't wrap */
+.dialog-box.duke.welcome .label {
+    -fx-font-family: monospace;
+    -fx-font-size: 12px;
+    -fx-max-width: 720px;
+}
+
+/* Error messages: distinct warning style so user sees something went wrong */
+.dialog-box.duke.error .label {
+    -fx-background-color: #ffebee;
+    -fx-text-fill: #c62828;
+    -fx-font-family: monospace;
+}
+
+/* User messages: right-aligned, soft blue (conversation asymmetry) */
+.dialog-box.user {
+    -fx-alignment: center-right;
+}
+.dialog-box.user .label {
+    -fx-background-color: #e3f2fd;
+    -fx-max-width: 520px;
+}
+
+/* ScrollPane: creamy background for relaxed feel */
+.scroll-pane {
+    -fx-background-color: #faf8f5;
+    -fx-background-insets: 0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
