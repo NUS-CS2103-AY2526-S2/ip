@@ -1,0 +1,178 @@
+/* Game of Thrones Theme (Ice and Fire) - Royal Refinement */
+
+.root {
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-background-image: url("../images/got_background.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+.label {
+    -fx-text-fill: #ecf0f1;
+    -fx-effect: dropshadow(one-pass-box, black, 2, 0, 0, 1);
+    /* Text shadow for readability on bg */
+}
+
+#scrollPane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+#scrollPane .viewport {
+    -fx-background-color: transparent;
+}
+
+#dialogContainer {
+    -fx-background-color: transparent;
+    -fx-padding: 30 20 30 20;
+    /* Margins for the chat area */
+    -fx-spacing: 30;
+    /* Space between messages */
+}
+
+.dialog-box {
+    -fx-spacing: 20;
+    -fx-padding: 0 10 0 10;
+    /* Balanced padding */
+}
+
+.dialog-label {
+    -fx-padding: 15 20 15 20;
+    -fx-background-radius: 20;
+    /* Rounder corners */
+    -fx-border-radius: 20;
+    -fx-font-size: 16px;
+    -fx-wrap-text: true;
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.8), 10, 0, 0, 5);
+}
+
+.user-label {
+    /* Classy Parchment/Winter Look for User */
+    -fx-background-color: linear-gradient(to bottom, #dbe4eb, #bdc3c7);
+    -fx-text-fill: #2c3e50;
+    /* Dark text on light background */
+    -fx-alignment: center-right;
+    -fx-border-color: #95a5a6;
+    -fx-border-width: 1px;
+    -fx-max-width: 450px;
+}
+
+.user-label .dialog-text {
+    -fx-fill: #2c3e50;
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-font-size: 16px;
+}
+
+.duke-label {
+    /* Royal Crimson/Targaryen Look for Bot */
+    -fx-background-color: linear-gradient(to bottom, #922b21, #c0392b);
+    /* Brighter, Royal Red */
+    -fx-text-fill: #fdfefe;
+    /* White text for contrast */
+    -fx-alignment: center-left;
+    -fx-border-color: #641e16;
+    -fx-border-width: 1px;
+}
+
+.duke-label .dialog-text {
+    -fx-fill: #fdfefe;
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-font-size: 16px;
+}
+
+.error-label {
+    /* Critical Error / Wildfire Green or Stark Grey? No, RED for error */
+    -fx-background-color: linear-gradient(to bottom, #7b241c, #943126);
+    -fx-text-fill: #f1948a;
+    /* Light red/pinkish text */
+    -fx-alignment: center-left;
+    -fx-border-color: #cb4335;
+    -fx-border-width: 2px;
+}
+
+.error-label .dialog-text {
+    -fx-fill: #f1948a;
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Avatar Styling */
+.user-icon {
+    /* Legacy - kept for safety */
+    -fx-effect: dropshadow(three-pass-box, #f1c40f, 6, 0.8, 0, 0);
+}
+
+.user-img {
+    /* Golden Coating for User */
+    -fx-effect: dropshadow(gaussian, #f1c40f, 15, 0.6, 0, 0);
+}
+
+.duke-img {
+    /* Crimson Coating for Tyrion */
+    -fx-effect: dropshadow(gaussian, #c0392b, 15, 0.6, 0, 0);
+}
+
+.error-img {
+    /* Burning Red Coating for Errors */
+    -fx-effect: dropshadow(gaussian, #e74c3c, 20, 0.8, 0, 0);
+}
+
+/* Send Button */
+#sendButton {
+    /* Antique Gold / Bronze */
+    -fx-background-color: linear-gradient(to bottom, #d4ac0d, #b7950b);
+    -fx-text-fill: #1a1a1a;
+    -fx-font-weight: 900;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.6), 5, 0, 0, 2);
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+    -fx-border-color: #7d6608;
+    -fx-border-width: 1px;
+}
+
+#sendButton:hover {
+    -fx-background-color: linear-gradient(to bottom, #f1c40f, #d4ac0d);
+}
+
+#sendButton:pressed {
+    -fx-background-color: #7d6608;
+}
+
+/* User Input Field */
+#userInput {
+    -fx-background-color: rgba(30, 30, 30, 0.9);
+    /* Semi-transparent dark */
+    -fx-text-fill: #fdfefe;
+    -fx-prompt-text-fill: #7f8c8d;
+    -fx-background-radius: 5;
+    -fx-border-color: #5d6d7e;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5;
+    -fx-padding: 0 15 0 15;
+    -fx-font-size: 14px;
+    -fx-font-family: "Palatino Linotype", "Book Antiqua", "Garamond", serif;
+}
+
+#userInput:focused {
+    -fx-border-color: #d4ac0d;
+    /* Gold border */
+    -fx-effect: dropshadow(three-pass-box, rgba(212, 172, 13, 0.4), 8, 0, 0, 0);
+}
+
+/* Scroll Bar Styling */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #5d6d7e;
+    -fx-background-radius: 5;
+}
