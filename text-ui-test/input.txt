@@ -1,0 +1,20 @@
+list
+mark 1
+unmark 1
+deadline Homework 1 /by 2027-12-12
+event Meeting 1 /from 2026-03-12 5pm /to 2026-03-12
+todo Task 1
+list
+mark 0
+mark 4
+unmark 0
+unmark 4
+delete 0
+delete 4
+mark 1
+mark 2
+delete 2
+list
+unmark 1
+list
+bye
