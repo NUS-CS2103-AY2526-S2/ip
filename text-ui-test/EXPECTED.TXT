@@ -1,7 +1,182 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+Hello! I'm MemoMax
+What can I do for you? __  __  _____  __  __   ___   __  __     _    __  __
+|  \/  || ____||  \/  | / _ \ |  \/  |   / \   \ \/ /
+| |\/| ||  _|  | |\/| || | | || |\/| |  / _ \   \  / 
+| |  | || |___ | |  | || |_| || |  | | / ___ \  /  \ 
+|_|  |_||_____||_|  |_| \___/ |_|  |_|/_/   \_\/_/\_\
 
+    ____________________________________________________________
+There are currently no tasks in your list
+    ____________________________________________________________
+Got it. I've added this task:
+ [T][ ] read book
+Now you have 1 task(s) in the list.
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[T][ ] read book
+You have 1 task(s) in the list.
+    ____________________________________________________________
+Oops! Todo needs a description. Example: todo read book
+Enter 'help' for more information
+    ____________________________________________________________
+Got it. I've added this task:
+ [D][ ] return book (by: Feb 01 2025, 6:00 pm)
+Now you have 2 task(s) in the list.
+    ____________________________________________________________
+Oops! Deadline needs a description and a due date. Example: deadline return book /by 2025-02-01 1800
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Deadline needs a due date. Example: deadline return book /by 2026-02-14 1800
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Due date is not specified. Example: deadline return book /by 2026-02-14 1800
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Invalid date! Use: yyyy-MM-dd HHmm
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Event needs description, start, and end times. Example: event meeting /from 2026-02-14 1400 /to 2026-02-14 1600
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Event needs description, start, and end times. Example: event meeting /from 2026-02-14 1400 /to 2026-02-14 1600
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! End time not specified, add '/to' time. Example: event meeting /from 2026-02-14 1400 /to 2026-02-14 1600
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Start time not specified, add '/from' time. Example: event meeting /from 2026-02-14 1400 /to 2026-02-14 1600
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Event not specified. Example: event meeting /from 2026-02-14 14:00 /to 2026-02-14 16:00
+Enter 'help' for more information
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[T][ ] read book
+2.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+You have 2 task(s) in the list.
+    ____________________________________________________________
+Got it. I've added this task:
+ [D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+Now you have 3 task(s) in the list.
+    ____________________________________________________________
+Got it. I've added this task:
+ [D][ ] test2 (by: Jun 15 2025, 9:00 am)
+Now you have 4 task(s) in the list.
+    ____________________________________________________________
+Oops! Invalid date! Use: yyyy-MM-dd HHmm
+Enter 'help' for more information
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[T][ ] read book
+2.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+3.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+4.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+You have 4 task(s) in the list.
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[T][ ] read book
+2.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+2.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+2.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+3.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+    ____________________________________________________________
+Oops! Find needs a keyword. Example: find book
+Enter 'help' for more information
+    ____________________________________________________________
+No tasks found containing: 'xyz'
+    ____________________________________________________________
+Nice! I've marked this task as done:
+ [T][X] read book
+    ____________________________________________________________
+Nice! I've marked this task as done:
+ [D][X] return book (by: Feb 01 2025, 6:00 pm)
+    ____________________________________________________________
+Oops! Task number must be positive. Example: mark 1
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Please tell me which task number. Example: mark 1
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! 'ten' is not a number. Please use a number like 1, 2, or 3.
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Task 99 does not exist!
+Enter 'help' for more information
+    ____________________________________________________________
+OK, I've marked this task as not done yet:
+ [D][ ] return book (by: Feb 01 2025, 6:00 pm)
+    ____________________________________________________________
+Oops! Please tell me which task number. Example: unmark 1
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Task 99 does not exist!
+Enter 'help' for more information
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[T][X] read book
+2.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+3.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+4.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+You have 4 task(s) in the list.
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[T][X] read book
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+    ____________________________________________________________
+Oops! Task number must be positive. Example: delete 1
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! 'abc' is not a number. Please use a number like 1, 2, or 3.
+Enter 'help' for more information
+    ____________________________________________________________
+Oops! Task 99 does not exist!
+Enter 'help' for more information
+    ____________________________________________________________
+Noted. I've removed this task:
+ [T][X] read book
+Now you have 3 task(s) in the list.
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+2.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+3.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+You have 3 task(s) in the list.
+    ____________________________________________________________
+Here are the matching tasks in your list:
+1.[D][ ] return book (by: Feb 01 2025, 6:00 pm)
+    ____________________________________________________________
+Noted. I've removed this task:
+ [D][ ] return book (by: Feb 01 2025, 6:00 pm)
+Now you have 2 task(s) in the list.
+    ____________________________________________________________
+Here is/are the task(s) in your list:
+1.[D][ ] test1 (by: Dec 31 2025, 11:59 pm)
+2.[D][ ] test2 (by: Jun 15 2025, 9:00 am)
+You have 2 task(s) in the list.
+    ____________________________________________________________
+No tasks found containing: 'team'
+    ____________________________________________________________
+Invalid command
+Type 'help' for more options
+    ____________________________________________________________
+Here's what I can help with:
+1. Add a task: todo <description>
+2. Add a deadline: deadline <task> /by yyyy-MM-dd HHmm
+3. Add an event: event <task> /from yyyy-MM-dd HHmm /to yyyy-MM-dd HHmm
+4. See all tasks: list
+5. Mark as done: mark <number>
+6. Mark as not done: unmark <number>
+7. Delete a task: delete <number>
+8. Find tasks: find <keyword>
+9. Say goodbye: bye
+    ____________________________________________________________
+Bye. Hope to see you again soon!
+    ____________________________________________________________
