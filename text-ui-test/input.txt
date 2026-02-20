@@ -1,0 +1,25 @@
+list 123
+list
+mark 1
+unmark 1
+delete 1
+todo
+todo Hello I am a TODO!
+mark 1
+unmark 1
+delete 1
+delete 1
+deadline /by today
+deadline hello! /by
+deadline Hello I am a Deadline! /by maybe tomorrow
+event hi /from today /to
+event hi /from /to today
+event /from today /to tomorrow
+event Hello I am an Event! /from Today mebbe /to Tomorrow mebbe
+mark 1
+mark 2
+delete 3
+delete BLEUGH
+mark BLEUGH
+bye 123
+bye
