@@ -15,3 +15,12 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# ignore .class files
+*.class
+
+# ignore data files
+data/
+
+# ignore jar files
+*.jar
