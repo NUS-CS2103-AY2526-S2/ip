@@ -1,4 +1,4 @@
-# IDEA files
+﻿# IDEA files
 /.idea/
 /out/
 /*.iml
@@ -15,3 +15,11 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Ignore built jars
+*.jar
+
+# Allow GitHub Actions workflows (A-CI)
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml

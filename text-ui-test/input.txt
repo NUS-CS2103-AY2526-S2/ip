@@ -1,0 +1,9 @@
+todo read book
+todo return book
+todo buy bread
+list
+delete 2
+list
+delete 99
+delete
+bye

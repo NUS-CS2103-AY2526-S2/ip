@@ -1,0 +1,13 @@
+{
+  "java.home": "C:\\Program Files\\Zulu\\zulu-17",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "C:\\Program Files\\Zulu\\zulu-17",
+      "default": true
+    }
+  ],
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
+
+
