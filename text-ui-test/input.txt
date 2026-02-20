@@ -1,0 +1,23 @@
+todo crying myself to sleep tonight
+todo
+deadline finish assignment /by 2026-02-16      
+deadline gg 
+mark 1
+mark 4
+mark 0
+unmark 2
+unmark 1
+mark 1
+list
+event see fren /from 12/02/2026 0800
+event see fren /from 12/02/2026 0800 /to 13/02/2026 0800
+mark 3
+delete 2
+list
+unmark 2
+event play game /to next week /from next week
+sad
+delete 3
+event play game /to 16/02/2026 0800 /from 2026-02-14
+list
+bye
