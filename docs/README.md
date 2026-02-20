@@ -4,6 +4,16 @@
 
 Jarvis is your personal task management assistant that helps you keep track of your todos, deadlines, and events. With a simple and intuitive interface, Jarvis makes it easy to organize your tasks and stay on top of your schedule.
 
+## Quick Start
+
+1. Ensure you have Java 17 or above installed on your computer.
+2. Download the latest `jarvis.jar` from the releases page.
+3. Copy the JAR file to a folder of your choice.
+4. Open a terminal or command prompt and navigate to the folder containing the JAR file.
+5. Run the application with the command: `java -jar jarvis.jar`
+6. The Jarvis GUI will appear. Type your commands in the input box and press Enter to interact with Jarvis.
+7. Try your first command: `todo buy groceries`
+
 ## Features
 
 ### Adding a Todo: `todo`
@@ -134,6 +144,26 @@ Closes the Jarvis application.
 ```
 Goodbye! Have a great day!
 ```
+
+---
+
+### Using a Custom Data File
+
+Jarvis allows you to specify a custom file path for storing your tasks when launching the application.
+
+**Default behavior:** Tasks are saved to `data/tasks.txt`
+
+**Custom data file:** You can initialize Jarvis with a specific data file path programmatically by using the `Jarvis(String filePath)` constructor.
+
+**Example usage:**
+```java
+Jarvis jarvis = new Jarvis("path/to/custom/tasks.txt");
+```
+
+This feature is useful if you want to:
+- Keep separate task lists for different projects
+- Store your tasks in a custom location
+- Use a specific file naming convention
 
 ---
 

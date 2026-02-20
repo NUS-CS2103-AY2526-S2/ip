@@ -38,7 +38,7 @@ public class TaskStorage {
      * If the file does not exist, it creates a new file and returns an empty task list.
      *
      * @param filePath The path to the file from which to load tasks.
-    * @return A list of Task objects loaded from the file.
+     * @return A list of Task objects loaded from the file.
      */
     public static List<Task> loadTasksFromFile(String filePath) {
         Path path = Paths.get(filePath);
