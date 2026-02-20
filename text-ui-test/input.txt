@@ -1,0 +1,9 @@
+todo read book
+deadline return book /by 2/12/2019 1800
+deadline submit report /by 2024-01-15 1400
+deadline no date /by Sunday
+event project meeting /from 2/12/2019 1400 /to 2/12/2019 1600
+event conference /from 2024-06-01 /to 2024-06-03
+event casual /from Monday /to Friday
+list
+bye
