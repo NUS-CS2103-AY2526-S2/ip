@@ -58,8 +58,7 @@ public class TaskStorage {
         try (Stream<String> lines = Files.lines(path)) {
             return lines
                     .filter(line -> !line.trim().isEmpty())
-                    .map(TaskStorage::parseTaskFromLine)
-                    .flatMap(Optional::stream)
+                    .flatMap(line -> TaskStorage.parseTaskFromLine(line).stream())
                     .collect(Collectors.toCollection(ArrayList::new));
         } catch (IOException e) {
             System.err.println("Error reading task file: " + e.getMessage());
