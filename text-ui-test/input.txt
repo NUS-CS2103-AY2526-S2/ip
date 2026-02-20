@@ -1,0 +1,31 @@
+todo read book
+hey what's up
+deadline return book /by Sunday
+deadline return book /by 2006-01-25
+event project meeting /from Mon 2pm /to 4pm
+list
+mark 1
+mark 3
+list
+unmark 1
+list
+find book
+todo
+tag 1 urgent thing!!
+tag
+tag 666
+tag 1 quickly do it!!!
+deadline return book
+event project meeting /from Mon 2pm
+event party /to midnight
+mark
+mark abc
+mark 100
+delete
+delete 0
+delete 5
+list
+unknownCommand
+   todo   trimmed task
+list
+bye

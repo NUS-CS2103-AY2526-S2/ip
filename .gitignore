@@ -1,3 +1,7 @@
+# Ignore Java class files and txt files
+*.class
+*.txt
+
 # IDEA files
 /.idea/
 /out/
@@ -6,6 +10,7 @@
 # Gradle build files
 /.gradle/
 /build/
+*.jar
 src/main/resources/docs/
 
 # MacOS custom attributes files created by Finder
