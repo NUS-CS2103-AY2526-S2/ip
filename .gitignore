@@ -2,6 +2,7 @@
 /.idea/
 /out/
 /*.iml
+/.junie/
 
 # Gradle build files
 /.gradle/
@@ -15,3 +16,11 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+data/
+
+.cursor
+.cursorignore
+
+.opencode
+
+**/.backup
