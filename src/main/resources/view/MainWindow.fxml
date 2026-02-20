@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="chuachua.MainWindow"
+      style="-fx-background-color: #dbc2ff;"
+      spacing="10">
+
+    <ScrollPane fx:id="scrollPane"
+                fitToWidth="true"
+                style="-fx-background: #eadbff; -fx-background-color: #eadbff;"
+                VBox.vgrow="ALWAYS">
+        <content>
+            <VBox fx:id="dialogContainer" spacing="5"/>
+        </content>
+    </ScrollPane>
+
+    <HBox spacing="10">
+        <TextField fx:id="userInput" HBox.hgrow="ALWAYS"/>
+        <Button fx:id="sendButton" text="Send"/>
+    </HBox>
+
+</VBox>

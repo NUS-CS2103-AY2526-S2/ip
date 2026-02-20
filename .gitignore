@@ -2,6 +2,7 @@
 /.idea/
 /out/
 /*.iml
+/.idea/workspace.xml
 
 # Gradle build files
 /.gradle/
@@ -15,3 +16,9 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+<<<<<<< HEAD
+.idea/workspace.xml
+=======
+.gradle/
+build/
+>>>>>>> branch-level-9
