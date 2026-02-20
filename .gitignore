@@ -3,6 +3,9 @@
 /out/
 /*.iml
 
+# VSCode files
+/.vscode/
+
 # Gradle build files
 /.gradle/
 /build/
@@ -19,3 +22,6 @@ bin/
 # Gradlew 
 gradlew
 gradlew.bat
+
+# Data
+/data/
