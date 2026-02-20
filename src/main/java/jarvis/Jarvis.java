@@ -1,6 +1,5 @@
 package jarvis;
 
-import java.util.ArrayList;
 import java.util.List;
 
 import jarvis.command.Command;
