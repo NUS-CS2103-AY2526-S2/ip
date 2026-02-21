@@ -1,7 +1,82 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+-----------------------------------------
+Fern: Hii, i am
+,------.
+|  .---',---. ,--.--.,--,--,
+|  `--,| .-. :|  .--'|      \
+|  |`  \   --.|  |   |  ||  |
+`--'    `----'`--'   `--''--'
+Whats up?
+You:
+Fern: Fern: ? idk that command
+You:
+Fern: Fern: your command incomplete, missing:Description
+You:
+Fern: Added ToDo (test)
+You:
+Fern: Fern: your command incomplete, missing:/by
+You:
+Fern: Fern: your command incomplete, missing:/by
+You:
+Fern: Date format incorrect, try d/M/yyyy or Day Month Year
+You:
+Fern: Added Deadline (test correct)
+You:
+Fern: Fern: your command incomplete, missing:/from and /to
+You:
+Fern: Fern: your command incomplete, missing:/from and /to
+You:
+Fern: Fern: your command incomplete, missing:/from and /to
+You:
+Fern: Date format incorrect, try d/M/yyyy or Day Month Year
+You:
+Fern: Added Event (test correct)
+You:
+Fern:
+01. [Deadline][ ] test correct (by: 18/01/2026)
+02. [Event][ ] test correct (From: 02/01/2026| To: 02/01/2026)
+03. [To Do][ ] test
+04. [Deadline][ ] test correct (by: 18/01/2026)
+05. [Event][ ] test correct (From: 02/01/2026| To: 03/01/2026)
+You:
+Fern: Fern: your command incomplete, missing:Task nunmber
+You:
+Fern: Fern: that task no exist
+You:
+Fern: Fern: that task no exist
+You:
+Fern: Fern: your command incomplete, missing:Task nunmber
+You:
+Fern: Fern: it was alr unmarked bruh
+You:
+Fern: (test correct) marked
+You:
+Fern: Fern: u alr completed
+You:
+Fern:
+01. [Deadline][ ] test correct (by: 18/01/2026)
+02. [Event][X] test correct (From: 02/01/2026| To: 02/01/2026)
+03. [To Do][ ] test
+04. [Deadline][ ] test correct (by: 18/01/2026)
+05. [Event][ ] test correct (From: 02/01/2026| To: 03/01/2026)
+You:
+Fern: (test correct) unmarked
+You:
+Fern:
+01. [Deadline][ ] test correct (by: 18/01/2026)
+02. [Event][ ] test correct (From: 02/01/2026| To: 02/01/2026)
+03. [To Do][ ] test
+04. [Deadline][ ] test correct (by: 18/01/2026)
+05. [Event][ ] test correct (From: 02/01/2026| To: 03/01/2026)
+You:
+Fern: Fern: your command incomplete, missing:Task nunmber
+You:
+Fern: ([Deadline][ ] test correct (by: 18/01/2026)) deleted. Left 4 Tasks
+You:
+Fern:
+01. [Event][ ] test correct (From: 02/01/2026| To: 02/01/2026)
+02. [To Do][ ] test
+03. [Deadline][ ] test correct (by: 18/01/2026)
+04. [Event][ ] test correct (From: 02/01/2026| To: 03/01/2026)
+You:
+Fern: Byebye~~
+-----------------------------------------

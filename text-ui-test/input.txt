@@ -1,0 +1,27 @@
+test no command
+todo
+todo test
+deadline
+deadline test no deadline
+deadline test correct /by Tuesday
+deadline test correct /by 18 Jan
+event
+event test no time
+event test no to /from Monday
+event test correct /from Monday /to Tuesday
+event test correct /from 2 jan /to 3 jan
+list
+mark
+mark 1000
+mark -1
+unmark
+unmark 2
+mark 2
+mark 2
+list
+unmark 2
+list
+delete
+delete 1
+list
+bye
