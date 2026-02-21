@@ -1,0 +1,92 @@
+/* User dialog styles */
+.user-label {
+    -fx-background-radius: 0.5em 0.5em 0 0.5em;
+    -fx-border-radius: 0.5em 0.5em 0 0.5em;
+    -fx-background-color: ello-primary-yellow;
+    -fx-text-fill: ello-black;
+    -fx-wrap-text:true;
+}
+
+.user-tail {
+    -fx-fill: ello-primary-yellow;
+}
+
+/* Ello dialog styles */
+.ello-label {
+    -fx-background-radius: 0.5em 0.5em 0.5em 0;
+    -fx-border-radius: 0.5em 0.5em 0.5em 0;
+    -fx-background-color: ello-primary-blue;
+    -fx-text-fill: ello-black;
+}
+
+.ello-tail {
+    -fx-fill: ello-primary-blue;
+}
+
+/* Command-specific styles for Ello responses */
+.add-label {
+    -fx-border-color: ello-green transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+/* Specific styles for different task types */
+.add-todo-label {
+    -fx-border-color: white transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.add-deadline-label {
+    -fx-border-color: pink transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.add-event-label {
+    -fx-border-color: #CBC3E3 transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.marked-label {
+    -fx-border-color: #cefad0 transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.delete-label {
+    -fx-border-color: #ff6961 transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.list-label {
+    -fx-border-color: orange transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+.find-label {
+    -fx-border-color: grey transparent transparent transparent;
+    -fx-border-width: 4 0 0 0;
+}
+
+/* Help message style */
+.help-label {
+    -fx-background-color: ello-grey-2;
+    -fx-text-fill: white;
+}
+
+.help-tail {
+    -fx-fill: ello-grey-2;
+}
+
+/* System message style */
+.system-label {
+}
+
+/* Error message style */
+.error-label {
+    -fx-background-color: transparent;
+    -fx-border-color: red;
+    -fx-border-width: 1px;
+    -fx-text-fill: red;
+}
+
+.error-tail {
+    -fx-fill: red;
+}
