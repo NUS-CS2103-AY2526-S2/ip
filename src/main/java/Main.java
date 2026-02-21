@@ -22,6 +22,10 @@ public class Main extends Application {
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);
             stage.setScene(scene);
+            stage.setTitle("Blue");
+            stage.setResizable(true);
+            stage.setMinWidth(320);
+            stage.setMinHeight(450);
             fxmlLoader.<MainWindow>getController().setBlue(blue);
             stage.show();
         } catch (IOException e) {

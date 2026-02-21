@@ -23,3 +23,26 @@
 
 **Time saved:**
 - Estimated ~45-60 minutes saved writing Javadoc for all classes and methods
+
+### GUI Polishing (February 21, 2026)
+**Tool Used:** GitHub Copilot
+
+**Increment:** Visual improvements to the JavaFX interface
+
+**What was done:**
+- Added background image with transparent chat bubbles themed to Charmander (user) and Squirtle (bot)
+- Restyled input bar with pill-shaped text field and round send button
+- Reduced avatar size and aligned it with the chat bubble
+- Made window resizable with content reflowing correctly
+- Custom scrollbar with transparent track and semi-transparent thumb via CSS
+- Reformatted help output into a readable list
+
+**What worked:**
+- AI accurately translated design intent into concrete FXML/CSS/Java changes
+- Iterative refinements (opacity, button icon, bubble transparency) were applied quickly with no regressions
+
+**What didn't work:**
+- First attempt at the background used `this` instead of the injected `mainPane` node, requiring a follow-up fix
+
+**Time saved:**
+- Estimated ~2 hours saved on manual FXML/CSS trial-and-error
