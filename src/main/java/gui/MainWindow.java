@@ -8,12 +8,19 @@ import javafx.scene.control.ScrollPane;
 import javafx.scene.control.TextField;
 import javafx.scene.image.Image;
 import javafx.scene.layout.AnchorPane;
+import javafx.scene.layout.Background;
+import javafx.scene.layout.BackgroundImage;
+import javafx.scene.layout.BackgroundPosition;
+import javafx.scene.layout.BackgroundRepeat;
+import javafx.scene.layout.BackgroundSize;
 import javafx.scene.layout.VBox;
 
 /**
  * Controller for the main GUI.
  */
 public class MainWindow extends AnchorPane {
+    @FXML
+    private AnchorPane mainPane;
     @FXML
     private ScrollPane scrollPane;
     @FXML
@@ -31,6 +38,16 @@ public class MainWindow extends AnchorPane {
     @FXML
     public void initialize() {
         scrollPane.vvalueProperty().bind(dialogContainer.heightProperty());
+        dialogContainer.prefWidthProperty().bind(scrollPane.widthProperty());
+
+        Image bgImage = new Image(this.getClass().getResourceAsStream("/image/background.jpg"));
+        BackgroundSize bgSize = new BackgroundSize(
+                BackgroundSize.AUTO, BackgroundSize.AUTO, true, true, false, true);
+        BackgroundImage bg = new BackgroundImage(
+                bgImage,
+                BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT,
+                BackgroundPosition.CENTER, bgSize);
+        mainPane.setBackground(new Background(bg));
     }
 
     /** Injects the Blue instance and shows welcome message */
