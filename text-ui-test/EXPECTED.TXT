@@ -1,7 +1,183 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+   _      _      _      _      _      _      _      _      _
+ _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_
+(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)
+ (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)
+   _                                                       _
+ _( )_      _    _       _            ___                _( )_
+(_ o _)    / \  | |_ __ | |__   __ _ / _ \ _ __   ___   (_ o _)
+ (_,_)    / _ \ | | '_ \| '_ \ / _` | | | | '_ \ / _ \   (_,_)
+   _     / ___ \| | |_) | | | | (_| | |_| | | | |  __/     _
+ _( )_  /_/   \_\_| .__/|_| |_|\__,_|\___/|_| |_|\___|   _( )_
+(_ o _)           |_|                                   (_ o _)
+ (_,_)                                                   (_,_)
+   _      _      _      _      _      _      _      _      _
+ _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_  _( )_
+(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)(_ o _)
+ (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)  (_,_)
++––––––––––––––––––––––––––––––––––––––––––––––+
+Hello! I am AlphaOne, your chatbot companion!
+Tell me what you would like to do!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Your task list is currently empty!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid MARK command! Please try again.
+Example: mark [task number]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+New task added to your task list!
+[T] [ ] project
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid command! Please try again.
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+New task added to your task list!
+[D] [ ] quiz (by: saturday night)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+New task added to your task list!
+[E] [ ] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+You have these tasks in your list:
+1. [T] [ ] project
+2. [D] [ ] quiz (by: saturday night)
+3. [E] [ ] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task marked done successfully!
+[T] [X] project
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task marked done successfully!
+[D] [X] quiz (by: saturday night)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task marked done successfully!
+[E] [X] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+You have these tasks in your list:
+1. [T] [X] project
+2. [D] [X] quiz (by: saturday night)
+3. [E] [X] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task unmarked successfully!
+[T] [ ] project
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task unmarked successfully!
+[D] [ ] quiz (by: saturday night)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task unmarked successfully!
+[E] [ ] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+You have these tasks in your list:
+1. [T] [ ] project
+2. [D] [ ] quiz (by: saturday night)
+3. [E] [ ] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Task unmarked successfully!
+[T] [ ] project
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid command! Please try again.
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid Task! Please try again.
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid MARK command! Please try again.
+Example: mark [task number]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid task number!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid Task! Please try again.
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid task number!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Incomplete details to create task!
+Please add in what you would like to do?
+Example: todo cook a feast
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid DEADLINE command! Please try again.
+Example: deadline [task description] /by [task due date]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid DEADLINE command! Please try again.
+Example: deadline [task description] /by [task due date]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid EVENT command! Please try again.
+Example: event [event description] /from [date time] /to [date time]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid EVENT command! Please try again.
+Example: event [event description] /from [date time] /to [date time]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid EVENT command! Please try again.
+Example: event [event description] /from [date time] /to [date time]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Incomplete details to create task!
+Please add in what you would like to do followed with /from and /to to set the duration?
+Example: event attend wedding on saturday /from 12pm /to 6pm
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid EVENT command! Please try again.
+Example: event [event description] /from [date time] /to [date time]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Incomplete details to create task!
+Please add in what you would like to do followed with /by to set the deadline.
+Example: deadline write report /by tomorrow evening
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid DELETE command! Please try again.
+Example: delete [task number]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid task number!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid DELETE command! Please try again.
+Example: delete [task number]
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+The following task has been deleted!
+[T] [ ] project
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+The following task has been deleted!
+[D] [ ] quiz (by: saturday night)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+The following task has been deleted!
+[E] [ ] party (from 9pm to 6am)
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Your task list is currently empty!
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid LIST command! No other parameters required.
+Example: list
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Invalid BYE command! No other parameters required.
+Example: bye
++––––––––––––––––––––––––––––––––––––––––––––––+
++––––––––––––––––––––––––––––––––––––––––––––––+
+Thank you for using AlphaOne!
++––––––––––––––––––––––––––––––––––––––––––––––+

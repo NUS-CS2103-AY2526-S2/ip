@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+            prefHeight="640.0" prefWidth="440.0"
+            stylesheets="@../css/main.css"
+            xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="alphaone.ui.MainWindow">
+    <children>
+
+        <!-- ── Header ── -->
+        <HBox fx:id="headerBar" id="headerBar"
+              alignment="CENTER_LEFT" prefHeight="50.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <padding><Insets left="20" right="20"/></padding>
+            <Label id="headerLabel" text="AlphaOne"/>
+        </HBox>
+
+        <!-- ── Chat area ── -->
+        <ScrollPane fx:id="scrollPane" fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+                    AnchorPane.topAnchor="50.0" AnchorPane.bottomAnchor="62.0"
+                    AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <content>
+                <VBox fx:id="dialogContainer" prefWidth="440.0" spacing="6">
+                    <padding><Insets left="8" right="8" top="10" bottom="10"/></padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+
+        <!-- ── Input bar ── -->
+        <HBox fx:id="inputBar" id="inputBar"
+              alignment="CENTER" spacing="8" prefHeight="62.0"
+              AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <padding><Insets left="12" right="12" top="10" bottom="10"/></padding>
+            <TextField fx:id="userInput" promptText="Message AlphaOne…"
+                       onAction="#handleUserInput" HBox.hgrow="ALWAYS"/>
+            <Button fx:id="sendButton" text="Send ➤" onAction="#handleUserInput" minWidth="72"/>
+        </HBox>
+
+    </children>
+</AnchorPane>
+
