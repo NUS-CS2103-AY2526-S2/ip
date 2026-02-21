@@ -1,0 +1,6 @@
+T | 0 | sleep
+D | 0 | train one punch | 04-05-2026 2359
+E | 0 | fight Monster King Orochi | 01-01-2026 | 25-04-2026
+T | 1 | 100 pushups
+D | 0 | run 10km | 20-04-2026 1800
+E | 0 | to defeat Lord Boros | 20-02-2026 | 20-06-2026
