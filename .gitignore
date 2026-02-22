@@ -13,5 +13,11 @@ src/main/resources/docs/
 *.iml
 bin/
 
+# Exclude class files
+*.class
+
+# Exclude test files
 /text-ui-test/ACTUAL.TXT
-text-ui-test/EXPECTED-UNIX.TXT
+/text-ui-test/EXPECTED-UNIX.TXT
+/data/tasks.txt
+/text-ui-test/data/tasks.txt
