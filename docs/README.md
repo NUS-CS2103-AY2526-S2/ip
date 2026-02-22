@@ -1,30 +1,91 @@
-# Duke User Guide
+# Bird User Guide
 
-// Update the title above to match the actual product name
+![Product Screenshot](Ui.png)
 
-// Product screenshot goes here
+Bird is a task managing chatbot for your daily needs, you can create tasks, mark them and delete them as well.
+In addition, you can see which tasks are due.
 
-// Product intro goes here
+# Getting started
 
-## Adding deadlines
+Requirements: You need to have Java 17.
+You can download the Bird jar from here [Download Bird.jar](birdBot.jar)
 
-// Describe the action and its outcome.
 
-// Give examples of usage
+## Commands
 
-Example: `keyword (optional arguments)`
+- list
 
-// A description of the expected outcome goes here
+Generates the list of tasks the user currently has.
 
 ```
-expected output
+Example: list
 ```
 
-## Feature ABC
 
-// Feature details
+- find
+
+Generates the list of tasks that matches the keyword the user has given.
+
+```
+Example: find walk
+```
 
 
-## Feature XYZ
+- mark
 
-// Feature details
+Marks the task given as done. The input should be an index with respect to the task list.
+
+```
+Example: mark 2
+```
+
+
+- unmark
+
+Unmark the given task. The input should be an index with respect to the task list.
+
+```
+Example: unmark 2
+```
+
+
+- delete
+
+Delete the given task. The input should be an index with respect to the task list.
+
+```
+Example: delete 2
+```
+
+
+- todo
+
+Add a todo task. The task description should be provided after the todo keyword.
+
+```
+Example: todo walk dog
+```
+
+- event
+
+Add an event task. The format should be `event <desc> /from yyyy-MM-dd HHmm /to yyyy-MM-dd HHmm`
+
+```
+Example: event attend concert /from 2022-12-06 1600 /to 2022-12-06 1700
+```
+
+- deadline
+
+Add a deadline task. The format should be `deadline <desc> /by yyyy-MM-dd HHmm`
+
+```
+Example: deadline watch lecture /by 2022-12-06 1700
+```
+
+- due
+
+See what tasks are due within the next week.
+
+```
+Example: due
+```
