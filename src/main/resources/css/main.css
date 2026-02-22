@@ -1,0 +1,54 @@
+.root {
+    main-color: #f5f0ff;       /* Light lavender background */
+    -fx-background-image: url('../images/LebronBackground.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.text-field {
+    -fx-background-color: #fff8e0;  /* Light gold tint */
+    -fx-font: 14px "Arial";
+}
+
+.button {
+    -fx-background-color: #FDB927;  /* Lakers gold */
+    -fx-text-fill: #552583;         /* Lakers purple text */
+    -fx-font: italic bold 16px "Arial";
+}
+
+.button:hover {
+    -fx-background-color: #ffd666;  /* Lighter gold */
+    -fx-font-size: 18px;
+}
+
+.button:pressed {
+    -fx-background-color: #552583;  /* Lakers purple */
+    -fx-text-fill: #FDB927;         /* Gold text */
+    -fx-font-size: 20px;
+}
+
+.scroll-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.5);
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px;  /* Change width of scroll bar. */
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #FDB927;  /* Lakers gold */
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}

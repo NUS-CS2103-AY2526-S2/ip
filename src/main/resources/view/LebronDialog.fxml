@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<fx:root alignment="CENTER_LEFT"
+         maxHeight="1.7976931348623157E308"
+         maxWidth="1.7976931348623157E308"
+         prefWidth="400.0"
+         type="javafx.scene.layout.HBox"
+         xmlns="http://javafx.com/javafx/17"
+         xmlns:fx="http://javafx.com/fxml/1">
+  <stylesheets>
+    <String fx:value="/css/dialog-box.css" />
+  </stylesheets>
+  <children>
+    <StackPane styleClass="profile-picture-frame" minHeight="100" maxHeight="100" minWidth="100" maxWidth="100">
+      <ImageView fx:id="displayPicture" fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" />
+    </StackPane>
+    <Label fx:id="dialog" styleClass="reply-label" text="Label" wrapText="true" minHeight="-Infinity" HBox.hgrow="ALWAYS"/>
+  </children>
+  <padding>
+    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+  </padding>
+</fx:root>
