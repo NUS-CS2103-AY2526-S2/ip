@@ -57,3 +57,10 @@ Applied SLAP to refactor the `Ferdi.java` class, addressing the lengthy `run()` 
 - **Estimated manual refactoring time:** 45-60 minutes of careful code restructuring
 - **Actual time with AI assistance:** ~10-15 minutes including verification
 - **Time saved:** ~35-45 minutes (75% reduction)
+
+Tool: GitHub Copilot
+Increment: Created user guide in docs/README.md
+What it did: Drafted full command list, usage, and examples.
+What worked: Clear coverage of all commands and expected output.
+What didn’t: First AI.md update was too long for preferred format.
+Time saved: ~60–80 min.
