@@ -1,7 +1,83 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+------------------------------------------------------------
+Hello! I'm lars.Lars
+What can I do for you?
+------------------------------------------------------------
+Got it. I've added this lars.task:
+    [T][ ] borrow book
+Now you have 1 tasks in the list.
+------------------------------------------------------------
+Got it. I've added this lars.task:
+    [T][ ] 2103
+Now you have 2 tasks in the list.
+------------------------------------------------------------
+Got it. I've added this lars.task:
+    [T][ ] 2101
+Now you have 3 tasks in the list.
+------------------------------------------------------------
+Got it. I've added this lars.task:
+    [T][ ] 2109
+Now you have 4 tasks in the list.
+------------------------------------------------------------
+Got it. I've added this lars.task:
+    [T][ ] eg1311
+Now you have 5 tasks in the list.
+------------------------------------------------------------
+Here are the tasks in your list:
+    1. [T][ ] borrow book
+    2. [T][ ] 2103
+    3. [T][ ] 2101
+    4. [T][ ] 2109
+    5. [T][ ] eg1311
+------------------------------------------------------------
+Nice! I've marked this lars.task as done:
+    [T][X] borrow book
+------------------------------------------------------------
+You have marked this lars.task
+------------------------------------------------------------
+Nice! I've marked this lars.task as done:
+    [T][X] 2103
+------------------------------------------------------------
+OK, I've marked this lars.task as not done yet:
+    [T][ ] 2103
+------------------------------------------------------------
+You have unmarked this lars.task
+------------------------------------------------------------
+Here are the tasks in your list:
+    1. [T][X] borrow book
+    2. [T][ ] 2103
+    3. [T][ ] 2101
+    4. [T][ ] 2109
+    5. [T][ ] eg1311
+------------------------------------------------------------
+Noted. I've removed this lars.task:
+    [T][X] borrow book
+Now you have 4 tasks in the list.
+------------------------------------------------------------
+Noted. I've removed this lars.task:
+    [T][ ] 2101
+Now you have 3 tasks in the list.
+------------------------------------------------------------
+Here are the tasks in your list:
+    1. [T][ ] 2103
+    2. [T][ ] 2109
+    3. [T][ ] eg1311
+------------------------------------------------------------
+Got it. I've added this lars.task:
+  [D][ ] return book (by: Sunday)
+Now you have 4 tasks in the list.
+------------------------------------------------------------
+Got it. I've added this lars.task:
+  [E][ ] project meeting (from: Mon 2pm to: 4pm)
+Now you have 5 tasks in the list.
+------------------------------------------------------------
+OOPS!!! I'm sorry, but I don't know what that means :-(
+------------------------------------------------------------
+Here are the tasks in your list:
+    1. [T][ ] 2103
+    2. [T][ ] 2109
+    3. [T][ ] eg1311
+    4. [D][ ] return book (by: Sunday)
+    5. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+------------------------------------------------------------
+Bye. Hope to see you again soon!
+------------------------------------------------------------

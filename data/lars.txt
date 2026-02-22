@@ -1,0 +1,8 @@
+T | 1 | 2103listmark 1
+T | 0 | 1231
+D | 1 | return library book | 2026-02-15 1800
+T | 0 | 111
+D | 1 | return library book | 2026-02-15 1800
+E | 0 | project meeting | 2026-02-10 | 2026-02-20
+T | 0 | read book
+T | 0 | CS2103
