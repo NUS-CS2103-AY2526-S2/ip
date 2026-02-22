@@ -1,0 +1,91 @@
+.root {
+    -fx-font-family: "Arial", sans-serif;
+    -fx-background-color: #1a0026; /* Darker purple background */
+}
+
+/* ScrollPane styling */
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #1a0026;
+}
+
+/* Dialog Container */
+#dialogContainer {
+    -fx-spacing: 15;
+    -fx-padding: 10;
+}
+
+/* User Dialog Bubble */
+.user-label {
+    -fx-background-color: linear-gradient(to bottom right, #ffd700, #ff8c00); /* JoJo Gold Gradient */
+    -fx-text-fill: black;
+    -fx-padding: 12;
+    -fx-background-radius: 20 20 0 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 10, 0, 4, 4);
+    -fx-border-color: #ffaa00;
+    -fx-border-radius: 20 20 0 20;
+    -fx-border-width: 2;
+}
+
+/* JoJo Dialog Bubble */
+.jojo-label {
+    -fx-background-color: linear-gradient(to bottom right, #9b4dff, #4a0072); /* JoJo Purple Gradient */
+    -fx-text-fill: white;
+    -fx-padding: 12;
+    -fx-background-radius: 0 20 20 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 215, 0, 0.4), 10, 0, 0, 0); /* Gold glow for JoJo */
+    -fx-border-color: #ffd700; /* Gold border for JoJo to show dominance */
+    -fx-border-radius: 0 20 20 20;
+    -fx-border-width: 2;
+}
+
+/* Error Dialog Bubble */
+.error-label {
+    -fx-background-color: linear-gradient(to bottom right, #ff4d4d, #990000); /* Red Gradient */
+    -fx-text-fill: white;
+    -fx-padding: 12;
+    -fx-background-radius: 0 20 20 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.9), 12, 0, 0, 0);
+    -fx-border-color: #000000; /* Black border for a dramatic effect */
+    -fx-border-radius: 0 20 20 20;
+    -fx-border-width: 3;
+}
+
+/* ImageView styling */
+.image-view {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 5, 0, 0, 0);
+}
+
+/* Input field */
+.text-field {
+    -fx-background-color: #4a0072;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #b39ddb;
+    -fx-background-radius: 20;
+    -fx-border-color: #ffd700;
+    -fx-border-radius: 20;
+    -fx-border-width: 2;
+}
+
+/* Send Button */
+.button {
+    -fx-background-color: #ffd700;
+    -fx-text-fill: #2b0040;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #ffea00;
+}
