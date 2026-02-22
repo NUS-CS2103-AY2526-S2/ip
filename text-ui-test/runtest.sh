@@ -1,3 +1,8 @@
+# NOTE:
+# This folder supports I/O redirection testing (A-TextUiTesting).
+# If your project uses Gradle, prefer running/building via Gradle commands.
+# Ensure input.txt and EXPECTED.TXT reflect the current behavior.
+
 #!/usr/bin/env bash
 
 # create bin directory if it doesn't exist
@@ -20,11 +25,7 @@ then
 fi
 
 # run the program, feed commands from input.txt file and redirect the output to the ACTUAL.TXT
-java -classpath ../bin Duke < input.txt > ACTUAL.TXT
-
-# convert to UNIX format
-cp EXPECTED.TXT EXPECTED-UNIX.TXT
-dos2unix ACTUAL.TXT EXPECTED-UNIX.TXT
+java -classpath ../bin Minnie < input.txt > ACTUAL.TXT
 
 # compare the output to the expected output
 diff ACTUAL.TXT EXPECTED-UNIX.TXT
