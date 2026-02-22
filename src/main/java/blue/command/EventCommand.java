@@ -34,7 +34,7 @@ public class EventCommand extends Command {
         Event event = new Event(description, from, to);
         tasks.add(event);
         storage.save(tasks.getTasks());
-        return "Got it. I've added this task:\n  " + event
-                + "\nNow you have " + tasks.size() + " tasks in the list.";
+        return "Saved it.\n  " + event
+                + "\n" + tasks.size() + " tasks on the board.";
     }
 }

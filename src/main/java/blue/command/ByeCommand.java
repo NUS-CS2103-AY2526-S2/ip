@@ -9,7 +9,7 @@ import blue.TaskList;
 public class ByeCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) {
-        return "Bye. Hope to see u again soon!";
+        return "Later. Don't get lost out there.";
     }
 
     @Override

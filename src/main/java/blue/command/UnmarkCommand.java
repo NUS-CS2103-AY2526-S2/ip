@@ -24,8 +24,8 @@ public class UnmarkCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
         StringBuilder sb = new StringBuilder();
-        sb.append(indexes.length == 1 ? "OK, I've marked this task as not done yet:"
-                : "OK, I've marked these tasks as not done yet:");
+        sb.append(indexes.length == 1 ? "Pulled it back."
+                : "Pulled them back.");
         for (int index : indexes) {
             Task task = tasks.get(index);
             task.unmark();

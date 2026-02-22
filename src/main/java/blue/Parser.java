@@ -78,7 +78,7 @@ public class Parser {
             }
             return new FindCommand(rest);
         default:
-            throw new BlueException("huh");
+            throw new BlueException("huh? that's not a command I know.");
         }
     }
 

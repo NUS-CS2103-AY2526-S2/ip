@@ -35,7 +35,7 @@ public class Blue {
      * @return The menu string with list of commands.
      */
     public String getMenu() {
-        return "Hello! I'm Blue\nWhat can I do for u?\n\n"
+        return "Hey, I'm Blue.\nWhat do you need?\n\n"
                 + "Type 'help' to see available commands.";
     }
 
@@ -53,7 +53,7 @@ public class Blue {
         } catch (BlueException e) {
             return e.getMessage();
         } catch (Exception e) {
-            return "[ERROR] Something went wrong.";
+            return "Something went wrong. Try again.";
         }
     }
 }

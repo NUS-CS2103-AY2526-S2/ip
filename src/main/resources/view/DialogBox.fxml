@@ -14,7 +14,7 @@
     <children>
         <Label fx:id="dialog" text="Label" wrapText="true"
                minHeight="-Infinity" HBox.hgrow="ALWAYS"
-               style="-fx-font-family: 'System'; -fx-font-size: 13px;" />
+               style="-fx-font-family: 'Consolas'; -fx-font-size: 13px;" />
         <ImageView fx:id="displayPicture" fitHeight="60.0" fitWidth="60.0"
                    pickOnBounds="true" preserveRatio="true" />
     </children>

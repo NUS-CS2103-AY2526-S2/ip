@@ -24,8 +24,8 @@ public class MarkCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
         StringBuilder sb = new StringBuilder();
-        sb.append(indexes.length == 1 ? "Nice! I've marked this task as done:"
-                : "Nice! I've marked these tasks as done:");
+        sb.append(indexes.length == 1 ? "Done deal."
+                : "Done deals.");
         for (int index : indexes) {
             Task task = tasks.get(index);
             task.mark();
