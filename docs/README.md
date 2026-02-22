@@ -4,6 +4,29 @@
 
 ![Blue chatbot screenshot](Ui.png)
 
+## Table of Contents
+
+- [Blue User Guide](#blue-user-guide)
+  - [Table of Contents](#table-of-contents)
+  - [Quick Start](#quick-start)
+  - [Command Summary](#command-summary)
+  - [Features](#features)
+    - [Task Types](#task-types)
+    - [Add a Todo — `todo`](#add-a-todo--todo)
+    - [Add a Deadline — `deadline`](#add-a-deadline--deadline)
+    - [Add an Event — `event`](#add-an-event--event)
+    - [List All Tasks — `list`](#list-all-tasks--list)
+    - [Mark Tasks as Done — `mark`](#mark-tasks-as-done--mark)
+    - [Unmark Tasks — `unmark`](#unmark-tasks--unmark)
+    - [Delete Tasks — `delete`](#delete-tasks--delete)
+    - [Search Tasks — `find`](#search-tasks--find)
+    - [Help — `help`](#help--help)
+    - [Exit — `bye`](#exit--bye)
+  - [Data \& Storage](#data--storage)
+  - [Constraints \& Notes](#constraints--notes)
+
+---
+
 ## Quick Start
 
 1. Ensure **Java 17** or later is installed.
