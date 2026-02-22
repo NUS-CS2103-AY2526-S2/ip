@@ -1,3 +1,6 @@
+# Visual Studio Code files
+/.vscode/
+
 # IDEA files
 /.idea/
 /out/
@@ -15,3 +18,4 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+/tasks.txt
