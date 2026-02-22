@@ -1,0 +1,48 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'checkstyle'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+    id 'io.github.goooler.shadow' version '8.1.8'
+}
+
+repositories {
+    mavenCentral()
+}
+
+application {
+    mainClass.set("krypto.Launcher")
+}
+
+javafx {
+    version = "17"
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+    configuration = "compileOnly"
+}
+
+shadowJar {
+    archiveBaseName.set("krypto")
+    archiveClassifier.set("")
+    archiveVersion.set("0.1.0")
+}
+
+checkstyle {
+    toolVersion = '10.2'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+dependencies {
+    String javaFxVersion = "17.0.7"
+    String[] platforms = ["win", "linux", "mac-aarch64"]
+    for (String platform : platforms) {
+        implementation "org.openjfx:javafx-base:${javaFxVersion}:${platform}"
+        implementation "org.openjfx:javafx-controls:${javaFxVersion}:${platform}"
+        implementation "org.openjfx:javafx-fxml:${javaFxVersion}:${platform}"
+        implementation "org.openjfx:javafx-graphics:${javaFxVersion}:${platform}"
+    }
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+}
