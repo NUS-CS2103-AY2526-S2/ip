@@ -24,6 +24,9 @@ public class TodoCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
         Todo todo = new Todo(description);
+        if (tasks.hasDuplicate(todo)) {
+            return "Already on the board:\n  " + todo;
+        }
         tasks.add(todo);
         storage.save(tasks.getTasks());
         return "Locked in.\n  " + todo
