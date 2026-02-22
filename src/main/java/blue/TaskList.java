@@ -76,6 +76,17 @@ public class TaskList {
     }
 
     /**
+     * Checks whether a task with identical display text already exists in the list.
+     *
+     * @param task The task to check for duplicates.
+     * @return true if a duplicate is found, false otherwise.
+     */
+    public boolean hasDuplicate(Task task) {
+        String incoming = task.toString();
+        return tasks.stream().anyMatch(t -> t.toString().equals(incoming));
+    }
+
+    /**
      * Finds all tasks that contain the given keyword in their description.
      *
      * @param keyword the keyword to search for

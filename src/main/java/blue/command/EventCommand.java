@@ -32,6 +32,9 @@ public class EventCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
         Event event = new Event(description, from, to);
+        if (tasks.hasDuplicate(event)) {
+            return "Already on the board:\n  " + event;
+        }
         tasks.add(event);
         storage.save(tasks.getTasks());
         return "Saved it.\n  " + event

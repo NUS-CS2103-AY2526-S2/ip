@@ -28,6 +28,9 @@ public class DeadlineCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
         Deadline deadline = new Deadline(description, by);
+        if (tasks.hasDuplicate(deadline)) {
+            return "Already on the board:\n  " + deadline;
+        }
         tasks.add(deadline);
         storage.save(tasks.getTasks());
         return "On the clock.\n  " + deadline
