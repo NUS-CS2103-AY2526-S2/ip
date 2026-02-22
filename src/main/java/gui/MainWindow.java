@@ -35,6 +35,10 @@ public class MainWindow extends AnchorPane {
     private final Image userImage = new Image(this.getClass().getResourceAsStream("/image/user.png"));
     private final Image blueImage = new Image(this.getClass().getResourceAsStream("/image/blue.png"));
 
+    /**
+     * Initialises the main window by binding scroll behaviour,
+     * dialog container width, and applying the background image.
+     */
     @FXML
     public void initialize() {
         scrollPane.vvalueProperty().bind(dialogContainer.heightProperty());

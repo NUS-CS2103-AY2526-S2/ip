@@ -32,7 +32,7 @@ public class FindCommandTest {
         FindCommand cmd = new FindCommand("book");
         Storage storage = new Storage(TEST_FILE_PATH);
         String result = cmd.execute(tasks, storage);
-        assertTrue(result.contains("Here are the matching tasks:"));
+        assertTrue(result.contains("Found these:"));
         assertTrue(result.contains("read book"));
         assertFalse(result.contains("buy groceries"));
         assertTrue(result.contains("return book"));

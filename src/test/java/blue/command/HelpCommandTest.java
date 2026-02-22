@@ -26,9 +26,8 @@ public class HelpCommandTest {
         HelpCommand cmd = new HelpCommand();
         Storage storage = new Storage(TEST_FILE_PATH);
         String result = cmd.execute(tasks, storage);
-        assertTrue(result.contains("Available commands"));
+        assertTrue(result.contains("Available Commands"));
         assertTrue(result.contains("help"));
-        assertTrue(result.contains("mark"));
-        assertTrue(result.contains("e.g., mark 1 2 3"));
+        assertTrue(result.contains("mark / unmark <numbers>"));
     }
 }
