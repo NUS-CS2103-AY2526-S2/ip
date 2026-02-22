@@ -53,7 +53,7 @@ public class Blue {
         } catch (BlueException e) {
             return e.getMessage();
         } catch (Exception e) {
-            return "Something went wrong. Try again.";
+            return "That one stumped me. Try a different command.";
         }
     }
 }

@@ -44,7 +44,7 @@ public class Storage {
                     .filter(task -> task != null)
                     .collect(Collectors.toCollection(ArrayList::new));
         } catch (IOException e) {
-            throw new BlueException("[ERROR] Could not read data file.");
+            throw new BlueException("Couldn't load your saves. Starting fresh.");
         }
     }
 
@@ -66,7 +66,7 @@ public class Storage {
                 writer.write(content);
             }
         } catch (IOException e) {
-            throw new BlueException("[ERROR] Could not save data file.");
+            throw new BlueException("Couldn't save your tasks. Check your storage.");
         }
     }
 

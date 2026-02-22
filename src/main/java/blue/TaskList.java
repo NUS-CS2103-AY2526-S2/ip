@@ -38,8 +38,18 @@ public class TaskList {
         tasks.add(task);
     }
 
-    public Task get(int index) {
-        assert index >= 0 && index < tasks.size() : "index should be within valid range";
+    /**
+     * Returns the task at the specified index.
+     *
+     * @param index The 0-based index of the task to retrieve.
+     * @return The task at the given index.
+     * @throws BlueException If the index is out of range.
+     */
+    public Task get(int index) throws BlueException {
+        if (index < 0 || index >= tasks.size()) {
+            throw new BlueException("Task " + (index + 1) + " doesn't exist. "
+                    + "You've got " + tasks.size() + " tasks on the board.");
+        }
         return tasks.get(index);
     }
 
@@ -49,8 +59,11 @@ public class TaskList {
      * @param index The index of the task to remove.
      * @return The removed task.
      */
-    public Task remove(int index) {
-        assert index >= 0 && index < tasks.size() : "index should be within valid range";
+    public Task remove(int index) throws BlueException {
+        if (index < 0 || index >= tasks.size()) {
+            throw new BlueException("Task " + (index + 1) + " doesn't exist. "
+                    + "You've got " + tasks.size() + " tasks on the board.");
+        }
         return tasks.remove(index);
     }
 

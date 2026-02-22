@@ -48,22 +48,22 @@ public class Parser {
             return new ListCommand();
         case "mark":
             if (rest.isEmpty()) {
-                throw new BlueException("[INVALID] Task number cannot be empty.");
+                throw new BlueException("Which task? Give me a number.");
             }
             return new MarkCommand(parseIndices(rest));
         case "unmark":
             if (rest.isEmpty()) {
-                throw new BlueException("[INVALID] Task number cannot be empty.");
+                throw new BlueException("Which task? Give me a number.");
             }
             return new UnmarkCommand(parseIndices(rest));
         case "delete":
             if (rest.isEmpty()) {
-                throw new BlueException("[INVALID] Task number cannot be empty.");
+                throw new BlueException("Which task? Give me a number.");
             }
             return new DeleteCommand(parseIndices(rest));
         case "todo":
             if (rest.isEmpty()) {
-                throw new BlueException("[INVALID] The description of a todo cannot be empty.");
+                throw new BlueException("Wrong params. Usage: todo <desc>");
             }
             return new TodoCommand(rest);
         case "deadline":
@@ -74,7 +74,7 @@ public class Parser {
             return new EventCommand(descFromTo[0], descFromTo[1], descFromTo[2]);
         case "find":
             if (rest.isEmpty()) {
-                throw new BlueException("[INVALID] The search keyword cannot be empty.");
+                throw new BlueException("What to find? Give me a keyword.");
             }
             return new FindCommand(rest);
         default:
@@ -107,7 +107,7 @@ public class Parser {
             try {
                 result[i] = Integer.parseInt(parts[i]) - 1;
             } catch (NumberFormatException e) {
-                throw new BlueException("[INVALID] '" + parts[i] + "' is not a valid task number.");
+                throw new BlueException("'" + parts[i] + "' isn't a task number.");
             }
         }
         return result;
@@ -124,10 +124,10 @@ public class Parser {
         assert args != null : "args should not be null";
         String[] descBy = args.split(" /by ", 2);
         if (descBy.length < 2 || descBy[0].isEmpty()) {
-            throw new BlueException("[INVALID] The description of a deadline cannot be empty.");
+            throw new BlueException("Wrong params. Usage: deadline <desc> /by <date>");
         }
         if (descBy[1].isEmpty()) {
-            throw new BlueException("[INVALID] The deadline time cannot be empty.");
+            throw new BlueException("Wrong params. Usage: deadline <desc> /by <date>");
         }
         assert descBy.length == 2 : "parseDeadline should return array of length 2";
         return descBy;
@@ -144,13 +144,13 @@ public class Parser {
         assert args != null : "args should not be null";
         String[] descFromTo = args.split(" /from | /to ", 3);
         if (descFromTo.length < 3 || descFromTo[0].isEmpty()) {
-            throw new BlueException("[INVALID] The description of an event cannot be empty.");
+            throw new BlueException("Wrong params. Usage: event <desc> /from <date> /to <date>");
         }
         if (descFromTo[1].isEmpty()) {
-            throw new BlueException("[INVALID] The event start time cannot be empty.");
+            throw new BlueException("Wrong params. Usage: event <desc> /from <date> /to <date>");
         }
         if (descFromTo[2].isEmpty()) {
-            throw new BlueException("[INVALID] The event end time cannot be empty.");
+            throw new BlueException("Wrong params. Usage: event <desc> /from <date> /to <date>");
         }
         assert descFromTo.length == 3 : "parseEvent should return array of length 3";
         return descFromTo;

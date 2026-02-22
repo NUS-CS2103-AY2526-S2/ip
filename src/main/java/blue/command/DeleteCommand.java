@@ -25,16 +25,14 @@ public class DeleteCommand extends Command {
 
     @Override
     public String execute(TaskList tasks, Storage storage) throws BlueException {
-        StringBuilder sb = new StringBuilder();
-        sb.append(indexes.length == 1 ? "Gone."
-                : "All gone.");
         Arrays.sort(indexes);
+        StringBuilder sb = new StringBuilder();
         for (int i = indexes.length - 1; i >= 0; i--) {
             Task removed = tasks.remove(indexes[i]);
-            sb.insert(sb.indexOf(":") + 1, "\n  " + removed);
+            sb.append("\n  ").append(removed);
         }
         storage.save(tasks.getTasks());
-        sb.append("\n" + tasks.size() + " tasks on the board.");
-        return sb.toString();
+        String header = indexes.length == 1 ? "Gone." : "All gone.";
+        return header + sb + "\n" + tasks.size() + " tasks on the board.";
     }
 }
