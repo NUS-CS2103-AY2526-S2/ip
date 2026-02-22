@@ -30,7 +30,7 @@ public class DeadlineCommand extends Command {
         Deadline deadline = new Deadline(description, by);
         tasks.add(deadline);
         storage.save(tasks.getTasks());
-        return "Got it. I've added this task:\n  " + deadline
-                + "\nNow you have " + tasks.size() + " tasks in the list.";
+        return "On the clock.\n  " + deadline
+                + "\n" + tasks.size() + " tasks on the board.";
     }
 }

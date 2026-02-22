@@ -11,9 +11,9 @@ public class ListCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) {
         if (tasks.size() == 0) {
-            return "Your task list is empty. Add some tasks to get started!";
+            return "Board's clear. Nothing to do.";
         }
-        StringBuilder sb = new StringBuilder("Here are the tasks in your list:");
+        StringBuilder sb = new StringBuilder("Here's what's on the board:");
         int count = 1;
         for (Task task : tasks.getTasks()) {
             sb.append("\n  ").append(count++).append(". ").append(task.toString());

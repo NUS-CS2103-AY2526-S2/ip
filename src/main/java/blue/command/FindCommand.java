@@ -23,7 +23,10 @@ public class FindCommand extends Command {
     @Override
     public String execute(TaskList tasks, Storage storage) {
         TaskList matchingTasks = tasks.find(keyword);
-        StringBuilder sb = new StringBuilder("Here are the matching tasks:");
+        if (matchingTasks.size() == 0) {
+            return "Nothing matched. Try a different keyword.";
+        }
+        StringBuilder sb = new StringBuilder("Found these:");
         int count = 1;
         for (Task task : matchingTasks.getTasks()) {
             sb.append("\n  ").append(count++).append(". ").append(task.toString());

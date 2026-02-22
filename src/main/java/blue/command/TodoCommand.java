@@ -26,7 +26,7 @@ public class TodoCommand extends Command {
         Todo todo = new Todo(description);
         tasks.add(todo);
         storage.save(tasks.getTasks());
-        return "Got it. I've added this task:\n  " + todo
-                + "\nNow you have " + tasks.size() + " tasks in the list.";
+        return "Locked in.\n  " + todo
+                + "\n" + tasks.size() + " tasks on the board.";
     }
 }
