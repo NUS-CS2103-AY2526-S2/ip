@@ -21,6 +21,7 @@ public class Luna {
     private final TaskList tasks;
     private final Storage storage = new Storage();
     private final Ui ui = new Ui();
+    private boolean shouldExit;
 
     /**
      * Creates a Luna instance and loads saved tasks from storage.
@@ -33,7 +34,22 @@ public class Luna {
             ui.showError("Warning: could not load saved tasks.");
             loadedTasks = new TaskList();
         }
-        this.tasks = loadedTasks;
+        tasks = loadedTasks;
+        shouldExit = false;
+    }
+
+    /**
+     * Generates a response for the user's chat message.
+     */
+    public String getResponse(String input) {
+        return "Luna heard: " + input;
+    }
+
+    /**
+     * Used by MainWindow to know whether to close the app after a user input.
+     */
+    public boolean isExit(String input) {
+        return shouldExit;
     }
 
     /**
