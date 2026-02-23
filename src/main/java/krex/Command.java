@@ -1,10 +1,16 @@
 package krex;
 
+/**
+ * Represents a parsed user command.
+ * <p>
+ * A command contains the command type and the relevant payload (task, index, keyword)
+ * depending on the type.
+ */
 public class Command {
     public final CommandType type;
-    public final Task task;   // for add commands
-    public final int index;   // for mark/unmark/delete (1-based)
-    public final String keyword;
+    public final Task task;        // for add commands
+    public final int index;        // for mark/unmark/delete (1-based)
+    public final String keyword;   // for find
 
     private Command(CommandType type, Task task, int index, String keyword) {
         this.type = type;
