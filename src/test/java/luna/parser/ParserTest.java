@@ -36,7 +36,8 @@ public class ParserTest {
 
         for (String input : inputs) {
             // assertThrows(expected exception, actual exception, failure message if there's mismatch)
-            LunaException ex = assertThrows(LunaException.class, () -> Parser.parseTodo(input),
+            LunaException ex = assertThrows(
+                    LunaException.class, () -> Parser.parseTodo(input),
                     "Expected LunaException for input: " + input);
 
             // assertEquals(expected ex message, actual ex message, failure message if there's mismatch)
@@ -69,7 +70,8 @@ public class ParserTest {
         String[] inputs = {"", "   ", "return book", "return book /by", " /by 2019-10-15"};
 
         for (String input : inputs) {
-            LunaException ex = assertThrows(LunaException.class, () -> Parser.parseDeadline(input),
+            LunaException ex = assertThrows(
+                    LunaException.class, () -> Parser.parseDeadline(input),
                     "Expected LunaException for input: " + input);
 
             assertEquals(
