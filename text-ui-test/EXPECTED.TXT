@@ -1,7 +1,124 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+	-----------------------------------
+	Hello! I'm Amia!
+	What can I do for you?
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [T][ ] read book
+	You have 1 task.
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [D][ ] return book (by: June 6th)
+	You have 2 tasks.
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [E][ ] project meeting (from: Aug 6th 2pm to: 4pm)
+	You have 3 tasks.
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [T][ ] join sports club
+	You have 4 tasks.
+	-----------------------------------
+	-----------------------------------
+	I've marked the task as done!
+	   [T][X] read book
+	-----------------------------------
+	-----------------------------------
+	I've marked the task as done!
+	   [T][X] join sports club
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [T][ ] borrow book
+	You have 5 tasks.
+	-----------------------------------
+	-----------------------------------
+	Here are your tasks: 
+	1. [T][X] read book
+	2. [D][ ] return book (by: June 6th)
+	3. [E][ ] project meeting (from: Aug 6th 2pm to: 4pm)
+	4. [T][X] join sports club
+	5. [T][ ] borrow book
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [D][ ] return book (by: Sunday)
+	You have 6 tasks.
+	-----------------------------------
+	-----------------------------------
+	I've added this task!
+	   [E][ ] project meeting (from: Mon 2pm to: 4pm)
+	You have 7 tasks.
+	-----------------------------------
+	-----------------------------------
+	... The description of a task cannot be empty...
+	-----------------------------------
+	-----------------------------------
+	Invalid format... Use: deadline <desc> /by <date>
+	-----------------------------------
+	-----------------------------------
+	... The description of a task can't be empty...
+	-----------------------------------
+	-----------------------------------
+	... The deadline can't be empty...
+	-----------------------------------
+	-----------------------------------
+	Invalid format... Use: event <desc> /from <start> /to <end>
+	-----------------------------------
+	-----------------------------------
+	...The description of a task can't be empty...
+	-----------------------------------
+	-----------------------------------
+	... The end time can't be empty...
+	-----------------------------------
+	-----------------------------------
+	... The start time can't be empty...
+	-----------------------------------
+	-----------------------------------
+	...The description of a task can't be empty...
+	-----------------------------------
+	-----------------------------------
+	... Invalid format... Use: mark <index>
+	-----------------------------------
+	-----------------------------------
+	... Invalid task number...
+	-----------------------------------
+	-----------------------------------
+	... Invalid format... Use: unmark <index>
+	-----------------------------------
+	-----------------------------------
+	... Invalid task number...
+	-----------------------------------
+	-----------------------------------
+	Here are your tasks: 
+	1. [T][X] read book
+	2. [D][ ] return book (by: June 6th)
+	3. [E][ ] project meeting (from: Aug 6th 2pm to: 4pm)
+	4. [T][X] join sports club
+	5. [T][ ] borrow book
+	6. [D][ ] return book (by: Sunday)
+	7. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+	-----------------------------------
+	-----------------------------------
+	... Invalid format... Use: delete <index>
+	-----------------------------------
+	-----------------------------------
+	I've removed this task:
+	   [T][X] read book
+	You have 6 tasks.
+	-----------------------------------
+	-----------------------------------
+	Here are your tasks: 
+	1. [D][ ] return book (by: June 6th)
+	2. [E][ ] project meeting (from: Aug 6th 2pm to: 4pm)
+	3. [T][X] join sports club
+	4. [T][ ] borrow book
+	5. [D][ ] return book (by: Sunday)
+	6. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+	-----------------------------------
+	-----------------------------------
+	Bye!
+	-----------------------------------
