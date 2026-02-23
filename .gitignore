@@ -13,5 +13,14 @@ src/main/resources/docs/
 *.iml
 bin/
 
+#Java files
+*.class
+
+
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+/config/
+data/
+.vscode/
+*.xml
