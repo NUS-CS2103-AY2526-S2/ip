@@ -1,26 +1,48 @@
-# Duke project template
+# Haru
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+> A friendly task management chatbot with a warm spring-themed GUI.
 
-## Setting up in Intellij
+![Haru UI](docs/Ui.png)
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Features
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
+- **Task management** — Create and track todos, deadlines, and events
+- **Contact management** — Store and search contacts
+- **Flexible date input** — Accepts `yyyy-MM-dd` or `yyyy-MM-dd HHmm`
+- **Persistent storage** — Tasks and contacts are saved automatically
+- **JavaFX GUI** — Clean chat interface with a warm spring theme
+
+## Quick Start
+
+**Prerequisites:** JDK 17
+
+1. Download `haru.jar` from the [latest release](../../releases), or build it yourself:
    ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
+   ./gradlew shadowJar
+   ```
+2. Run:
+   ```
+   java -jar haru.jar
    ```
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Command Summary
+
+| Command | Syntax | Description |
+|---------|--------|-------------|
+| `todo` | `todo DESCRIPTION` | Add a todo |
+| `deadline` | `deadline DESCRIPTION /by DATE` | Add a deadline |
+| `event` | `event DESCRIPTION /from DATE /to DATE` | Add an event |
+| `list` | `list` | List all tasks |
+| `find` | `find KEYWORD` | Find tasks by keyword |
+| `mark` | `mark INDEX` | Mark a task as done |
+| `unmark` | `unmark INDEX` | Mark a task as not done |
+| `delete` | `delete INDEX` | Delete a task |
+| `contact` | `contact NAME /phone PHONE /email EMAIL` | Add a contact |
+| `contact list` | `contact list` | List all contacts |
+| `contact delete` | `contact delete INDEX` | Delete a contact |
+| `contact find` | `contact find KEYWORD` | Find contacts by keyword |
+| `bye` | `bye` | Exit the application |
+
+## Date Formats
+
+Dates can be entered as `yyyy-MM-dd` (e.g. `2024-01-15`) or with time as `yyyy-MM-dd HHmm` (e.g. `2024-01-15 1800`).

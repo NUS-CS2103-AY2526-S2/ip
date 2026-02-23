@@ -1,0 +1,285 @@
+/* ── Warm Spring Theme ── */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13.5px;
+    -fx-background-color: #FFF8F0;
+}
+
+/* ── Header Bar ── */
+
+.header-bar {
+    -fx-background-color: linear-gradient(to right, #F8C8C8, #FADADD);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.header-title {
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5D3A3A;
+}
+
+.header-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8B6060;
+}
+
+/* ── Dialog Containers ── */
+
+.dialog-container {
+    -fx-padding: 4 12 4 12;
+}
+
+/* ── Bubbles ── */
+
+.dialog-bubble {
+    -fx-padding: 10 14 6 14;
+    -fx-max-width: 310;
+}
+
+.dialog-text {
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #3D3030;
+}
+
+.dialog-timestamp {
+    -fx-font-size: 10px;
+    -fx-text-fill: #B09090;
+    -fx-padding: 4 0 0 0;
+}
+
+/* User bubbles */
+.user-bubble {
+    -fx-background-color: linear-gradient(to bottom, #FFD6DC, #FFC4CC);
+    -fx-background-radius: 16 16 4 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.user-bubble .dialog-text {
+    -fx-text-fill: #5D3A3A;
+}
+
+.user-bubble .dialog-timestamp {
+    -fx-text-fill: #C09898;
+}
+
+/* Haru bubbles */
+.haru-bubble {
+    -fx-background-color: linear-gradient(to bottom, #FFFFFF, #FFF5EE);
+    -fx-background-radius: 16 16 16 4;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.haru-bubble .dialog-text {
+    -fx-text-fill: #3D3030;
+}
+
+.haru-bubble .dialog-timestamp {
+    -fx-text-fill: #B09090;
+}
+
+/* Error bubbles */
+.error-bubble {
+    -fx-background-color: linear-gradient(to bottom, #FFF0EE, #FFE8E4);
+    -fx-background-radius: 16 16 16 4;
+    -fx-border-color: #E8B8B0;
+    -fx-border-radius: 16 16 16 4;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.error-bubble .dialog-text {
+    -fx-text-fill: #8B3A3A;
+}
+
+.error-bubble .dialog-timestamp {
+    -fx-text-fill: #C09898;
+}
+
+/* ── Input Bar ── */
+
+.input-bar {
+    -fx-background-color: #FFF8F0;
+    -fx-border-color: #F0E0D8;
+    -fx-border-width: 1 0 0 0;
+}
+
+.input-field {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-color: #E8D4C8;
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+    -fx-padding: 8 16 8 16;
+    -fx-font-size: 13.5px;
+    -fx-prompt-text-fill: #C0A8A0;
+}
+
+.input-field:focused {
+    -fx-border-color: #D4A0A0;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(212,160,160,0.2), 4, 0, 0, 0);
+}
+
+/* Send button */
+.send-button {
+    -fx-background-color: linear-gradient(to bottom, #F8B0B0, #E89090);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-min-width: 38;
+    -fx-min-height: 38;
+    -fx-max-width: 38;
+    -fx-max-height: 38;
+    -fx-background-radius: 19;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(232,144,144,0.3), 4, 0, 0, 2);
+}
+
+.send-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #F0A0A0, #D87878);
+    -fx-effect: dropshadow(gaussian, rgba(232,144,144,0.5), 6, 0, 0, 3);
+}
+
+.send-button:pressed {
+    -fx-background-color: #D07070;
+    -fx-effect: dropshadow(gaussian, rgba(232,144,144,0.2), 2, 0, 0, 1);
+}
+
+/* ── Scroll Pane ── */
+
+.scroll-pane {
+    -fx-background-color: #FFF8F0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #FFF8F0;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #D4B0A8;
+    -fx-background-radius: 4;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #C09890;
+}
+
+.scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical .increment-button,
+.scroll-pane .scroll-bar:vertical .decrement-button {
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane .scroll-bar:vertical .increment-arrow,
+.scroll-pane .scroll-bar:vertical .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* ── Response Text Styles ── */
+
+.response-header {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5D3A3A;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 2 0;
+}
+
+.response-message {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5D3A3A;
+}
+
+.response-count {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B09090;
+    -fx-padding: 2 0 0 0;
+}
+
+/* ── Task & Contact Cards ── */
+
+.task-card {
+    -fx-background-color: #FFF3EC;
+    -fx-background-radius: 6;
+    -fx-border-width: 0 0 0 3;
+    -fx-border-radius: 6;
+    -fx-padding: 6 8 6 8;
+    -fx-border-color: transparent;
+}
+
+.task-card-todo { -fx-border-color: transparent transparent transparent #7AAF89; }
+.task-card-deadline { -fx-border-color: transparent transparent transparent #E09070; }
+.task-card-event { -fx-border-color: transparent transparent transparent #9B8EC4; }
+.task-card-contact { -fx-border-color: transparent transparent transparent #6EA8C8; }
+
+/* Type badges */
+.task-badge {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-padding: 2 6 2 6;
+    -fx-background-radius: 3;
+}
+
+.badge-todo { -fx-background-color: #7AAF89; }
+.badge-deadline { -fx-background-color: #E09070; }
+.badge-event { -fx-background-color: #9B8EC4; }
+.badge-contact { -fx-background-color: #6EA8C8; }
+
+/* Task content */
+.task-number {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B09090;
+    -fx-font-weight: bold;
+    -fx-min-width: 16;
+    -fx-alignment: center-right;
+}
+
+.task-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3D3030;
+}
+
+.task-done {
+    -fx-text-fill: #A89898;
+}
+
+.task-check {
+    -fx-text-fill: #7AAF89;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.task-date {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B09090;
+    -fx-padding: 0 0 0 2;
+}
+
+/* Contact details */
+.contact-name {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3D3030;
+    -fx-font-weight: bold;
+}
+
+.contact-detail {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8B6060;
+}
+
+.contact-detail-sep {
+    -fx-font-size: 11px;
+    -fx-text-fill: #C0A8A0;
+}

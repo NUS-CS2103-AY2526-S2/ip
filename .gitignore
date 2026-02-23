@@ -15,3 +15,9 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Claude Code configuration (local only)
+CLAUDE.md
+
+# Test JAR output
+test-jar/
