@@ -1,7 +1,96 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+1. [T][ ] borrow book
+2. [D][X] return book (by: Sunday)
+3. [D][ ] do homework (by: no idea :-p)
 
+Hello! I'm Fei
+Above is your previously saved list.
+What can I do for you?
+
+Got it. I've added this task:
+    [T][ ] borrow book
+Now you have 4 tasks in the list.
+
+Got it. I've added this task:
+    [D][ ] return book (by: Sunday)
+Now you have 5 tasks in the list.
+
+Got it. I've added this task:
+    [E][ ] project meeting (from: Mon 2pm to: 4pm)
+Now you have 6 tasks in the list.
+
+Got it. I've added this task:
+    [D][ ] do homework (by: no idea :-p)
+Now you have 7 tasks in the list.
+
+1. [T][ ] borrow book
+2. [D][X] return book (by: Sunday)
+3. [D][ ] do homework (by: no idea :-p)
+4. [T][ ] borrow book
+5. [D][ ] return book (by: Sunday)
+6. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+7. [D][ ] do homework (by: no idea :-p)
+
+Nice! I've marked this task as done:
+    [D][X] return book (by: Sunday)
+
+Nice! I've marked this task as done:
+    [T][X] borrow book
+
+Nice! I've marked this task as not done yet:
+    [T][ ] borrow book
+
+1. [T][ ] borrow book
+2. [D][X] return book (by: Sunday)
+3. [D][ ] do homework (by: no idea :-p)
+4. [T][ ] borrow book
+5. [D][ ] return book (by: Sunday)
+6. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+7. [D][ ] do homework (by: no idea :-p)
+
+Task number must be a number
+
+Nice! I've marked this task as done:
+    [E][X] project meeting (from: Mon 2pm to: 4pm)
+
+That task number is out of range.
+
+A/An todo must have a description.
+
+A/An deadline must have a description.
+
+Must follow this format: 
+deadline <description> /by <date>
+
+A/An event must have a description.
+
+Must follow this format: 
+event <description> /from <date> /to <date>
+
+Must follow this format: 
+event <description> /from <date> /to <date>
+
+Noted. I've removed this task:
+    [D][ ] do homework (by: no idea :-p)
+Now you have 6 tasks in the list.
+
+That task number is out of range.
+
+That task number is out of range.
+
+1. [T][ ] borrow book
+2. [D][X] return book (by: Sunday)
+3. [T][ ] borrow book
+4. [D][ ] return book (by: Sunday)
+5. [E][X] project meeting (from: Mon 2pm to: 4pm)
+6. [D][ ] do homework (by: no idea :-p)
+
+Must follow this format: 
+mark <valid number>
+
+Must follow this format: 
+unmark <valid number>
+
+Must follow this format: 
+delete <valid number>
+
+Bye. Hope to see you again soon!

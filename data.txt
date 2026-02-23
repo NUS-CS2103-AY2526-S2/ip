@@ -1,0 +1,3 @@
+T // true // homework
+E // false // meeting // Feb 23 2026 // Feb 24 2026
+D // false // assignment // tues

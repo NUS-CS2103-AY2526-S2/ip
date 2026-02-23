@@ -1,0 +1,27 @@
+todo borrow book
+deadline return book /by Sunday
+deadline return book2 /by 2019-10-15
+event project meeting /from Mon 2pm /to 4pm
+deadline do homework /by no idea :-p
+list
+mark 2
+mark 4
+unmark 4
+list
+mark test
+mark 6
+mark -1
+todo 
+deadline 
+deadline do homework
+event 
+event do homework
+event do homework /from 2pm
+delete 3
+delete 10
+delete -1
+list
+mark 
+unmark 
+delete 
+bye
