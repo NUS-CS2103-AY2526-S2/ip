@@ -19,6 +19,7 @@ public abstract class Command {
      * @param args the arguments associated with this command
      */
     public Command(String args) {
+        assert args != null;
         this.args = args;
     }
 

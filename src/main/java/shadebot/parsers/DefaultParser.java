@@ -26,6 +26,7 @@ public class DefaultParser implements Parser {
      */
     @Override
     public Command parse(String inp) {
+        assert inp != null;
         String[] words = inp.strip().split(" ", 2);
         switch (words[0]) {
             case "mark":

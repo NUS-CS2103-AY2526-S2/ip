@@ -17,6 +17,7 @@ public class DeadlineParser implements Parser {
      */
     @Override
     public Command parse(String inp) {
+        assert inp != null;
         String[] args = inp.split(" /by ", 2);
         return new DeadlineCommand(args[0].strip(), Parser.parseDateTime(args[1].strip()));
     }

@@ -32,6 +32,7 @@ public class DefaultStorage implements Storage {
      * @param filename the file name to store tasks in
      */
     private DefaultStorage(String filename) {
+        assert filename != null;
         this.filename = filename;
     }
 

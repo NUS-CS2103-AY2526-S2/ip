@@ -21,6 +21,7 @@ public class EventParser implements Parser {
      */
     @Override
     public Command parse(String inp) {
+        assert inp != null;
         String[] args = inp.split(" /from ", 2);
         String task = args[0].strip();
         args = args[1].split(" /to ");

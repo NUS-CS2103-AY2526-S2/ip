@@ -24,6 +24,7 @@ public class Shade {
     }
 
     public String getResponse(String inp) {
+        assert inp != null;
         this.isExit = inp.equals("exit");
         try {
             return new DefaultParser().parse(inp.strip()).execute(tasks);
