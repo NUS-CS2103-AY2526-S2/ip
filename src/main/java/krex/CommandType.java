@@ -1,4 +1,8 @@
 package krex;
+
+/**
+ * Represents the supported command types parsed from user input.
+ */
 public enum CommandType {
     BYE,
     LIST,
