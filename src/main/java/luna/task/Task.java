@@ -56,7 +56,7 @@ public abstract class Task {
      *
      * @return {@code "X"} if done, otherwise {@code " "}.
      */
-    public String getStatusIcon() {
+    private String getStatusIcon() {
         return (isDone ? "X" : " "); // mark done task with X
     }
 

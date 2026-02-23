@@ -1,0 +1,4 @@
+{
+  "gradle.buildServer.enabled": false,
+  "java.import.gradle.enabled": true
+}

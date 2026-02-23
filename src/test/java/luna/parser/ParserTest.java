@@ -3,6 +3,7 @@ package luna.parser;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+
 import org.junit.jupiter.api.Test;
 
 import luna.exception.LunaException;
@@ -30,23 +31,19 @@ public class ParserTest {
     }
 
     @Test
-    void parseTodo_invalidInputs_sameMessage_exceptionThrown() {
+    void parseTodo_invalidInputssameMessage_exceptionThrown() {
         String[] inputs = { "", "   ", null };
 
         for (String input : inputs) {
             // assertThrows(expected exception, actual exception, failure message if there's mismatch)
-            LunaException ex = assertThrows(
-                    LunaException.class,
-                    () -> Parser.parseTodo(input),
-                    "Expected LunaException for input: " + input
-            );
+            LunaException ex = assertThrows(LunaException.class, () -> Parser.parseTodo(input),
+                    "Expected LunaException for input: " + input);
 
             // assertEquals(expected ex message, actual ex message, failure message if there's mismatch)
             assertEquals(
                     TODO_FORMAT_MESSAGE,
                     ex.getMessage(),
-                    "Incorrect exception message for input: " + input
-            );
+                    "Incorrect exception message for input: " + input);
         }
     }
 
@@ -68,22 +65,15 @@ public class ParserTest {
     }
 
     @Test
-    void parseDeadline_invalidFormats_sameMessage_exceptionThrown() {
-        String[] inputs = {
-                "",
-                "   ",
-                "return book",
-                "return book /by",
-                " /by 2019-10-15"
-        };
+    void parseDeadline_invalidFormatssameMessage_exceptionThrown() {
+        String[] inputs = {"", "   ", "return book", "return book /by", " /by 2019-10-15"};
 
         for (String input : inputs) {
-            LunaException ex = assertThrows(
-                    LunaException.class,
-                    () -> Parser.parseDeadline(input),
+            LunaException ex = assertThrows(LunaException.class, () -> Parser.parseDeadline(input),
                     "Expected LunaException for input: " + input);
 
-            assertEquals(DEADLINE_FORMAT_MESSAGE,
+            assertEquals(
+                    DEADLINE_FORMAT_MESSAGE,
                     ex.getMessage(),
                     "Incorrect exception message for input: " + input);
         }

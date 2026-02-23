@@ -18,8 +18,8 @@ import luna.task.Task;
  * <p>File format (one task per line):
  * <pre>
  * T | 1 | read book
- * D | 0 | return book | Sunday
- * E | 0 | project meeting | Mon 2pm | 4pm
+ * D | 0 | return book | 2019-10-15
+ * E | 0 | project meeting | 2019-10-15 | 2019-10-16
  * </pre>
  */
 public class Storage {
