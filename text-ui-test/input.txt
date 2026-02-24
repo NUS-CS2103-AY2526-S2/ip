@@ -1,0 +1,17 @@
+list
+todo read scripture
+deadline finish report /by 2026-02-02
+event gala dinner /from 2026-02-02 /to 2026-02-02
+mark 1
+mark 2
+unmark 1
+list
+todo temporary blessing
+delete 3
+list
+find report
+find scripture
+find nothing
+todo
+blah
+bye

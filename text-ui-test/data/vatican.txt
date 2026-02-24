@@ -1,0 +1,3 @@
+T | 0 | read scripture
+D | 1 | finish report | 2026-02-02
+T | 0 | temporary blessing
