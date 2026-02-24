@@ -1,7 +1,271 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+          :::        :::::::::::    ::::::::          :::   ::: 
+       :+: :+:          :+:       :+:    :+:        :+:+: :+:+: 
+     +:+   +:+         +:+       +:+    +:+       +:+ +:+:+ +:+ 
+   +#++:++#++:        +#+       +#+    +:+       +#+  +:+  +#+  
+  +#+     +#+        +#+       +#+    +#+       +#+       +#+   
+ #+#     #+# #+#    #+# #+#   #+#    #+# #+#   #+#       #+# #+#
+###     ### ###    ### ###    ########  ###   ###       ###  ###
 
+Hello, I am an Assistive Task Organisation Manager, or A.T.O.M.
+How can I help you?
+
+> 
+'' command not found (unknown)
+The following are the only valid commands:
+
+   todo <description>
+
+   deadline <description> /by <datetime of deadline>
+
+   event <description> /from <datetime that event starts> /to <datetime that event ends>
+
+   list
+
+   mark <task number shown after entering the list command>
+
+   unmark <task number shown after entering the list command>
+
+   bye
+
+> 
+'ufnuenif' command not found (unknown)
+The following are the only valid commands:
+
+   todo <description>
+
+   deadline <description> /by <datetime of deadline>
+
+   event <description> /from <datetime that event starts> /to <datetime that event ends>
+
+   list
+
+   mark <task number shown after entering the list command>
+
+   unmark <task number shown after entering the list command>
+
+   bye
+
+> 
+ERROR: 'todo' command is missing a description
+
+> 
+Noted. The following task has been added: 
+[T][ ] Task
+So, in total, you have 24 task(s) remaining
+
+> 
+ERROR: 'deadline' command has an invalid format: missing description
+
+> 
+ERROR: 'deadline' command has an invalid format: missing description
+
+> 
+ERROR: 'deadline' command has an invalid format: missing /by
+
+> 
+ERROR: 'deadline' command has an invalid format: missing /by datetime
+
+> 
+ERROR: Invalid value for month (valid values 1 - 12)
+
+> 
+ERROR: Invalid Time Syntax: '12:00'. Expected HHmm (e.g., 1430).
+
+> 
+ERROR: Invalid Datetime Syntax: '2026.02.03'.
+
+Supported datetime formats:
+  - yyyy-MM-dd HHmm
+  - yyyy/MM/dd HHmm
+  - dd/MM/yyyy HHmm
+  - dd-MM-yyyy HHmm
+
+
+> 
+ERROR: Invalid value for month (valid values 1 - 12)
+
+> 
+ERROR: Invalid value for day (valid values 1 - 28/31)
+
+> 
+ERROR: Invalid value for minute (valid values 0 - 59)
+
+> 
+Noted. The following task has been added: 
+[D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+So, in total, you have 25 task(s) remaining
+
+> 
+Noted. The following task has been added: 
+[D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+So, in total, you have 26 task(s) remaining
+
+> 
+Noted. The following task has been added: 
+[D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+So, in total, you have 27 task(s) remaining
+
+> 
+Noted. The following task has been added: 
+[D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+So, in total, you have 28 task(s) remaining
+
+> 
+ERROR: 'event' command has an invalid format
+
+> 
+ERROR: 'event' command has an invalid format: missing /to
+
+> 
+ERROR: 'event' command has an invalid format: missing description
+
+> 
+ERROR: /from datetime cannot be later than /to datetime
+
+> 
+ERROR: Invalid value for hour (valid values 0 - 23)
+
+> 
+ERROR: 'event' command has an invalid format: missing description
+
+> 
+ERROR: Invalid Datetime Syntax: '2026-01-01'.
+
+Supported datetime formats:
+  - yyyy-MM-dd HHmm
+  - yyyy/MM/dd HHmm
+  - dd/MM/yyyy HHmm
+  - dd-MM-yyyy HHmm
+
+
+> 
+Noted. The following task has been added: 
+[E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+So, in total, you have 29 task(s) remaining
+
+> 
+ERROR: Invalid Time Syntax: '1100 /from 2026-01-01 1200'. Expected HHmm (e.g., 1430).
+
+> 
+ERROR: Invalid Datetime Syntax: 'now"'.
+
+Supported datetime formats:
+  - yyyy-MM-dd HHmm
+  - yyyy/MM/dd HHmm
+  - dd/MM/yyyy HHmm
+  - dd-MM-yyyy HHmm
+
+
+> 
+1. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+2. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+3. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+4. [T][ ] Task
+5. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+6. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+7. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+8. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+9. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+10. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+11. [T][ ] Task
+12. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+13. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+14. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+15. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+16. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+17. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+18. [T][ ] Task
+19. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+20. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+21. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+22. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+23. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+24. [T][ ] Task
+25. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+26. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+27. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+28. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+29. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+
+> 
+ERROR: 'mark' command is missing a number
+
+> 
+ERROR: '5o' is not a number
+
+> 
+ERROR: Task 0 cannot be found.
+Please try again.
+
+> 
+ERROR: Task 10000 cannot be found.
+Please try again.
+
+> 
+Great Job! This task is marked as complete:
+[T][X] Task
+
+> 
+ERROR: 'unmark' command is missing a number
+
+> 
+ERROR: 's0' is not a number
+
+> 
+ERROR: Task 0 cannot be found.
+Please try again.
+
+> 
+ERROR: Task 10000 cannot be found.
+Please try again.
+
+> 
+Great Job! This task is marked as complete:
+[T][ ] Task
+
+> 
+ERROR: 'delete' command is missing a number
+
+> 
+ERROR: '5o' is not a number
+
+> 
+ERROR: Task 10000 cannot be found.
+Please try again.
+
+> 
+Understood. This task will be deleted:
+[D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+
+> 
+1. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+2. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+3. [T][ ] Task
+4. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+5. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+6. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+7. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+8. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+9. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+10. [T][ ] Task
+11. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+12. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+13. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+14. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+15. [E][ ] Trip (from: Tuesday, 03 Feb 2026 2000 to: Tuesday, 03 Feb 2026 1800)
+16. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+17. [T][ ] Task
+18. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+19. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+20. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+21. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+22. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+23. [T][ ] Task
+24. [D][ ] Buy Milk (by: Tuesday, 03 Feb 2026 1200)
+25. [D][ ] Buy Bread (by: Tuesday, 03 Feb 2026 1200)
+26. [D][ ] Buy Cheese (by: Friday, 20 Feb 2026 1200)
+27. [D][ ] Buy Eggs (by: Friday, 20 Feb 2026 1200)
+28. [E][ ] /by deadline (from: Thursday, 01 Jan 2026 1000 to: Thursday, 01 Jan 2026 1100)
+
+> 
+Goodbye! Exiting...

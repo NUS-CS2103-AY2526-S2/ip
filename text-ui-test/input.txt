@@ -1,0 +1,45 @@
+
+ufnuenif
+todo
+todo Task
+deadline
+deadline /by 2026-02-03 1200
+deadline Buy Milk
+deadline Buy Milk /by
+deadline Buy Milk /by 2026-15-40 1200
+deadline Buy Milk /by 03-02-2026 12:00
+deadline Buy Milk /by 2026.02.03 1200
+deadline Buy Milk /by 2026/13/03 1200
+deadline Buy Milk /by 2026/02/39 1200
+deadline Buy Milk /by 2026/02/03 1260
+deadline Buy Milk /by 2026/02/03 1200
+deadline Buy Bread /by 2026-02-03 1200
+deadline Buy Cheese /by 20/02/2026 1200
+deadline Buy Eggs /by 20-02-2026 1200
+event
+event Party /from 2026-02-03 1800
+event /from 2026-02-03 1800 /to 2026-02-03 2000
+event Trip /from 2026-02-03 2000 /to 2026-02-03 1800
+event Gala /from 2026-02-03 0900 /to 2026-02-03 2500
+event /from /to /from
+event Read /from 2026-01-01 /to 2026-01-01 1200
+event /by deadline /from 2026-01-01 1000 /to 2026-01-01 1100
+event Work /from 2026-01-01 1000 /to 2026-01-01 1100 /from 2026-01-01 1200
+event "Party /from now" /from 2026-01-01 1000 /to 2026-01-01 1100
+list
+mark
+mark 5o
+mark 0
+mark 10000
+mark 4
+unmark
+unmark s0
+unmark 0
+unmark 10000
+unmark 4
+delete
+delete 5o
+delete 10000
+delete 1
+list
+bye
