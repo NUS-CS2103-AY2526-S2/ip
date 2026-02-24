@@ -35,4 +35,9 @@ public class DeadlineTask extends Task {
     public String toString() {
         return String.format("[%s]%s (by: %s)", TYPE, super.toString(), this.by.format(Task.DATE_TIME_FORMATTER));
     }
+
+    @Override
+    public boolean equals(Object o) {
+        return super.equals(o) && o instanceof DeadlineTask;
+    }
 }

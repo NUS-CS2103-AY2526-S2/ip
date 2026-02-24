@@ -39,4 +39,9 @@ public class TodoTask extends Task {
     public String toString() {
         return String.format("[%s]%s", TYPE, super.toString());
     }
+
+    @Override
+    public boolean equals(Object o) {
+        return super.equals(o) && o instanceof TodoTask;
+    }
 }

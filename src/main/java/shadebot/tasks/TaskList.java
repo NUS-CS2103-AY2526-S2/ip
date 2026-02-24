@@ -3,6 +3,7 @@ package shadebot.tasks;
 import java.util.ArrayList;
 import java.util.stream.Collectors;
 
+import shadebot.exceptions.DuplicateTaskException;
 import shadebot.storage.DefaultStorage;
 
 /**
@@ -39,6 +40,10 @@ public class TaskList {
      * @return the added task
      */
     public Task add(Task t) {
+        if (tasks.contains(t)) {
+            int i = tasks.indexOf(t);
+            throw new DuplicateTaskException("Duplicate task found: " + tasks.get(i).toString());
+        }
         this.tasks.add(t);
         this.save();
         return t;

@@ -41,4 +41,9 @@ public class EventTask extends Task {
         return String.format("[%s]%s (from: %s to: %s)", TYPE, super.toString(),
                 this.from.format(Task.DATE_TIME_FORMATTER), this.to.format(Task.DATE_TIME_FORMATTER));
     }
+
+    @Override
+    public boolean equals(Object o) {
+        return super.equals(o) && o instanceof EventTask;
+    }
 }

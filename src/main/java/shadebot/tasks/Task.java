@@ -80,13 +80,13 @@ public abstract class Task implements Serializable {
     /**
      * Compares this task with another object for equality.
      * <p>
-     * Two tasks are considered equal if their string representations are identical.
+     * Two tasks are considered equal they have identical types and task details.
      *
      * @param o the object to compare
      * @return {@code true} if the tasks are equal, {@code false} otherwise
      */
     @Override
     public boolean equals(Object o) {
-        return this.toString().equals(o.toString());
+        return this == o || (o instanceof Task && ((Task) o).task.equals(this.task));
     }
 }
