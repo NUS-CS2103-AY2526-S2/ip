@@ -1,5 +1,7 @@
 package luna.parser;
 
+import java.util.Map;
+
 import luna.exception.LunaException;
 
 /**
@@ -16,6 +18,19 @@ public class Parser {
             + "this format: event <desc> /from <start> /to <end>\n"
             + "Example: event project meeting /from 2019-10-15 /to 2019-10-16";
 
+    // Map for shorter command aliases
+    private static final Map<String, String> COMMAND_ALIASES = Map.ofEntries(
+        Map.entry("ls", "list"),
+        Map.entry("t", "todo"),
+        Map.entry("d", "deadline"),
+        Map.entry("e", "event"),
+        Map.entry("m", "mark"),
+        Map.entry("u", "unmark"),
+        Map.entry("del", "delete"),
+        Map.entry("f", "find"),
+        Map.entry("q", "bye")
+    );
+
     /**
      * Splits raw input into [commandWord, rest of arguments]
      * Example: [todo, description]
@@ -30,11 +45,26 @@ public class Parser {
             throw new LunaException("Please enter a command");
         }
 
-        String[] parts = input.split("\\s+", 2); // Splits input by one or more whitespaces
-        String command = parts[0].toLowerCase();
+        String[] parts = input.split("\\s+", 2); // splits input by one or more whitespaces
+        String command = normalizeCommand(parts[0]);
         String rest = (parts.length == 2) ? parts[1].trim() : "";
 
         return new String[] {command, rest};
+    }
+
+    /**
+     * Converts a raw command word into its canonical form by resolving any predefined aliases.
+     * Uses {@code Map#getOrDefault} to return the mapped command if an alias exists, 
+     * or the original command otherwise.
+     * Example: {@code "t"} becomes {@code "todo"}
+     * Example: an unknown command like {@code "abc"} remains {@code "abc"}.
+     *
+     * @param rawCommand The command word entered by the user.
+     * @return The normalized (canonical) command word.
+     */
+    private static String normalizeCommand(String rawCommand) {
+        String command = (rawCommand == null) ? "" : rawCommand.trim().toLowerCase();
+        return COMMAND_ALIASES.getOrDefault(command, command);
     }
 
     /**

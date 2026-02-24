@@ -141,20 +141,20 @@ public class Luna {
         switch (command) {
         case "list":
             return formatTaskList(tasks);
-        case "find":
-            return findTasks(rest);
-        case "mark":
-            return markTask(rest);
-        case "unmark":
-            return unmarkTask(rest);
-        case "delete":
-            return deleteTask(rest);
         case "todo":
             return addTodo(rest);
         case "deadline":
             return addDeadline(rest);
         case "event":
             return addEvent(rest);
+        case "mark":
+            return markTask(rest);
+        case "unmark":
+            return unmarkTask(rest);
+        case "delete":
+            return deleteTask(rest);
+        case "find":
+            return findTasks(rest);
         default:
             throw new LunaException("I'm sorry, I don't know what that means.");
         }
