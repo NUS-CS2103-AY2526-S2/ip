@@ -5,8 +5,9 @@ plugins {
     id 'com.github.johnrengelman.shadow' version '7.1.2'
 }
 
-checkstyle {
-    toolVersion = '11.0.0'
+run {
+    standardInput = System.in
+    enableAssertions = true
 }
 
 repositories {
@@ -47,6 +48,10 @@ test {
     }
 }
 
+checkstyle {
+    toolVersion = '11.0.0'
+}
+
 application {
     mainClass.set("luna.gui.Launcher")
 }
@@ -54,8 +59,4 @@ application {
 shadowJar {
     archiveBaseName = "luna"
     archiveClassifier = null
-}
-
-run {
-    standardInput = System.in
 }
