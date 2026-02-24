@@ -96,7 +96,7 @@ public class TaskList {
             list.append(i).append(".").append(t).append("\n");
             i++;
         }
-        return list.toString();
+        return list.isEmpty() ? "No items in list" : list.toString();
     }
 
     /**
