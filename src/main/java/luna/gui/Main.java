@@ -7,7 +7,6 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
-
 import luna.Luna;
 
 /**
@@ -23,9 +22,9 @@ public class Main extends Application {
             FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("/view/MainWindow.fxml"));
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);
-            
+
             stage.setScene(scene);
-            fxmlLoader.<MainWindow>getController().setLuna(luna);  // inject the Luna instance
+            fxmlLoader.<MainWindow>getController().setLuna(luna); // inject the Luna instance
             stage.show();
         } catch (IOException e) {
             e.printStackTrace();

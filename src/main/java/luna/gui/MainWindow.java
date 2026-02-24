@@ -8,7 +8,6 @@ import javafx.scene.control.TextField;
 import javafx.scene.image.Image;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.VBox;
-
 import luna.Luna;
 
 /**
@@ -42,14 +41,14 @@ public class MainWindow extends AnchorPane {
     /**
      *  Injects the Luna instance used by this GUI.
      *
-     * @param luna Luna backend instance
+     * @param l Luna backend instance
      */
     public void setLuna(Luna l) {
         luna = l;
     }
 
     /**
-     * Creates two dialog boxes, one echoing user input and the other containing Luna's reply 
+     * Creates two dialog boxes, one echoing user input and the other containing Luna's reply
      * and then appends them to the dialog container. Clears the user input after processing.
      */
     @FXML

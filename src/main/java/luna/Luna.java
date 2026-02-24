@@ -54,7 +54,7 @@ public class Luna {
 
     /**
      * Returns whether the app should exit for MainWindow.java
-     * 
+     *
      * @return true if Luna should terminate, false otherwise
      */
     public boolean isExit() {
