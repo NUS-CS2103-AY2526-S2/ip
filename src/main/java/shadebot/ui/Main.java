@@ -44,7 +44,7 @@ public class Main extends Application {
             fxmlLoader.<MainWindow>getController().setBot(shadeBot);
             stage.show();
             fxmlLoader.<MainWindow>getController().displayWelcome(
-                    "Hello! I'm Shade\nWhat can I do for you?\nType 'help' for more commands", null);
+                    "Hello! I'm Shade\nWhat can I do for you?", null);
         } catch (IOException e) {
             e.printStackTrace();
         }
