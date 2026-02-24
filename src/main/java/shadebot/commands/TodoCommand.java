@@ -7,7 +7,7 @@ import shadebot.tasks.TodoTask;
 /**
  * Represents a command that adds a todo task to the task list.
  */
-public class TodoCommand extends Command{
+public class TodoCommand extends Command {
     /**
      * Constructs a {@code TodoCommand} with the given task description.
      *
@@ -27,8 +27,8 @@ public class TodoCommand extends Command{
     @Override
     public String execute(TaskList tasks) {
         Task t = new TodoTask(this.getArgs());
-        return("Got it. I've added this task:\n" +
-                "  " + tasks.add(t) + "\n" +
-                "Now you have " + tasks.size() + " tasks in the list.");
+        return "Got it. I've added this task:\n"
+                + "  " + tasks.add(t) + "\n"
+                + "Now you have " + tasks.size() + " tasks in the list.";
     }
 }

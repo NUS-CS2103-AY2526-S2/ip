@@ -2,6 +2,7 @@ package shadebot.parsers;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+
 import shadebot.commands.Command;
 import shadebot.exceptions.UnknownCommandException;
 
@@ -9,14 +10,6 @@ import shadebot.exceptions.UnknownCommandException;
  * Represents a parser that converts user input strings into {@link Command} objects.
  */
 public interface Parser {
-    /**
-     * Parses the given input string and returns the corresponding command.
-     *
-     * @param inp the user input string
-     * @return a {@link Command} object representing the user's command
-     */
-    public Command parse(String inp);
-
     /** Array of date-time formatters that include both date and time. */
     DateTimeFormatter[] DATETIME_FORMAT = new DateTimeFormatter[] {
             DateTimeFormatter.ofPattern("d-M-uuuu HHmm"),
@@ -30,6 +23,14 @@ public interface Parser {
             DateTimeFormatter.ofPattern("yyyy-MM-dd"),
             DateTimeFormatter.ofPattern("d/M/uuuu")
     };
+
+    /**
+     * Parses the given input string and returns the corresponding command.
+     *
+     * @param inp the user input string
+     * @return a {@link Command} object representing the user's command
+     */
+    public Command parse(String inp);
 
     /**
      * Parses a string into a {@link LocalDateTime} using predefined date or date-time formats.
@@ -46,14 +47,20 @@ public interface Parser {
         for (DateTimeFormatter fmt : DATETIME_FORMAT) {
             try {
                 return LocalDateTime.parse(inp, fmt);
-            } catch (Exception ignored) {}
+            } catch (Exception ignored) {
+                // Intentionally ignored: parsing failed for this specific format.
+                // Loop will continue and try the next date-time format.
+            }
         }
 
 
         for (DateTimeFormatter fmt : DATE_ONLY_FORMAT) {
             try {
                 return LocalDateTime.parse(inp, fmt);
-            } catch (Exception ignored) {}
+            } catch (Exception ignored) {
+                // Intentionally ignored: parsing failed for this specific format.
+                // Loop will continue and try the next date-only format.
+            }
         }
         throw new UnknownCommandException("Invalid datetime format. Try 31-01-2026 1400 or 31-01-2026");
     }

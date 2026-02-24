@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
  */
 public class DeadlineTask extends Task {
     /** Task type identifier for deadlines. */
-    private final char TYPE = 'D';
+    private static final char TYPE = 'D';
 
     /** The deadline date and time for this task. */
     private final LocalDateTime by;
@@ -33,6 +33,6 @@ public class DeadlineTask extends Task {
      */
     @Override
     public String toString() {
-        return String.format("[%s]%s (by: %s)", this.TYPE, super.toString(), this.by.format(Task.DATE_TIME_FORMATTER));
+        return String.format("[%s]%s (by: %s)", TYPE, super.toString(), this.by.format(Task.DATE_TIME_FORMATTER));
     }
 }

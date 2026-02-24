@@ -1,6 +1,7 @@
 package shadebot.ui;
 
 import java.util.Scanner;
+
 import shadebot.parsers.DefaultParser;
 import shadebot.tasks.TaskList;
 
@@ -13,15 +14,15 @@ import shadebot.tasks.TaskList;
  */
 public class Ui {
     /** Singleton instance of {@link Ui}. */
-    private static Ui UI;
+    private static Ui ui;
 
     /** ASCII logo displayed when ShadeBot starts. */
-    private static final String logo = "   _____ _               _      \n" +
-            "  / ____| |             | |     \n" +
-            " | (___ | |__   __ _  __| | ___ \n" +
-            "  \\___ \\| '_ \\ / _` |/ _` |/ _ \\\n" +
-            "  ____) | | | | (_| | (_| |  __/\n" +
-            " |_____/|_| |_|\\__,_|\\__,_|\\___|\n";
+    private static final String logo = "   _____ _               _      \n"
+            + "  / ____| |             | |     \n"
+            + " | (___ | |__   __ _  __| | ___ \n"
+            + "  \\___ \\| '_ \\ / _` |/ _` |/ _ \\\n"
+            + "  ____) | | | | (_| | (_| |  __/\n"
+            + " |_____/|_| |_|\\__,_|\\__,_|\\___|\n";
 
     /**
      * Runs the main user interface loop, reading input from the console
@@ -51,9 +52,9 @@ public class Ui {
      * @return the singleton {@link Ui} instance
      */
     public static Ui getInstance() {
-        if (Ui.UI == null) {
-            Ui.UI = new Ui();
+        if (Ui.ui == null) {
+            Ui.ui = new Ui();
         }
-        return Ui.UI;
+        return Ui.ui;
     }
 }

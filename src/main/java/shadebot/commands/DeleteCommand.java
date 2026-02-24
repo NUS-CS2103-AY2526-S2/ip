@@ -27,8 +27,8 @@ public class DeleteCommand extends Command {
     @Override
     public String execute(TaskList tasks) {
         int idx = Integer.parseInt(this.getArgs()) - 1;
-        return "Noted. I've removed this task:\n" +
-                "  " + tasks.remove(idx) + "\n" +
-                "Now you have " + tasks.size() + " tasks in the list.";
+        return "Noted. I've removed this task:\n"
+                + "  " + tasks.remove(idx) + "\n"
+                + "Now you have " + tasks.size() + " tasks in the list.";
     }
 }

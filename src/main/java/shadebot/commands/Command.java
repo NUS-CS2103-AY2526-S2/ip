@@ -41,9 +41,9 @@ public abstract class Command {
      * @return a user-friendly confirmation message
      */
     protected String add(TaskList tasks, Task t) {
-        return("Got it. I've added this task:\n" +
-                "  " + tasks.add(t) + "\n" +
-                "Now you have " + tasks.size() + " tasks in the list.");
+        return "Got it. I've added this task:\n"
+                + "  " + tasks.add(t) + "\n"
+                + "Now you have " + tasks.size() + " tasks in the list.";
     }
 
     /**

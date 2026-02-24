@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
  */
 public class EventTask extends Task {
     /** Task type identifier for events. */
-    private final char TYPE = 'E';
+    private static final char TYPE = 'E';
 
     /** The start date and time of the event. */
     private final LocalDateTime from;
@@ -38,7 +38,7 @@ public class EventTask extends Task {
      */
     @Override
     public String toString() {
-        return String.format("[%s]%s (from: %s to: %s)", this.TYPE, super.toString(),
+        return String.format("[%s]%s (from: %s to: %s)", TYPE, super.toString(),
                 this.from.format(Task.DATE_TIME_FORMATTER), this.to.format(Task.DATE_TIME_FORMATTER));
     }
 }

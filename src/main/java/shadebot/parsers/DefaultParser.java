@@ -29,23 +29,24 @@ public class DefaultParser implements Parser {
         assert inp != null;
         String[] words = inp.strip().split(" ", 2);
         switch (words[0]) {
-            case "mark":
-            case "unmark":
-                return new MarkCommand(this.getArg(words), words[0].equals("mark"));
-            case "list":
-                return new ListCommand();
-            case "todo":
-                return new TodoCommand(this.getArg(words));
-            case "deadline":
-                return new DeadlineParser().parse(this.getArg(words));
-            case "event":
-                return new EventParser().parse(this.getArg(words));
-            case "delete":
-                return new DeleteCommand(this.getArg(words));
-            case "find":
-                return new FindCommand(this.getArg(words));
+        case "mark":
+        case "unmark":
+            return new MarkCommand(this.getArg(words), words[0].equals("mark"));
+        case "list":
+            return new ListCommand();
+        case "todo":
+            return new TodoCommand(this.getArg(words));
+        case "deadline":
+            return new DeadlineParser().parse(this.getArg(words));
+        case "event":
+            return new EventParser().parse(this.getArg(words));
+        case "delete":
+            return new DeleteCommand(this.getArg(words));
+        case "find":
+            return new FindCommand(this.getArg(words));
+        default:
+            throw new UnknownCommandException("OOPS!!! I'm sorry, but I don't know what that means :-(");
         }
-        throw new UnknownCommandException("OOPS!!! I'm sorry, but I don't know what that means :-(");
     }
 
     /**

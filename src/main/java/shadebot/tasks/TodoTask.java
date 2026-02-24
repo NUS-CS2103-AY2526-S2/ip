@@ -7,7 +7,7 @@ package shadebot.tasks;
  */
 public class TodoTask extends Task {
     /** Task type identifier for to-do tasks. */
-    private final char TYPE = 'T';
+    private static final char TYPE = 'T';
 
     /**
      * Constructs a {@code TodoTask} with the given description.
@@ -37,6 +37,6 @@ public class TodoTask extends Task {
      */
     @Override
     public String toString() {
-        return String.format("[%s]%s", this.TYPE, super.toString());
+        return String.format("[%s]%s", TYPE, super.toString());
     }
 }

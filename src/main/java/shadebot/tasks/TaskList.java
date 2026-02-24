@@ -2,6 +2,7 @@ package shadebot.tasks;
 
 import java.util.ArrayList;
 import java.util.stream.Collectors;
+
 import shadebot.storage.DefaultStorage;
 
 /**
@@ -93,6 +94,13 @@ public class TaskList {
         return list.toString();
     }
 
+    /**
+     * Searches for tasks that contain the specified keyword or criteria.
+     * Filters the current task list and returns a new list of matching tasks.
+     *
+     * @param criteria The keyword or phrase to search for within the tasks.
+     * @return An {@code ArrayList} containing all tasks that match the given criteria.
+     */
     public ArrayList<Task> find(String criteria) {
         return this.tasks.stream()
                 .filter((t) -> t.containsKeyword(criteria))
