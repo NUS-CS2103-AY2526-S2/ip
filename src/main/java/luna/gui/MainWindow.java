@@ -28,19 +28,29 @@ public class MainWindow extends AnchorPane {
     private Image lunaImage = new Image(this.getClass().getResourceAsStream("/images/DaDuke.png"));
     private Luna luna;
 
+    /**
+    * Initializes the UI components after the FXML has been loaded.
+    *
+    * Binds the scroll pane's vertical scroll value to the height of the dialog container so the view
+    * automatically scrolls to the latest dialog as new messages are added.
+    */
     @FXML
     public void initialize() {
         scrollPane.vvalueProperty().bind(dialogContainer.heightProperty());
     }
 
-    /** Injects the Duke instance */
+    /**
+     *  Injects the Luna instance used by this GUI.
+     *
+     * @param luna Luna backend instance
+     */
     public void setLuna(Luna l) {
         luna = l;
     }
 
     /**
-     * Creates two dialog boxes, one echoing user input and the other containing Duke's reply and then appends them to
-     * the dialog container. Clears the user input after processing.
+     * Creates two dialog boxes, one echoing user input and the other containing Luna's reply 
+     * and then appends them to the dialog container. Clears the user input after processing.
      */
     @FXML
     private void handleUserInput() {
@@ -52,18 +62,9 @@ public class MainWindow extends AnchorPane {
         );
         userInput.clear();
 
-        if (luna.isExit(input)) {
+        if (luna.isExit()) {
             Platform.exit();
         }
     }
-    // private void handleUserInput() {
-    //     String input = userInput.getText();
-    //     String response = luna.getResponse(input);
-    //     dialogContainer.getChildren().addAll(
-    //             DialogBox.getUserDialog(input, userImage),
-    //             DialogBox.getDukeDialog(response, dukeImage)
-    //     );
-    //     userInput.clear();
-    // }
 }
 

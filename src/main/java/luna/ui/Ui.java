@@ -9,6 +9,10 @@ import luna.task.TaskList;
 /**
  * Handles all interactions with the user (I/O).
  * Prints messages to standard output and reads commands from standard input.
+
+ * Mainly only used for CLI, not GUI, because the GUI already handles user input 
+ * via TextField and already shows output via dialog boxes.
+ * As a result, some methods have been rendered redundant now that we've moved to GUI.
  */
 public class Ui {
     private static final String LINE = "____________________________________________________________\n";

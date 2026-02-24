@@ -24,6 +24,9 @@ public class DialogBox extends HBox {
     @FXML
     private ImageView displayPicture;
 
+    /**
+     * Creates a dialog box representing user input or Luna's response.
+     */
     private DialogBox(String text, Image img) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(MainWindow.class.getResource("/view/DialogBox.fxml"));
@@ -48,10 +51,24 @@ public class DialogBox extends HBox {
         setAlignment(Pos.TOP_LEFT);
     }
 
+    /**
+     * Creates a dialog box representing a user message.
+     *
+     * @param text Input text to display
+     * @param img  Avatar image for the user
+     * @return A {@code DialogBox} styled as a user dialog
+     */
     public static DialogBox getUserDialog(String text, Image img) {
         return new DialogBox(text, img);
     }
 
+    /**
+     * Creates a dialog box representing Luna's response.
+     *
+     * @param text Message text to display
+     * @param img  Avatar image for Luna
+     * @return A {@code DialogBox} styled as a Luna dialog
+     */
     public static DialogBox getLunaDialog(String text, Image img) {
         var db = new DialogBox(text, img);
         db.flip();

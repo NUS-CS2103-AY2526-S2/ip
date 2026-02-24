@@ -39,16 +39,25 @@ public class Luna {
     }
 
     /**
-     * Generates a response for the user's chat message.
+     * Generates a response for the user's input for MainWindow.java
+     *
+     * @param input user input
+     * @return Luna's response as a String
      */
     public String getResponse(String input) {
-        return "Luna heard: " + input;
+        try {
+            return executeInput(input);
+        } catch (LunaException e) {
+            return e.getMessage();
+        }
     }
 
     /**
-     * Used by MainWindow to know whether to close the app after a user input.
+     * Returns whether the app should exit for MainWindow.java
+     * 
+     * @return true if Luna should terminate, false otherwise
      */
-    public boolean isExit(String input) {
+    public boolean isExit() {
         return shouldExit;
     }
 
@@ -71,23 +80,39 @@ public class Luna {
             String input = ui.readCommand();
 
             try {
-                String[] parts = Parser.parse(input);
-                String command = parts[0];
-                String rest = parts[1];
-
-                if (command.equals("bye")) {
-                    ui.showBye();
-                    break;
-                }
-                handleCommand(command, rest);
+                String response = executeInput(input);
+                System.out.println(response);
             } catch (LunaException e) {
                 ui.showError(e.getMessage());
             }
 
             ui.showLine();
+
+            if (shouldExit) {
+                ui.close();
+                break;
+            }
+        }
+    }
+
+    /**
+     * Parses and executes one full user input line, returning the response text.
+     *
+     * @param input raw user input
+     * @return response text
+     * @throws LunaException if input is invalid or command fails
+     */
+    private String executeInput(String input) throws LunaException {
+        String[] parts = Parser.parse(input);
+        String command = parts[0];
+        String rest = parts[1];
+
+        if (command.equals("bye")) {
+            shouldExit = true;
+            return "Bye. Hope to see you again soon!";
         }
 
-        ui.close();
+        return handleCommand(command, rest);
     }
 
     /**
@@ -95,67 +120,92 @@ public class Luna {
      *
      * @param command command word from user input (e.g. {@code todo})
      * @param rest rest of user input after command word
+     * @return response string
      * @throws LunaException if command is invalid or cannot be executed
      */
-    private void handleCommand(String command, String rest) throws LunaException {
+    private String handleCommand(String command, String rest) throws LunaException {
         switch (command) {
         case "list":
-            ui.showTaskList(tasks);
-            break;
+            return formatTaskList(tasks);
         case "find":
-            findTasks(rest);
-            break;
+            return findTasks(rest);
         case "mark":
-            markTask(rest);
-            break;
+            return markTask(rest);
         case "unmark":
-            unmarkTask(rest);
-            break;
+            return unmarkTask(rest);
         case "delete":
-            deleteTask(rest);
-            break;
+            return deleteTask(rest);
         case "todo":
-            addTodo(rest);
-            break;
+            return addTodo(rest);
         case "deadline":
-            addDeadline(rest);
-            break;
+            return addDeadline(rest);
         case "event":
-            addEvent(rest);
-            break;
+            return addEvent(rest);
         default:
             throw new LunaException("I'm sorry, I don't know what that means.");
         }
     }
 
     /**
+     * Formats the given task list into a numbered multi-line string for display.
+     *
+     * @param tasks the task list to format
+     * @return a string containing all tasks in the list, or a message if the list is empty
+     */
+    private String formatTaskList(TaskList tasks) {
+        StringBuilder sb = new StringBuilder(); // more efficient than String for long text
+        sb.append("Here are the tasks in your list:");
+
+        if (tasks.size() == 0) {
+            sb.append("\n(No tasks yet.)");
+            return sb.toString();
+        }
+
+        for (int i = 0; i < tasks.size(); i++) {
+            sb.append("\n").append(i + 1).append(". ").append(tasks.get(i));
+        }
+        return sb.toString();
+    }
+
+    /**
      * Finds tasks whose descriptions contain the given keyword (case-insensitive).
      *
      * @param rest rest of user input after command word {@code find}
+     * @return response string
      * @throws LunaException if the keyword is missing
      */
-    private void findTasks(String rest) throws LunaException {
+    private String findTasks(String rest) throws LunaException {
         String keyword = Parser.parseKeyword(rest).toLowerCase();
 
-        ArrayList<Task> matches = new ArrayList<>();
+        ArrayList<Task> matchingTasks = new ArrayList<>();
         for (int i = 0; i < tasks.size(); i++) {
             Task task = tasks.get(i);
             String desc = task.getDescription().toLowerCase();
             if (desc.contains(keyword)) {
-                matches.add(task);
+                matchingTasks.add(task);
             }
         }
 
-        ui.showMatchingTasks(matches);
+        if (matchingTasks.isEmpty()) {
+            return "(No matching tasks found.)";
+        }
+
+        StringBuilder sb = new StringBuilder();
+        sb.append("Here are the matching tasks in your list:");
+        for (int i = 0; i < matchingTasks.size(); i++) {
+            sb.append("\n").append(i + 1).append(". ").append(matchingTasks.get(i));
+        }
+        return sb.toString();
     }
 
     /**
      * Marks the task at the given task number as done.
      *
      * @param rest rest of user input after command word {@code mark}
+     * @return response string
      * @throws LunaException if task number is invalid or task is already marked as done
      */
-    private void markTask(String rest) throws LunaException {
+    private String markTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "mark", tasks.size());
         Task task = tasks.get(index);
 
@@ -165,16 +215,17 @@ public class Luna {
 
         task.markDone();
         storage.save(tasks.getUnmodifiableList());
-        ui.showTaskMarked(task);
+        return "Nice! I've marked this task as done:\n" + task;
     }
 
     /**
      * Unmarks the task at the given task number (marks it as not done).
      *
      * @param rest rest of user input after command word {@code unmark}
+     * @return response string
      * @throws LunaException if the task number is invalid or the task is not yet marked as done
      */
-    private void unmarkTask(String rest) throws LunaException {
+    private String unmarkTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "unmark", tasks.size());
         Task task = tasks.get(index);
 
@@ -184,55 +235,60 @@ public class Luna {
 
         task.markUndone();
         storage.save(tasks.getUnmodifiableList());
-        ui.showTaskUnmarked(task);
+        return "OK, I've marked this task as not done yet:\n" + task;
     }
 
     /**
      * Deletes the task at the given task number.
      *
      * @param rest rest of user input after command word {@code delete}
+     * @return response string
      * @throws LunaException if the task number is invalid
      */
-    private void deleteTask(String rest) throws LunaException {
+    private String deleteTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "delete", tasks.size());
-        Task removed = tasks.remove(index);
+        Task deletedTask = tasks.remove(index);
         storage.save(tasks.getUnmodifiableList());
-        ui.showTaskDeleted(removed, tasks.size());
+        return "Noted. I've removed this task:\n" + deletedTask
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 
     /**
      * Adds a {@code Todo} task using the given user input.
      *
      * @param rest rest of user input after command word {@code todo}
+     * @return response string
      * @throws LunaException if the description is missing
      */
-    private void addTodo(String rest) throws LunaException {
+    private String addTodo(String rest) throws LunaException {
         String desc = Parser.parseTodo(rest);
-        addTask(new Todo(desc));
+        return addTask(new Todo(desc));
     }
 
     /**
      * Adds a {@code Deadline} task using the given user input.
      *
      * @param rest rest of user input after command word {@code deadline}
+     * @return response string
      * @throws LunaException if the input format is invalid
      */
-    private void addDeadline(String rest) throws LunaException {
+    private String addDeadline(String rest) throws LunaException {
         String[] parts = Parser.parseDeadline(rest); // [desc, by]
         String desc = parts[0];
         String by = parts[1];
 
         LocalDate byDate = Deadline.parseDate(by);
-        addTask(new Deadline(desc, byDate));
+        return addTask(new Deadline(desc, byDate));
     }
 
     /**
      * Adds an {@code Event} task using the given user input.
      *
      * @param rest rest of user input after command word {@code event}
+     * @return response string
      * @throws LunaException if the input format is invalid
      */
-    private void addEvent(String rest) throws LunaException {
+    private String addEvent(String rest) throws LunaException {
         String[] parts = Parser.parseEvent(rest); // [desc, from, to]
         String desc = parts[0];
         String from = parts[1];
@@ -244,18 +300,20 @@ public class Luna {
             throw new LunaException("The start date must be before the end date");
         }
 
-        addTask(new Event(desc, startDate, endDate));
+        return addTask(new Event(desc, startDate, endDate));
     }
 
     /**
      * Adds a task to the task list and prints a confirmation message.
      *
      * @param task task to add.
+     * @return response string
      * @throws LunaException if the task cannot be added.
      */
-    private void addTask(Task task) throws LunaException {
+    private String addTask(Task task) throws LunaException {
         tasks.add(task);
         storage.save(tasks.getUnmodifiableList());
-        ui.showTaskAdded(task, tasks.size());
+        return "Got it. I've added this task:\n" + task
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 }
