@@ -153,13 +153,12 @@ public class Luna {
      * @return a string containing all tasks in the list, or a message if the list is empty
      */
     private String formatTaskList(TaskList tasks) {
+        if (tasks.size() == 0) {
+            return "(No tasks yet.)";
+        }
+
         StringBuilder sb = new StringBuilder(); // more efficient than String for long text
         sb.append("Here are the tasks in your list:");
-
-        if (tasks.size() == 0) {
-            sb.append("\n(No tasks yet.)");
-            return sb.toString();
-        }
 
         for (int i = 0; i < tasks.size(); i++) {
             sb.append("\n").append(i + 1).append(". ").append(tasks.get(i));
