@@ -39,6 +39,15 @@ public class Luna {
     }
 
     /**
+     * Returns Luna's welcome message for the GUI.
+     *
+     * @return welcome message text
+     */
+    public String getWelcomeMessage() {
+        return "Hello! I'm Luna\nWhat can I do for you?\n";
+    }
+
+    /**
      * Generates a response for the user's input for MainWindow.java
      *
      * @param input user input
@@ -74,8 +83,6 @@ public class Luna {
      * Runs the main program loop: reads commands and executes them until "bye".
      */
     private void run() {
-        ui.showWelcome();
-
         while (true) {
             String input = ui.readCommand();
 

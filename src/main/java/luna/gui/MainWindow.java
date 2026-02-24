@@ -45,6 +45,9 @@ public class MainWindow extends AnchorPane {
      */
     public void setLuna(Luna l) {
         luna = l;
+
+        // Show Luna's greeting when the GUI starts.
+        dialogContainer.getChildren().add(DialogBox.getLunaDialog(luna.getWelcomeMessage(), lunaImage));
     }
 
     /**
