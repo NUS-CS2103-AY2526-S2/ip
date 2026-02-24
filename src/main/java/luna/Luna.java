@@ -104,8 +104,15 @@ public class Luna {
      */
     private String executeInput(String input) throws LunaException {
         String[] parts = Parser.parse(input);
+
+        assert parts != null : "Parser.parse should never return null";
+        assert parts.length == 2 : "Parser.parse should return [command, rest]";
+
         String command = parts[0];
         String rest = parts[1];
+
+        assert command != null && !command.isBlank() : "command should not be null";
+        assert rest != null : "rest should not be null";
 
         if (command.equals("bye")) {
             shouldExit = true;
@@ -175,6 +182,7 @@ public class Luna {
      */
     private String findTasks(String rest) throws LunaException {
         String keyword = Parser.parseKeyword(rest).toLowerCase();
+        assert keyword != null : "Parser.parseKeyword should not return null";
 
         ArrayList<Task> matchingTasks = new ArrayList<>();
         for (int i = 0; i < tasks.size(); i++) {
@@ -206,7 +214,10 @@ public class Luna {
      */
     private String markTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "mark", tasks.size());
+        assert index >= 0 && index < tasks.size() : "parseIndex returned out-of-range index";
+
         Task task = tasks.get(index);
+        assert task != null : "TaskList.get should not return null";
 
         if (task.isDone()) {
             throw new LunaException("This task is already marked as done.");
@@ -226,7 +237,10 @@ public class Luna {
      */
     private String unmarkTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "unmark", tasks.size());
+        assert index >= 0 && index < tasks.size() : "parseIndex returned out-of-range index";
+
         Task task = tasks.get(index);
+        assert task != null : "TaskList.get should not return null";
 
         if (!task.isDone()) {
             throw new LunaException("This task is not yet marked as done.");
@@ -246,9 +260,27 @@ public class Luna {
      */
     private String deleteTask(String rest) throws LunaException {
         int index = Parser.parseIndex(rest, "delete", tasks.size());
+        assert index >= 0 && index < tasks.size() : "parseIndex returned out-of-range index";
+
         Task deletedTask = tasks.remove(index);
+        assert deletedTask != null : "TaskList.remove should not return null";
+
         storage.save(tasks.getUnmodifiableList());
         return "Noted. I've removed this task:\n" + deletedTask
+                + "\nNow you have " + tasks.size() + " tasks in the list.";
+    }
+
+    /**
+     * Adds a task to the task list and prints a confirmation message.
+     *
+     * @param task task to add.
+     * @return response string
+     * @throws LunaException if the task cannot be added.
+     */
+    private String addTask(Task task) throws LunaException {
+        tasks.add(task);
+        storage.save(tasks.getUnmodifiableList());
+        return "Got it. I've added this task:\n" + task
                 + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 
@@ -261,6 +293,7 @@ public class Luna {
      */
     private String addTodo(String rest) throws LunaException {
         String desc = Parser.parseTodo(rest);
+        assert desc != null && !desc.isBlank() : "Parser.parseTodo should not return null";
         return addTask(new Todo(desc));
     }
 
@@ -277,6 +310,8 @@ public class Luna {
         String by = parts[1];
 
         LocalDate byDate = Deadline.parseDate(by);
+        assert byDate != null : "Deadline.parseDate should not return null";
+
         return addTask(new Deadline(desc, byDate));
     }
 
@@ -300,19 +335,5 @@ public class Luna {
         }
 
         return addTask(new Event(desc, startDate, endDate));
-    }
-
-    /**
-     * Adds a task to the task list and prints a confirmation message.
-     *
-     * @param task task to add.
-     * @return response string
-     * @throws LunaException if the task cannot be added.
-     */
-    private String addTask(Task task) throws LunaException {
-        tasks.add(task);
-        storage.save(tasks.getUnmodifiableList());
-        return "Got it. I've added this task:\n" + task
-                + "\nNow you have " + tasks.size() + " tasks in the list.";
     }
 }
