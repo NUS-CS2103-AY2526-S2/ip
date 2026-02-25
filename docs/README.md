@@ -1,8 +1,6 @@
 # Luna User Guide
 
-<p align="center">
-  <img src="Ui.png" width="500">
-</p>
+<img src="Ui.png" width="300">
 
 ## Introduction
 
