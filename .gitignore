@@ -1,7 +1,13 @@
 # IDEA files
-/.idea/
+.idea/
 /out/
 /*.iml
+
+#vscode files
+.vscode/
+
+#vim files
+*.swp
 
 # Gradle build files
 /.gradle/
@@ -15,3 +21,18 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+/data
+/app/data/
+
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+doc/
+
+# Ignore Kotlin plugin data
+.kotlin
+
+# javafx
+javafx-cache/
