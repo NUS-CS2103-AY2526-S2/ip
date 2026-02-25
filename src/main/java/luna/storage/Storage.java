@@ -47,7 +47,7 @@ public class Storage {
     public List<Task> load() throws LunaException {
         ArrayList<Task> tasks = new ArrayList<>();
 
-        // If there's no data file, return an empty task list (first run).
+        // If data file doesn't exit or cannot be found, return an empty task list.
         if (!file.exists()) {
             return tasks;
         }

@@ -13,7 +13,7 @@ import luna.Luna;
  * A GUI for Duke using FXML.
  */
 public class Main extends Application {
-
+    private static final String APP_TITLE = "Luna"; // The product name to display in the window title bar
     private Luna luna = new Luna();
 
     @Override
@@ -26,6 +26,7 @@ public class Main extends Application {
             // Global styling (padding, fonts, colors, bubble styles)
             scene.getStylesheets().add(Main.class.getResource("/view/styles.css").toExternalForm());
 
+            stage.setTitle(APP_TITLE);
             stage.setScene(scene);
             fxmlLoader.<MainWindow>getController().setLuna(luna); // inject the Luna instance
             stage.show();

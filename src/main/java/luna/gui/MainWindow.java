@@ -23,8 +23,8 @@ public class MainWindow extends AnchorPane {
     @FXML
     private Button sendButton;
 
-    private Image userImage = new Image(this.getClass().getResourceAsStream("/images/DaUser.png"));
-    private Image lunaImage = new Image(this.getClass().getResourceAsStream("/images/DaDuke.png"));
+    private Image userImage = new Image(this.getClass().getResourceAsStream("/images/TWSCat.png"));
+    private Image lunaImage = new Image(this.getClass().getResourceAsStream("/images/TWSHanjin.png"));
     private Luna luna;
 
     /**
