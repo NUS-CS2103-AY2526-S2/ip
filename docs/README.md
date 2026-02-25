@@ -1,6 +1,8 @@
 # Luna User Guide
 
-![Ui](Ui.png)
+<p align="center">
+  <img src="Ui.png" width="500">
+</p>
 
 ## Introduction
 
@@ -10,17 +12,18 @@
 
 ## Command Summary
 
-| Action       | Command                          |
-| ------------ | -------------------------------- |
-| List tasks   | `list`                           |
-| Add todo     | `todo DESC`                      |
-| Add deadline | `deadline DESC /by DATE`         |
-| Add event    | `event DESC /from START /to END` |
-| Mark task    | `mark INDEX`                     |
-| Unmark task  | `unmark INDEX`                   |
-| Delete task  | `delete INDEX`                   |
-| Find tasks   | `find WORD`                      |
-| Exit         | `bye`                            |
+| Action       | Command Format                   | Alias |
+| ------------ | -------------------------------- | ----- |
+| List tasks   | `list`                           | `ls`  |
+| Add todo     | `todo DESC`                      | `t`   |
+| Add deadline | `deadline DESC /by DATE`         | `d`   |
+| Add event    | `event DESC /from START /to END` | `e`   |
+| Mark task    | `mark INDEX`                     | `m`   |
+| Unmark task  | `unmark INDEX`                   | `u`   |
+| Delete task  | `delete INDEX`                   | `del` |
+| Find tasks   | `find WORD`                      | `f`   |
+| Exit Luna    | `bye`                            | `q`   |
+
 
 ---
 
