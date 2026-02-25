@@ -23,6 +23,9 @@ public class Main extends Application {
             AnchorPane ap = fxmlLoader.load();
             Scene scene = new Scene(ap);
 
+            // Global styling (padding, fonts, colors, bubble styles)
+            scene.getStylesheets().add(Main.class.getResource("/view/styles.css").toExternalForm());
+
             stage.setScene(scene);
             fxmlLoader.<MainWindow>getController().setLuna(luna); // inject the Luna instance
             stage.show();

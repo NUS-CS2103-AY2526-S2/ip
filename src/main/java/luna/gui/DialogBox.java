@@ -13,6 +13,7 @@ import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.HBox;
+import javafx.scene.layout.Priority;
 
 /**
  * Represents a dialog box consisting of an ImageView to represent the speaker's face
@@ -39,6 +40,10 @@ public class DialogBox extends HBox {
 
         dialog.setText(text);
         displayPicture.setImage(img);
+
+        // Let the bubble expand/wrap within the available width.
+        dialog.setMinHeight(Label.USE_PREF_SIZE);
+        HBox.setHgrow(dialog, Priority.ALWAYS);
     }
 
     /**
@@ -59,7 +64,9 @@ public class DialogBox extends HBox {
      * @return A {@code DialogBox} styled as a user dialog
      */
     public static DialogBox getUserDialog(String text, Image img) {
-        return new DialogBox(text, img);
+        var db = new DialogBox(text, img);
+        db.dialog.getStyleClass().add("user-bubble");
+        return db;
     }
 
     /**
@@ -72,6 +79,7 @@ public class DialogBox extends HBox {
     public static DialogBox getLunaDialog(String text, Image img) {
         var db = new DialogBox(text, img);
         db.flip();
+        db.dialog.getStyleClass().add("bot-bubble");
         return db;
     }
 }

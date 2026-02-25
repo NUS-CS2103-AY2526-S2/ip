@@ -36,6 +36,9 @@ public class MainWindow extends AnchorPane {
     @FXML
     public void initialize() {
         scrollPane.vvalueProperty().bind(dialogContainer.heightProperty());
+
+        // Make message bubbles use the available width (less wasted background space).
+        dialogContainer.prefWidthProperty().bind(scrollPane.widthProperty().subtract(24));
     }
 
     /**
