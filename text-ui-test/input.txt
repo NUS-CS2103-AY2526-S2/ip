@@ -1,0 +1,16 @@
+todo read book
+todo buy groceries
+deadline submit report /by 2024-12-25 18:00
+event team meeting /from 2024-12-20 14:00 /to 2024-12-20 16:00
+list
+mark 1
+list
+find book
+find xyz
+unmark 1
+delete 2
+list
+note 1 This is important!
+list
+help
+bye

@@ -1,26 +1,50 @@
-# Duke project template
+# Alfred
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+> "Why do we fall Master Wayne? So we can learn to pick ourselves up!
+" - Your personal task manager
 
-## Setting up in Intellij
+Alfred is a **desktop task management application** with a snotty English butler personality. It helps you manage your
+todos, deadlines, and events with ease while you fight crime on the streets of Gotham.
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+![Ui](docs/Ui.png)
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+## Features
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+- **Task Management**: Add todos, deadlines, and events
+- **Smart Date Formatting**: Dates displayed in proper English (e.g., "27th January 2024")
+- **Optional Time Support**: Add times to deadlines and events when needed
+- **Search**: Find tasks by keyword
+- **Notes**: Add additional notes to any task
+- **Persistent Storage**: Your tasks are saved automatically
+
+## Quick Start
+
+1. Ensure you have Java 17 or above installed
+2. Download the latest `alfred.jar` from [Releases](../../releases)
+3. Run `java -jar alfred.jar`
+4. Type commands and press Enter
+
+## Command Summary
+
+| Action       | Format                                                      | Example                                                                       |
+|--------------|-------------------------------------------------------------|-------------------------------------------------------------------------------|
+| Add todo     | `todo <description>`                                        | `todo investigate Arkham`                                                     |
+| Add deadline | `deadline <description> /by <date> [time]`                  | `deadline fight Joker /by 2024-01-27 14:00`                                   |
+| Add event    | `event <description> /from <date> [time] /to <date> [time]` | `event Wayne Enterprises meeting /from 2024-01-27 09:00 /to 2024-01-27 10:00` |
+| List         | `list`                                                      | `list`                                                                        |
+| Mark done    | `mark <number>`                                             | `mark 1`                                                                      |
+| Unmark       | `unmark <number>`                                           | `unmark 1`                                                                    |
+| Delete       | `delete <number>`                                           | `delete 1`                                                                    |
+| Find         | `find <keyword>`                                            | `find Gordon`                                                                 |
+| Add note     | `note <number> <text>`                                      | `note meetup with Fox`                                                        |
+| Exit         | `bye`                                                       | `bye`                                                                         |
+| Help         | `help`                                                      | `bye`                                                                         |
+
+## Acknowledgements
+
+- UI design inspiration adapted from [AK-matrix/ip](https://github.com/AK-matrix/ip)
+- [Butler icons](https://www.flaticon.com/free-icons/butler) created by Freepik - Flaticon
+- [Bat icons](https://www.flaticon.com/free-icons/bat) created by Freepik - Flaticon
+- [Cave icons](https://www.freepik.com/free-photos-vectors/dark-cave) created by Freepik - flaticon
+
+  
