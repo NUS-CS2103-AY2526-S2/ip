@@ -54,7 +54,7 @@ public class Parser {
 
     /**
      * Converts a raw command word into its canonical form by resolving any predefined aliases.
-     * Uses {@code Map#getOrDefault} to return the mapped command if an alias exists, 
+     * Uses {@code Map#getOrDefault} to return the mapped command if an alias exists,
      * or the original command otherwise.
      * Example: {@code "t"} becomes {@code "todo"}
      * Example: an unknown command like {@code "abc"} remains {@code "abc"}.

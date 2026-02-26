@@ -113,7 +113,7 @@ event project meeting /from 2026-03-01 /to 2026-03-02
 Alias:
 
 ```
-e project meeting /from Mon 2026-03-01 /to 2026-03-02
+e project meeting /from 2026-03-01 /to 2026-03-02
 ```
 
 ---
