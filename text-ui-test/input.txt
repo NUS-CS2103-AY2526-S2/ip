@@ -1,13 +1,16 @@
 askaasjghs
+list
 todo
 todo read book
 deadline
 deadline return book
 deadline return book /by
+deadline return book /by 2019
 deadline return book /by 2019-10-15
 event
 event project meeting
 event project meeting /from 2019-10-15 /to
+event project meeting /from 2019-10-17 /to 2019
 event project meeting /from 2019-10-17 /to 2019-10-16
 event project meeting /from 2019-10-15 /to 2019-10-16
 mark asdkjagd
@@ -23,5 +26,8 @@ unmark 1
 delete -1
 delete 6
 delete 3
+find
+find askdjasd
+find book
 list
 bye
