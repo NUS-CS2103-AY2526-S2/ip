@@ -1,7 +1,88 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+Hello! I'm Sqonky
+What can I do for you?
 
+Got it. I've added this task:
+  [T][ ] borrow book
+Now you have 1 task in the list.
+
+Here are the tasks in your list:
+1.[T][ ] borrow book
+
+Nice! I've marked this task as done:
+[T][X] borrow book
+
+Here are the tasks in your list:
+1.[T][X] borrow book
+
+OK, I've marked this task as not done yet:
+[T][ ] borrow book
+
+Here are the tasks in your list:
+1.[T][ ] borrow book
+
+Got it. I've added this task:
+  [D][ ] return book (by: Jun 6 2026, 6:00 pm)
+Now you have 2 tasks in the list.
+
+Got it. I've added this task:
+  [E][ ] project meeting (from: Aug 6 2026, 2:00 pm to: Aug 7 2026, 4:00 pm)
+Now you have 3 tasks in the list.
+
+Here are the tasks in your list:
+1.[T][ ] borrow book
+2.[D][ ] return book (by: Jun 6 2026, 6:00 pm)
+3.[E][ ] project meeting (from: Aug 6 2026, 2:00 pm to: Aug 7 2026, 4:00 pm)
+
+The description of a todo cannot be empty!
+
+The description of a todo cannot be empty!
+
+The description of a deadline cannot be empty!
+
+A deadline must include ' /by ' to specify the date/time!
+
+Enter a valid description and time.
+
+The description of a event cannot be empty!
+
+An event must include ' /from ' and ' /to ' to specify the dates/times!
+
+Enter a valid description and time.
+
+Please provide a task number.
+
+I can't find task 100. You have 3 tasks.
+
+That's not a valid task number! Use: mark [number]
+
+I can't find task 0. You have 3 tasks.
+
+What are you saying...
+
+Noted. I've removed this task:
+  [D][ ] return book (by: Jun 6 2026, 6:00 pm)
+Now you have 2 tasks in the list
+
+Here are the tasks in your list:
+1.[T][ ] borrow book
+2.[E][ ] project meeting (from: Aug 6 2026, 2:00 pm to: Aug 7 2026, 4:00 pm)
+
+Noted. I've removed this task:
+  [T][ ] borrow book
+Now you have 1 task in the list
+
+Noted. I've removed this task:
+  [E][ ] project meeting (from: Aug 6 2026, 2:00 pm to: Aug 7 2026, 4:00 pm)
+Now you have 0 tasks in the list
+
+Here are the tasks in your list:
+
+Please provide a task number.
+
+I can't find task 100. You have 0 tasks.
+
+I can't find task -1. You have 0 tasks.
+
+That's not a valid task number! Use: delete [number]
+
+Bye. Hope to see you again soon!

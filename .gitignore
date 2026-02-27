@@ -15,3 +15,15 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# .class
+production/
+*.class
+
+# Project binaries
+*.jar
+
+# Data files
+data/
+text-ui-test/data/
+/data/

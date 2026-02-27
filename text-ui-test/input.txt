@@ -1,0 +1,32 @@
+todo borrow book
+list
+mark 1
+list
+unmark 1
+list
+deadline return book /by 2026-06-06 1800
+event project meeting /from 2026-08-06 1400 /to 2026-08-07 1600
+list
+todo
+todo
+deadline
+deadline return book
+deadline /by 2026-06-06 1800
+event
+event project meeting /from 2026-08-06 1400
+event /from 2026-08-06 1400 /to 2026-08-07 1600
+mark
+mark 100
+mark abc
+unmark 0
+blahblah
+delete 2
+list
+delete 1
+delete 1
+list
+delete
+delete 100
+delete -1
+delete abc
+bye
