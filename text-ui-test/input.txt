@@ -1,0 +1,34 @@
+list
+abcdefg
+do something
+order krabby patty
+delivery patrick /by 4pm
+delivery patrick /by 12-12-2001 18:00
+reservation squidward dinner /from 1am /to 3am
+reservation squidward dinner /from 12-12-2010 18:00 /to 12-12-2010 17:50
+reservation squidward dinner /from 12-12-2010 18:00 /to 12-12-2010 18:50
+list
+mark 2
+mark 2
+mark 10
+mark 
+list
+unmark 2
+unmark 10
+unmark
+list
+order
+delivery
+reservation
+unmark 1
+delivery invalid
+reservation invalid
+reservation birthday party /from 12-12-2010 18:00
+reservation birthday party /to 12-12-2010 18:00
+delivery /by 12-12-2010 18:00
+reservation /from 12-12-2010 18:00
+reservation /to 12-12-2010 18:00
+delete 2
+delete asdfg
+delete
+bye
