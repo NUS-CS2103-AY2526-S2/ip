@@ -1,0 +1,4 @@
+T | 1 | read book
+D | 0 | return book | 2019-10-15
+E | 0 | project meeting | 2026-02-10 1400 | 2026-02-10 1600
+D | 0 | cs2109midterm | 2026-03-02
