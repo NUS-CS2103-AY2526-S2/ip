@@ -1,0 +1,8 @@
+T | 0 | sleep
+T | 0 | read book
+T | 0 | close book
+T | 0 | read books
+T | 0 | have lunch
+T | 0 | eat food
+T | 0 | drink abc
+T | 0 | read 123
