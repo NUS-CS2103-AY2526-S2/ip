@@ -1,7 +1,6 @@
 plugins {
     id 'java'
     id 'application'
-    id 'org.openjfx.javafxplugin' version '0.1.0'
     id 'com.github.johnrengelman.shadow' version '7.1.2'
 }
 
@@ -19,11 +18,22 @@ application {
     mainClass = 'krex.Launcher'
 }
 
-javafx {
-    version = "17.0.10"
-    modules = [ 'javafx.controls', 'javafx.fxml' ]
+dependencies {
+    def javafxVersion = "17.0.10"
+    def platforms = ["win", "linux", "mac"]
+
+    platforms.each { p ->
+        implementation "org.openjfx:javafx-base:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-graphics:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-controls:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-fxml:${javafxVersion}:${p}"
+    }
 }
 
-shadowJar {
+tasks.shadowJar {
     archiveClassifier.set('all')
+}
+
+tasks.build {
+    dependsOn tasks.shadowJar
 }
