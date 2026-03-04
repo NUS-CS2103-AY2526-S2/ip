@@ -1,0 +1,11 @@
+todo task1
+deadline task2 /by 3/6/2025 4:50 pm
+event task3 /from today /to tomorrow
+list
+mark 3
+list
+delete 1
+list
+unmark 2
+list
+bye

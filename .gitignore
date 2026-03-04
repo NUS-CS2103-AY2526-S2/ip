@@ -13,5 +13,14 @@ src/main/resources/docs/
 *.iml
 bin/
 
+# .class files
+*.class
+
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Data files
+/data/
+
+# VS Code settings
+.vscode/
