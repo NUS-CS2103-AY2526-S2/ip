@@ -1,0 +1,69 @@
+.root {
+    main-color: #F2F2F7;     /* Create a looked-up color called "main-color" within root. */
+    -fx-background-color: linear-gradient(to bottom right, #DDD0C0, #CCBBA8);
+}
+
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D1D1D6;
+    -fx-border-radius: 1.2em;
+    -fx-background-radius: 1.2em;
+    -fx-padding: 8px 12px;
+    -fx-font: 15px "SF Pro Text", "Inter", "Arial";
+}
+
+.button {
+    -fx-background-color: #34C759;
+    -fx-text-fill: white;
+    -fx-font-size: 21px; /* bigger font for arrow */
+    -fx-font-family: "SF Pro Text", "Inter", "Arial";
+    -fx-background-radius: 30%;
+    -fx-pref-width: 40px;
+    -fx-pref-height: 40px;
+    -fx-padding: 0;
+    -fx-alignment: center;      /* center the arrow */
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #0063CC;
+    -fx-font-size: 18px;
+}
+
+.button:pressed {
+    -fx-background-color: #0051A8;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8px;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #D1D1D6;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #8E8E93;
+    -fx-background-radius: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 2, 0.5, 1, 1);
+}
+
+.scroll-bar:hover .thumb {
+    -fx-background-color: #A6A6A6;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
