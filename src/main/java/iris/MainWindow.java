@@ -33,11 +33,22 @@ public class MainWindow extends AnchorPane {
     }
 
     /**
+     * Displays a greeting message from Iris when the application starts.
+     */
+    private void displayGreeting() {
+        String greeting = "Hello! I'm Iris.\nWhat can I do for you?\n";
+        dialogContainer.getChildren().add(
+                DialogBox.getIrisDialog(greeting, irisImage)
+        );
+    }
+
+    /**
      * Injects the Iris instance.
      * @param iris Iris to be injected.
      */
     public void setIris(Iris iris) {
         this.iris = iris;
+        displayGreeting();
     }
 
     /**
