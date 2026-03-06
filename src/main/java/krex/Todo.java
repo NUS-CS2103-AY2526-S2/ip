@@ -9,8 +9,10 @@ public class Todo extends Task {
         super(description);
     }
 
-    public String getDescription() { return description; }
-    
+    public String getDescription() {
+        return description;
+    }
+
     @Override
     public String toString() {
         return "[T]" + super.toString();
