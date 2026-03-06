@@ -19,22 +19,27 @@ public class Command {
         this.keyword = keyword;
     }
 
+    /** Returns a command that exits the application. */
     public static Command bye() {
         return new Command(CommandType.BYE, null, -1, null);
     }
 
+    /** Returns a command that lists all tasks. */
     public static Command list() {
         return new Command(CommandType.LIST, null, -1, null);
     }
 
+    /** Returns a command that adds a task of the given type. */
     public static Command add(CommandType type, Task task) {
         return new Command(type, task, -1, null);
     }
 
+    /** Returns a command that targets a 1-based task index. */
     public static Command index(CommandType type, int index) {
         return new Command(type, null, index, null);
     }
 
+    /** Returns a command that finds tasks matching the keyword. */
     public static Command find(String keyword) {
         return new Command(CommandType.FIND, null, -1, keyword);
     }
