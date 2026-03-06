@@ -12,8 +12,6 @@ public abstract class Task {
         this.place = null;
     }
 
-    // ===== Getters =====
-
     public String getDescription() {
         return description;
     }
@@ -25,8 +23,6 @@ public abstract class Task {
     public String getPlace() {
         return place;
     }
-
-    // ===== Setters =====
 
     public void setPlace(String place) {
         this.place = place;
