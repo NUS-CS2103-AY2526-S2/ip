@@ -1,0 +1,4 @@
+T | 1 | read
+D | 0 | return book | 2019-12-02 1800
+E | 0 | team lunch | 2025-03-02 1200 | 2025-03-02 1300
+T | 0 | buy milk
