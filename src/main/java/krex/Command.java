@@ -1,5 +1,7 @@
 package krex;
 
+// minor readability improvement
+
 /**
  * Represents a parsed user command.
  * <p>
