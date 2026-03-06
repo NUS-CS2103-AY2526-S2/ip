@@ -1,0 +1,39 @@
+.label {
+    -fx-background-color: #2b2b2b; /* Dark Grey for User */
+    -fx-text-fill: #e0e0e0; /* Off-white text */
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 13px;
+    -fx-padding: 10px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+}
+
+.user-label {
+    -fx-background-color: #2b2b2b;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #4a4a4a;
+}
+
+.duke-label {
+    -fx-background-color: #000000; /* Black for Duke */
+    -fx-text-fill: #ffd700; /* Gold text */
+    -fx-border-color: #ffd700;
+}
+
+.error-label {
+    -fx-background-color: #3b0000; /* Dark Red background */
+    -fx-text-fill: #ff6b6b; /* Light Red text */
+    -fx-border-color: #ff0000;
+}
+
+.reply-label {
+    /* Kept for potential future use but specific classes above are preferred */
+}
+
+#displayPicture {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 10, 0, 0, 0);
+}
+
+

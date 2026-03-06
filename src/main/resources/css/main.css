@@ -1,0 +1,63 @@
+.root {
+    -fx-background-color: #121212;
+    /* Very dark grey/black background */
+    -fx-font-family: "Courier New", monospace;
+}
+
+.text-field {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #ffd700;
+    /* Gold text */
+    -fx-prompt-text-fill: #666666;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 1px;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #000000;
+    -fx-text-fill: #ffd700;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 1px;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #333333;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ffffff;
+}
+
+.scroll-pane {
+    -fx-background: #121212;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: #121212;
+    -fx-pref-width: 12px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #333333;
+    -fx-background-insets: 2px;
+    -fx-background-radius: 0;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #555555;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}

@@ -1,0 +1,8 @@
+T | 0 | find the killer
+T | 0 | hi
+T | 1 | find evidence
+D | 0 | return book | 2006-02-19
+T | 0 | say hi to killer
+T | 0 | investigate crash site
+T | 0 | send evidence to Dexter Morgan
+T | 0 | Talk to Dexter
