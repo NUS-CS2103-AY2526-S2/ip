@@ -1,5 +1,5 @@
 todo: add a todo task e.g. todo homework
-deadline: add a deadline task e.g. deadline return book /by 20-05-2026 1500
+deadline: add a deadline task e.g. deadline return book /by 2026-05-20 1500
 event: add an event task e.g. event project meeting /from Mon /to Wed
 list: list all tasks
 mark <number>: mark a task as done
