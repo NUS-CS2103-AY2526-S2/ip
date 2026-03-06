@@ -18,7 +18,7 @@ public abstract class Task {
         return description;
     }
 
-    public boolean isDone() {   // <-- added
+    public boolean isDone() {
         return isDone;
     }
 
@@ -42,7 +42,7 @@ public abstract class Task {
         isDone = false;
     }
 
-    public void unmarkDone() {   // <-- added (compatibility method)
+    public void unmarkDone() {
         markUndone();
     }
 
