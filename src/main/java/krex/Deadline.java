@@ -5,7 +5,6 @@ package krex;
  */
 
 import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 
 public class Deadline extends Task {
     private final LocalDate by;
@@ -15,12 +14,12 @@ public class Deadline extends Task {
         this.by = by;
     }
 
-    /** Used internally (e.g. Storage) */
+    /** Returns the deadline date. */
     public LocalDate getBy() {
         return by;
     }
 
-    /** Used by Storage to save in ISO format (yyyy-mm-dd) */
+    /** Returns the deadline date in ISO format. */
     public String getByIso() {
         return by.toString();
     }
