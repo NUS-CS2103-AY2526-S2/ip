@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<fx:root alignment="TOP_RIGHT"
+         maxWidth="1.7976931348623157E308"
+         spacing="8"
+         styleClass="dialog-box"
+         stylesheets="@../styles/DialogBox.css"
+         type="javafx.scene.layout.HBox"
+         xmlns="http://javafx.com/javafx/17"
+         xmlns:fx="http://javafx.com/fxml/1"
+         fillHeight="false">
+  <children>
+    <VBox fx:id="dialogBubble" alignment="CENTER_LEFT">
+      <children>
+        <Label fx:id="dialog"
+               text="Label"
+               wrapText="true"
+               minHeight="-Infinity"/>
+      </children>
+    </VBox>
+    <ImageView fx:id="displayPicture"
+               fitHeight="55.0"
+               fitWidth="55.0"
+               pickOnBounds="true"
+               preserveRatio="true"
+               styleClass="avatar">
+      <HBox.margin>
+        <Insets top="5"/>
+      </HBox.margin>
+    </ImageView>
+  </children>
+</fx:root>

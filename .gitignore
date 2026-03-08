@@ -15,3 +15,13 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Compiled files
+*.class
+*.jar
+
+# VSCode configuration files
+/.vscode/
+
+# data files
+data/
