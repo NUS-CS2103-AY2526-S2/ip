@@ -1,0 +1,11 @@
+name = "nuke-proxy"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "RATE_LIMITER"
+id = "fab252541ffe49f9b662765fbbafdc41"
+
+# Secrets are set via CLI, not stored here:
+# wrangler secret put ANTHROPIC_API_KEY
+# wrangler secret put NUKE_TOKEN
