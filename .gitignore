@@ -2,6 +2,8 @@
 /.idea/
 /out/
 /*.iml
+/*.class
+**/alfred.jar
 
 # Gradle build files
 /.gradle/
