@@ -4,10 +4,10 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
+import java.time.format.ResolverStyle;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -23,7 +23,8 @@ import lulu.task.Todo;
  */
 public class Storage {
     private static final DateTimeFormatter DATE_TIME_FMT =
-            DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
+            DateTimeFormatter.ofPattern("uuuu-MM-dd HH:mm")
+                    .withResolverStyle(ResolverStyle.STRICT);
 
     private final Path filePath;
 
@@ -147,11 +148,7 @@ public class Storage {
         try {
             return LocalDateTime.parse(text, DATE_TIME_FMT);
         } catch (DateTimeParseException e) {
-            try {
-                return LocalDate.parse(text).atStartOfDay();
-            } catch (DateTimeParseException e2) {
-                throw new LuluException("Bad date/time in save file: " + text);
-            }
+            throw new LuluException("Bad date/time in save file: " + text);
         }
     }
 

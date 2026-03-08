@@ -3,6 +3,7 @@ package lulu.parser;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
+import java.time.format.ResolverStyle;
 
 import lulu.LuluException;
 import lulu.command.AddCommand;
@@ -25,8 +26,9 @@ import lulu.task.Todo;
  */
 public class Parser {
 
-    private static final DateTimeFormatter IN_FMT =
-            DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
+    private static final DateTimeFormatter INPUT_FORMATTER =
+            DateTimeFormatter.ofPattern("uuuu-MM-dd HH:mm")
+                    .withResolverStyle(ResolverStyle.STRICT);
 
     private static final String UPDATE_HELP =
             "How to use update:\n"
@@ -248,7 +250,7 @@ public class Parser {
 
     private static LocalDateTime parseDateTime(String text, String flag) throws LuluException {
         try {
-            return LocalDateTime.parse(text, IN_FMT);
+            return LocalDateTime.parse(text, INPUT_FORMATTER);
         } catch (DateTimeParseException e) {
             throw new LuluException("Invalid date/time after " + flag
                     + ". Use yyyy-MM-dd HH:mm (e.g. 2026-02-10 17:00)");
