@@ -1,0 +1,10 @@
+add todo, todotask
+add deadline, deadlinetask, 2020-10-10 1000
+add event, eventtask, 2020-11-11 1100, 2020-11-11 1111
+list
+mark 2
+unmark 2
+delete 3
+delete 2
+delete 1
+bye

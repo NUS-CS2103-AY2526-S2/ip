@@ -13,5 +13,13 @@ src/main/resources/docs/
 *.iml
 bin/
 
+# Data
 /text-ui-test/ACTUAL.TXT
-text-ui-test/EXPECTED-UNIX.TXT
+/text-ui-test/EXPECTED-UNIX.TXT
+/src/java/mortis/data/Mortis.txt
+
+# Jar
+/out/artifacts/*
+
+# Jar
+out/artifacts/*
