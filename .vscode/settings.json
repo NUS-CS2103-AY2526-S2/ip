@@ -1,0 +1,5 @@
+{
+  "gradle.buildServer.enabled": false,
+  "java.import.gradle.enabled": true,
+  "css.lint.vendorPrefix": "ignore"
+}

@@ -1,0 +1,69 @@
+/* Main window */
+.root-pane {
+    -fx-background-color: #f5f6f8; /* light neutral; maximises readability */
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.dialog-container {
+    -fx-padding: 12 12 12 12;
+}
+
+/* Input bar */
+.text-field {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #d3d6dc;
+    -fx-background-color: white;
+    -fx-padding: 8 10 8 10;
+    -fx-font-size: 13px;
+}
+
+.button {
+    -fx-background-radius: 10;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 13px;
+    -fx-background-color: #2f6fed;
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-background-color: #2a63d6;
+}
+
+/* Dialog bubbles */
+.dialog-box {
+    -fx-fill-height: true;
+}
+
+.dialog-label {
+    -fx-background-radius: 12;
+    -fx-padding: 10 12 10 12;
+    -fx-font-size: 13px;
+    -fx-line-spacing: 2px;
+    -fx-max-width: 280px; /* keeps bubbles readable in small window */
+}
+
+/* Variants applied from code */
+.user-bubble {
+    -fx-background-color: #e8f0ff;
+    -fx-text-fill: #0d1b2a;
+}
+
+.bot-bubble {
+    -fx-background-color: white;
+    -fx-text-fill: #0d1b2a;
+    -fx-border-color: #e2e5ea;
+    -fx-border-radius: 12;
+}
+
+.avatar {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 6, 0.2, 0, 1);
+    -fx-background-radius: 999;
+}

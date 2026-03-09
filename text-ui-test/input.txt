@@ -1,0 +1,33 @@
+askaasjghs
+list
+todo
+todo read book
+deadline
+deadline return book
+deadline return book /by
+deadline return book /by 2019
+deadline return book /by 2019-10-15
+event
+event project meeting
+event project meeting /from 2019-10-15 /to
+event project meeting /from 2019-10-17 /to 2019
+event project meeting /from 2019-10-17 /to 2019-10-16
+event project meeting /from 2019-10-15 /to 2019-10-16
+mark asdkjagd
+mark -1
+mark 6
+mark 1
+unmark askdjasd
+unmark -1
+unmark 6
+unmark 2
+mark 1
+unmark 1
+delete -1
+delete 6
+delete 3
+find
+find askdjasd
+find book
+list
+bye

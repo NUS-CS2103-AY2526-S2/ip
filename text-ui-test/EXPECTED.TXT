@@ -1,7 +1,101 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+DEBUG user.dir = /Users/sarinake/code/ip/text-ui-test
+Hello! I'm Luna
+What can I do for you?
 
+I'm sorry, I don't know what that means.
+____________________________________________________________
+
+The description of a todo cannot be empty. Example: todo read book
+____________________________________________________________
+
+Got it. I've added this task:
+[T][ ] read book
+Now you have 1 tasks in the list.
+____________________________________________________________
+
+A deadline must include a description and end date in this format: deadline <desc> /by <end>
+Example: deadline return book /by 2019-10-15
+____________________________________________________________
+
+A deadline must include a description and end date in this format: deadline <desc> /by <end>
+Example: deadline return book /by 2019-10-15
+____________________________________________________________
+
+A deadline must include a description and end date in this format: deadline <desc> /by <end>
+Example: deadline return book /by 2019-10-15
+____________________________________________________________
+
+Got it. I've added this task:
+[D][ ] return book (by: Oct 15 2019)
+Now you have 2 tasks in the list.
+____________________________________________________________
+
+An event must include a description, start date, and end date in this format: event <desc> /from <start> /to <end>
+Example: event project meeting /from 2019-10-15 /to 2019-10-16
+____________________________________________________________
+
+An event must include a description, start date, and end date in this format: event <desc> /from <start> /to <end>
+Example: event project meeting /from 2019-10-15 /to 2019-10-16
+____________________________________________________________
+
+An event must include a description, start date, and end date in this format: event <desc> /from <start> /to <end>
+Example: event project meeting /from 2019-10-15 /to 2019-10-16
+____________________________________________________________
+
+The start date must be before the end date
+____________________________________________________________
+
+Got it. I've added this task:
+[E][ ] project meeting (from: Oct 15 2019 to: Oct 16 2019)
+Now you have 3 tasks in the list.
+____________________________________________________________
+
+Task number must be an integer. Example: mark 2
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+Nice! I've marked this task as done:
+[T][X] read book
+____________________________________________________________
+
+Task number must be an integer. Example: unmark 2
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+This task is not yet marked as done.
+____________________________________________________________
+
+This task is already marked as done.
+____________________________________________________________
+
+OK, I've marked this task as not done yet:
+[T][ ] read book
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+Task number is out of range. Use 1 to 3.
+____________________________________________________________
+
+Noted. I've removed this task:
+[E][ ] project meeting (from: Oct 15 2019 to: Oct 16 2019)
+Now you have 2 tasks in the list.
+____________________________________________________________
+
+Here are the tasks in your list:
+1. [T][ ] read book
+2. [D][ ] return book (by: Oct 15 2019)
+____________________________________________________________
+
+Bye. Hope to see you again soon!
