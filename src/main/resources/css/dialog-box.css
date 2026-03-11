@@ -1,0 +1,33 @@
+.label {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-border-color: rgba(20, 20, 20, 0.12);
+    -fx-border-width: 1px;
+    -fx-background-radius: 16 16 4 16;
+    -fx-border-radius: 16 16 4 16;
+    -fx-text-fill: #2d2a26;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(20, 20, 20, 0.12), 8, 0.2, 0, 2);
+}
+
+.reply-label {
+    -fx-background-color: rgba(241, 232, 220, 0.95);
+    -fx-background-radius: 16 16 16 4;
+    -fx-border-radius: 16 16 16 4;
+}
+
+#displayPicture {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0.3, 0, 2);
+    -fx-rotate: 0;
+}
+
+.add-label {
+    -fx-background-color: rgba(255, 233, 195, 0.95);
+}
+
+.marked-label {
+    -fx-background-color: rgba(207, 236, 220, 0.95);
+}
+
+.delete-label {
+    -fx-background-color: rgba(255, 205, 205, 0.95);
+}
