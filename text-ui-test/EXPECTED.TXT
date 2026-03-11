@@ -1,7 +1,219 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+  ______                 _      
+ |  ____|               (_)     
+ | |__   ___  __ _ _   _ _  ___ 
+ |  __| / __|/ _` | | | | |/ _ \
+ | |____\__ \ (_| | |_| | |  __/
+ |______|___/\__, |\__,_|_|\___|
+                | |             
+                |_|             
+--------------------------------------
+Bonjour mon ami! I'm Esquie?
+What can I do for you?
+--------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [T][ ] Defeat the Paintress
+        Now you have 1 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [T][ ] Defeat Renoir
+        Now you have 2 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        Now you have 3 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [E][ ] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        Now you have 4 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [D][ ] Level up Verso (by: 2 Feb 2026)
+        Now you have 5 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Oopsie! End time cannot be before Start time!
+        --------------------------------------
+        --------------------------------------
+        Got it. I've added this task:
+        [E][ ] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        Now you have 6 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        1.[T][ ] Defeat the Paintress
+        2.[T][ ] Defeat Renoir
+        3.[D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        4.[E][ ] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        5.[D][ ] Level up Verso (by: 2 Feb 2026)
+        6.[E][ ] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        WhooWhee! I've marked this task as done:
+        [T][X] Defeat Renoir
+        --------------------------------------
+        --------------------------------------
+        WhooWhee! I've marked this task as not done yet:
+        [T][ ] Defeat Renoir
+        --------------------------------------
+        --------------------------------------
+        WhooWhee! I've marked this task as done:
+        [E][X] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        WhooWhee! I've marked this task as done:
+        [D][X] Level up Verso (by: 2 Feb 2026)
+        --------------------------------------
+        --------------------------------------
+        WhooWhee! I've marked this task as done:
+        [E][X] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        --------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        1.[T][ ] Defeat the Paintress
+        2.[T][ ] Defeat Renoir
+        3.[D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        4.[E][X] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        5.[D][X] Level up Verso (by: 2 Feb 2026)
+        6.[E][X] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! This task does not exist
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! This task does not exist
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! This task does not exist
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! This task does not exist
+        --------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        1.[T][ ] Defeat the Paintress
+        2.[T][ ] Defeat Renoir
+        3.[D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        4.[E][X] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        5.[D][X] Level up Verso (by: 2 Feb 2026)
+        6.[E][X] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the todo command!
+        Example Usage: todo borrow book
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the todo command!
+        Example Usage: todo borrow book
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the deadline command!
+        Example Usage: deadline Play E33 /by 2026-01-25 1750
+        Example Usage: deadline Play E33 /by 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the deadline command!
+        Example Usage: deadline Play E33 /by 2026-01-25 1750
+        Example Usage: deadline Play E33 /by 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the deadline command!
+        Example Usage: deadline Play E33 /by 2026-01-25 1750
+        Example Usage: deadline Play E33 /by 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is missing from the deadline command!
+        Example Usage: deadline Play E33 /by 2026-01-25 1750
+        Example Usage: deadline Play E33 /by 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Oopsie! Please enter the date in yyyy-MM-dd or yyyy-MM-dd HHmm format!
+        Example Usage: /by 2026-01-25 OR /by 2026-01-25 1750
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command! 
+        Either a task description or time is missing!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command! 
+        Either a task description or time is missing!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command!
+        Either the from or to timing is missing from the event command!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command!
+        Either the from or to timing is missing from the event command!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command!
+        Either the from or to timing is missing from the event command!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Whoopsie, something is wrong with the event command! 
+        Either a task description or time is missing!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Oopsie! Please enter the date in yyyy-MM-dd or yyyy-MM-dd HHmm format!
+        Example Usage: event Play E33 /from 2026-01-25 1300 /to 2026-01-25 1800
+        Example Usage: event Play E33 /from 2026-01-25 /to 2026-01-25
+        --------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        1.[T][ ] Defeat the Paintress
+        2.[T][ ] Defeat Renoir
+        3.[D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        4.[E][X] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        5.[D][X] Level up Verso (by: 2 Feb 2026)
+        6.[E][X] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        Got it. I've removed this task:
+        [D][X] Level up Verso (by: 2 Feb 2026)
+        Now you have 5 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Something is wrong with the delete command!
+        Example Usage: delete 3
+        --------------------------------------
+        --------------------------------------
+        Got it. I've removed this task:
+        [T][ ] Defeat Renoir
+        Now you have 4 tasks in the list.
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Task does not exist
+        --------------------------------------
+        --------------------------------------
+        Whoopsie! Task does not exist
+        --------------------------------------
+        --------------------------------------
+        Listing Current Tasks:
+        1.[T][ ] Defeat the Paintress
+        2.[D][ ] Finish Expedition 33 (by: 17 Jan 2027)
+        3.[E][X] Go to Monoco's Station for a Party (from: 27 Jan 2026, 1500H to: 27 Jan 2026, 1900H)
+        4.[E][X] Drink Esquie's wine (from: 1 Feb 2026 to: 1 Feb 2026, 2359H)
+        --------------------------------------
+        --------------------------------------
+        Bye mon ami! Hope to see you again soon!
+        --------------------------------------

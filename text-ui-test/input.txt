@@ -1,0 +1,42 @@
+list
+todo Defeat the Paintress
+todo Defeat Renoir
+deadline Finish Expedition 33 /by 2027-01-17
+event Go to Monoco's Station for a Party /from 2026-01-27 1500 /to 2026-01-27 1900
+deadline Level up Verso /by 2026-02-02
+event Drink Esquie's wine /from 2026-02-01 2359 /to 2026-02-01 0000
+event Drink Esquie's wine /from 2026-02-01 0000 /to 2026-02-01 2359
+list
+mark 2
+unmark 2
+mark 6
+mark 5
+mark 4
+list
+mark 100
+mark 0
+mark -1
+unmark -1
+list
+todo
+todo
+deadline
+deadline
+deadline fly back to lumiere /by
+deadline /by Today 1200
+deadline fly back to lumiere /by   Today   2000-01-01 1200
+event
+event
+event fly to the monolith /from /to
+event fly to the monolith /from Monday /to
+event fly to the monolith /from  /to Friday
+event  /from Monday  /to Friday
+event fly to the monolith /from Monday  /to Friday
+list
+delete 5
+delete
+delete    2
+delete 1000
+delete -1
+list
+bye
