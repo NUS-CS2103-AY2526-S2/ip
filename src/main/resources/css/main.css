@@ -1,0 +1,55 @@
+.root {
+    accent-gold: #C8AA5A;
+    accent-gold-hover: #cfb870;
+    accent-gold-pressed: #A88E3D;
+    text-main: #F1F1F6;
+    text-muted: rgba(241, 241, 246, 0.55);
+
+    -fx-background-image: url("../images/background.jpg");
+    -fx-background-repeat: repeat;
+    -fx-background-position: center;
+    -fx-background-size: 320px 320px;
+}
+
+.text-field {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+    -fx-font: 20px "Georgia";
+    -fx-text-fill: text-main;
+    -fx-prompt-text-fill: text-muted;
+}
+
+.button {
+    -fx-background-color: accent-gold;
+    -fx-font: bold 16px "Georgia";
+}
+
+.button:hover {
+    -fx-background-color: accent-gold-hover;
+}
+
+.button:pressed {
+    -fx-background-color: accent-gold-pressed;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px; /* Change width of scroll bar. */
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+
