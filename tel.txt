@@ -1,0 +1,4 @@
+T | 1 | get groceries
+T | 1 | do project work
+E | 1 | internship interview | 2026-02-19T08:00 | 2026-02-19T09:00
+D | 1 | homework assignment | 2026-02-20T23:59
