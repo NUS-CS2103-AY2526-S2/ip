@@ -1,0 +1,18 @@
+list
+todo todotask
+deadline deadlinetask /by tonight
+event eventtask /from today /to next week
+list
+mark 2
+mark 3
+list
+unmark 3
+delete 1
+list
+asdfghjkl
+deadline d
+event e
+list
+bye
+
+// update: text-ui-test is no longer used after migrating to JavaFX UI!
