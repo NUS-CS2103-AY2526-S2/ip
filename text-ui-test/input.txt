@@ -1,0 +1,25 @@
+mark 1
+todo
+blah
+todo read book
+deadline return book /by 2019-10-15
+event project meeting /from 2019-10-15 1800 /to 2019-10-18 2000
+list
+mark 2
+unmark 2
+
+delete 3
+list
+delete
+delete abc
+delete 0
+delete 99
+
+mark
+mark abc
+mark 0
+unmark 99
+deadline bad deadline format
+event bad event
+event bad event /from only
+bye
