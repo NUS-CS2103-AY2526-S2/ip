@@ -1,5 +1,11 @@
 package krex;
 
+/**
+ * Main application logic for the Krex chatbot.
+ * Manages the task list, storage, and command processing loop.
+ * This class is used by both the GUI ({@link MainWindow}) and CLI ({@link KrexCli}) entry points.
+ */
+
 import java.util.ArrayList;
 
 public class Krex {
@@ -9,10 +15,18 @@ public class Krex {
     private final TaskList taskList;
     private boolean isExit = false;
 
+    /**
+     * Constructs a Krex instance using the default save file path.
+     */
     public Krex() {
         this(SAVE_PATH);
     }
 
+    /**
+     * Constructs a Krex instance that loads and saves tasks from the given file path.
+     *
+     * @param filePath Relative path to the task data file.
+     */
     public Krex(String filePath) {
         storage = new Storage(filePath);
 
@@ -26,10 +40,22 @@ public class Krex {
         taskList = loadedTasks;
     }
 
+    /**
+     * Returns whether the user has issued an exit command.
+     *
+     * @return {@code true} if the user has typed "bye"; {@code false} otherwise.
+     */
     public boolean isExit() {
         return isExit;
     }
 
+    /**
+     * Processes a single line of user input and returns the chatbot's response.
+     * The response may indicate success, an error message, or a formatted task list.
+     *
+     * @param input Raw user input string.
+     * @return The response string to be displayed to the user.
+     */
     public String getResponse(String input) {
         String trimmed = input == null ? "" : input.trim();
 

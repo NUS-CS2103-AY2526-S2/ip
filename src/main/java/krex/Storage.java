@@ -17,10 +17,23 @@ import java.util.List;
 public class Storage {
     private final Path filePath;
 
+    /**
+     * Constructs a Storage that reads from and writes to the given relative file path.
+     *
+     * @param relativePath Relative path to the data file (e.g. "data/krex.txt").
+     */
     public Storage(String relativePath) {
         this.filePath = Paths.get(relativePath);
     }
 
+    /**
+     * Loads all tasks from the data file.
+     * Creates the parent directory if it does not exist.
+     * Returns an empty list if the file does not exist yet.
+     *
+     * @return An {@link ArrayList} of tasks loaded from the file.
+     * @throws KrexException If the file cannot be read.
+     */
     public ArrayList<Task> load() throws KrexException {
         ensureParentFolderExists();
 
@@ -43,6 +56,12 @@ public class Storage {
         }
     }
 
+    /**
+     * Saves all tasks to the data file, overwriting any previous contents.
+     *
+     * @param tasks The list of tasks to save.
+     * @throws KrexException If the file cannot be written.
+     */
     public void save(List<Task> tasks) throws KrexException {
         ensureParentFolderExists();
 

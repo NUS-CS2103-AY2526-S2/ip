@@ -28,6 +28,9 @@ dependencies {
         implementation "org.openjfx:javafx-controls:${javafxVersion}:${p}"
         implementation "org.openjfx:javafx-fxml:${javafxVersion}:${p}"
     }
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+
 }
 
 tasks.shadowJar {
@@ -36,4 +39,8 @@ tasks.shadowJar {
 
 tasks.build {
     dependsOn tasks.shadowJar
+}
+
+test {
+    useJUnitPlatform()
 }

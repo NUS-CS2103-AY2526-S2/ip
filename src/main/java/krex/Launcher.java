@@ -1,6 +1,18 @@
 package krex;
 
+/**
+ * Application entry point for the Krex chatbot.
+ * Attempts to launch the JavaFX GUI; falls back to the CLI if the
+ * graphical environment is unavailable.
+ */
 public class Launcher {
+
+    /**
+     * Starts the Krex application.
+     * If the system is headless or JavaFX fails to start, the CLI mode is used instead.
+     *
+     * @param args Command-line arguments (not used).
+     */
     public static void main(String[] args) {
         // If environment has no usable graphics (common on Linux/WSL/CI), skip JavaFX
         try {

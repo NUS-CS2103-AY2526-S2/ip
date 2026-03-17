@@ -1,7 +1,8 @@
 package krex;
 
 /**
- * Represents the supported command types parsed from user input.
+ * Enumerates all supported command types that can be parsed from user input.
+ * Each value corresponds to a distinct user action recognised by the Krex chatbot.
  */
 public enum CommandType {
     BYE,

@@ -164,6 +164,13 @@ public class Parser {
         return new String[] { desc, from, to, place };
     }
 
+    /**
+     * Parses a date string in ISO-8601 format (yyyy-MM-dd) into a {@link LocalDate}.
+     *
+     * @param s The date string to parse.
+     * @return The parsed {@link LocalDate}.
+     * @throws KrexException If the string is not a valid date in yyyy-MM-dd format.
+     */
     public static LocalDate parseDate(String s) throws KrexException {
         try {
             return LocalDate.parse(s.trim()); // expects yyyy-mm-dd

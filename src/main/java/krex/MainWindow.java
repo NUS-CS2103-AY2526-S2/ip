@@ -1,5 +1,11 @@
 package krex;
 
+/**
+ * Builds and manages the main GUI window for the Krex chatbot.
+ * Contains the dialog container, text input field, and send button.
+ * Delegates command processing to the {@link Krex} instance.
+ */
+
 import javafx.scene.Parent;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
@@ -17,10 +23,21 @@ public class MainWindow {
     private final TextField userInput = new TextField();
     private final Button sendButton = new Button("Send");
 
+    /**
+     * Constructs a MainWindow backed by the given Krex instance.
+     *
+     * @param krex The Krex chatbot logic to use for processing commands.
+     */
     public MainWindow(Krex krex) {
         this.krex = krex;
     }
 
+    /**
+     * Creates and returns the root UI node for the main window.
+     * The layout consists of a scrollable dialog area and a bottom input bar.
+     *
+     * @return The root {@link Parent} node for the scene.
+     */
     public Parent getRoot() {
         sendButton.setOnAction(e -> handleInput());
 
