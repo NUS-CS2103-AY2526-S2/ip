@@ -13,5 +13,11 @@ src/main/resources/docs/
 *.iml
 bin/
 
-/text-ui-test/ACTUAL.TXT
-text-ui-test/EXPECTED-UNIX.TXT
+# Java classes
+*.class
+
+# Data files
+/data/
+
+# Claude settings
+.claude
