@@ -1,0 +1,4 @@
+T | 0 | homework
+D | 1 | finish this | 2026-02-22
+E | 0 | hackathon | 2026-02-26 | 2026-02-28
+T | 0 | hellos
