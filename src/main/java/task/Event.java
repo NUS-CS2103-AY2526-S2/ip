@@ -43,7 +43,7 @@ public class Event extends Task {
     @Override
     public String toFileString() {
         return "E | " + (status == TaskStatus.DONE ? "1" : "0") + " | " + name +
-                " | " + start.format(OUTPUT) + " | " + end.format(OUTPUT);
+                " | " + start.format(INPUT) + " | " + end.format(INPUT);
     }
 
     @Override

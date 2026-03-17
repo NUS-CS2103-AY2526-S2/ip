@@ -16,7 +16,7 @@ public class ToDo extends Task {
      */
     @Override
     public String toFileString() {
-        return "D | " + (status == TaskStatus.DONE ? "1" : "0") + " | " + name;
+        return "T | " + (status == TaskStatus.DONE ? "1" : "0") + " | " + name;
     }
 
 }

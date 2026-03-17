@@ -1,2 +1,3 @@
-D | 0 | buy groceries
-D | 0 | submit assignment | Jun 10 2026, 11:59pm
+T | 0 | eat
+D | 0 | homework | 11/2/2005 1100
+E | 0 | birthday | 11/2/2005 1100 | 11/2/2005 1200
