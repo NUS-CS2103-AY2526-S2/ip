@@ -1,0 +1,75 @@
+.root {
+    -fx-background-image: url('images/bg.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-font-family: "Georgia", serif;
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #8b4513;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-font: 16px "Georgia", serif;
+    -fx-text-fill: #2c1e14;
+    -fx-padding: 8px;
+}
+
+.text-field:focused {
+    -fx-border-color: #5d4037;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0.5, 0, 2);
+}
+
+.button {
+    -fx-background-color: #8b4513;
+    -fx-text-fill: #ffffff;
+    -fx-font: bold 14px "Georgia", serif;
+    -fx-border-color: #5d4037;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 16px;
+}
+
+.button:hover {
+    -fx-background-color: #6b3a19;
+    -fx-border-color: #4a2f15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0.5, 0, 3);
+}
+
+.button:pressed {
+    -fx-background-color: #5d4037;
+    -fx-border-color: #4a2f15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 2, 0.5, 0, 1);
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #8b4513;
+    -fx-background-radius: 4px;
+    -fx-border-color: #5d4037;
+    -fx-border-width: 1px;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+
+/* Ensure dialog container is transparent to show cricket pitch background */
+#dialogContainer {
+    -fx-background-color: transparent;
+}
+

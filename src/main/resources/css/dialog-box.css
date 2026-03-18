@@ -1,0 +1,79 @@
+.label {
+    -fx-background-color: #262626;
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+    -fx-background-radius: 18px;
+    -fx-border-radius: 18px;
+    -fx-padding: 10px 14px;
+    -fx-font-family: "Inter", "San Francisco", "Roboto", "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #e0e0e0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0.5, 0, 2);
+}
+
+.reply-label {
+    -fx-background-color: #262626;
+    -fx-border-color: transparent;
+    -fx-background-radius: 18px 18px 18px 0;
+    -fx-border-radius: 18px 18px 18px 0;
+}
+
+.user-label {
+    -fx-background-color: #0a84ff;
+    -fx-border-color: transparent;
+    -fx-background-radius: 18px 18px 0 18px;
+    -fx-border-radius: 18px 18px 0 18px;
+}
+
+#displayPicture {
+    /* Shadow effect on image. */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 6, 0.5, 0, 3);
+    
+    /* Change size of image. */
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+
+    /* Rotate image clockwise by degrees. */
+    -fx-rotate: 0;
+    
+    /* Add border to image */
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+}
+
+/* Status labels with modern theme */
+.add-label {
+    -fx-background-color: #262626;
+    -fx-border-color: transparent;
+    -fx-text-fill: #e0e0e0;
+}
+
+.marked-label {
+    -fx-background-color: #262626;
+    -fx-border-color: transparent;
+    -fx-text-fill: #e0e0e0;
+}
+
+.delete-label {
+    -fx-background-color: #262626;
+    -fx-border-color: transparent;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Hover effects for better interaction */
+.label:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.5, 0, 3);
+}
+
+/* Subtle animation for status labels */
+.add-label, .marked-label, .delete-label {
+    -fx-transition: all 0.3s ease;
+}
+
+.add-label:hover, .marked-label:hover, .delete-label:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
