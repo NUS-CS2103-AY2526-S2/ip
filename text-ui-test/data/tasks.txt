@@ -1,0 +1,2 @@
+T | 0 | read book
+E | 0 | project meeting (from: Dec 02 2019, 6:00 pm to: Dec 12 2019, 6:00 am)
