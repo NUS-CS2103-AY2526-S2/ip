@@ -1,0 +1,13 @@
+todo borrow book
+deadline return book /by Sunday
+event project meeting /from Mon 2pm /to 4pm
+list
+mark
+mark 1
+unmark
+unmark 1
+list
+delete
+delete 2
+list
+bye
