@@ -1,0 +1,11 @@
+list
+todo
+todo read book
+deadline return book /by 2026-03-31
+event hackathon /from 2026-04-01 /to 2026-04-02
+find book
+mark 2
+unmark 2
+help
+event bad dates /from 2026-04-03 /to 2026-04-01
+bye

@@ -1,0 +1,8 @@
+E | 1 | complete assignment 1 | 2026-01-31 | 2026-02-01
+T | 0 | read book
+D | 0 | submit | 2025-02-01
+E | 0 | meeting | 2025-02-01 | 2025-02-02
+D | 1 | finish presentation slides | 2026-01-31
+E | 1 | prepare presentation script | 2026-01-31 | 2026-02-01
+E | 0 | holiday trip | 2026-03-01 | 2026-03-08
+T | 1 | test FXML
