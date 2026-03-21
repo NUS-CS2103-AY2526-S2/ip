@@ -1,0 +1,5 @@
+T | 1 | tell a joke
+T | 0 | finish the joke
+T | 1 | say what a terrific audience
+T | 1 | beat cartmans fat ass
+T | 0 | buy some marajuana from randy marsh
