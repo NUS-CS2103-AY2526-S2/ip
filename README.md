@@ -1,26 +1,124 @@
-# Duke project template
+# ChatterBox User Guide
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+![alt text](image.png)
 
-## Setting up in Intellij
+ChatterBox is a personal assistant chatbot designed to help you keep track of various tasks including ToDos, Deadlines, and Events. It features both a Command Line Interface (CLI) and a Graphical User Interface (GUI).
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Quick Start
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+1. Ensure you have Java 17 or above installed on your computer
+2. Download the latest `chatterbox.jar` file
+3. Place the file in a folder you want to use as the application's home directory
+4. Double-click the file or run `java -jar chatterbox.jar` in a terminal
+5. Type your commands in the text box at the bottom and press Enter or click Send
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Features
+
+**Adding a todo:** `todo`
+Adds a simple task with no specific date or time.
+
+- **Format:** `todo DESCRIPTION`
+- **Example:** `todo read book`
+
+```
+Got it. I've added this task:
+  [T][ ] read book
+Now you have 1 tasks in the list.
+```
+
+**Adding a deadline:** `deadline`
+Adds a task with a specific date.
+
+- **Format:** `deadline DESCRIPTION /by YYYY-MM-DD`
+- **Example:** `deadline return book /by 2026-03-25`
+
+```
+Got it. I've added this task:
+  [D][ ] return book (by: Mar 25 2026)
+Now you have 2 tasks in the list.
+```
+
+**Adding an event:** `event`
+Adds a task with a start and end date/time.
+
+- **Format:** `event DESCRIPTION /from START_TIME /to END_TIME`
+- **Example:** `event project meeting /from 2026-03-17T14:00 /to 2026-03-17T16:00`
+
+```
+Got it. I've added this task:
+  [E][ ] project meeting (from: Mar 17 2026 14:00 to: Mar 17 2026 16:00)
+Now you have 3 tasks in the list.
+```
+
+**Listing all tasks:** `list`
+Shows all tasks currently stored in your list
+
+- **Format:** `list`
+
+```
+Here are the tasks in your list:
+1. [T][ ] read book
+2. [D][ ] return book (by: Mar 25 2026)
+3. [E][ ] project meeting (from: Mar 17 2026 14:00 to: Mar 17 2026 16:00)
+```
+
+**Marking a task as done:** `mark`
+Marks a specific task as completed
+
+- **Format:** `mark INDEX`
+- **Example:** `mark 1`
+
+```
+Nice! I've marked this task as done:
+  [T][X] read book
+```
+
+**Unmarking a task:** `unmark`
+Marks a completed tasks as not done yet
+
+- **Format:** `unmark INDEX`
+- **Example:** `unmark 1`
+
+```
+OK, I've marked this task as not done yet:
+  [T][ ] read book
+```
+
+**Deleting a task:** `delete`
+Removes the specific task from the list
+
+- **Format:** `delete INDEX`
+- **Example:** `delete 2`
+
+```
+Noted. I've removed this task:
+  [D][ ] return book (by: Mar 25 2026)
+Now you have 2 tasks in the list.
+```
+
+**Tagging a task:** `tag`
+Adds a custom tag to a task for easier categorization
+
+- **Format:** `tag INDEX TAG_NAME`
+- **Example:** `tag 1 urgent`
+
+```
+I've added the tag #urgent to this task:
+  [T][ ] read book #urgent
+```
+
+**Finding tasks:** `find`
+Searches for tasks whose description contains the given keyword
+
+- **Format:** `find KEYWORD`
+- **Example:** `find book`
+
+```
+Here are the matching tasks in your list:
+1. [T][ ] read book #urgent
+```
+
+**Exiting the program:** `bye`
+Exits the ChatterBox application
+
+- **Format:** `bye`
