@@ -1,26 +1,112 @@
-# Duke project template
+# RaisinChat 🍇
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+![Java](https://img.shields.io/badge/Java-17-orange)
+![JavaFX](https://img.shields.io/badge/JavaFX-17-blue)
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
 
-## Setting up in Intellij
+**RaisinChat** is a desktop application for managing tasks, optimized for users who prefer a Command Line Interface (CLI) experience but want the visual benefits of a Graphical User Interface (GUI).
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+![Product Screenshot](docs/Ui.png)
+> **Note:** This project is currently in active development.
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+---
+
+## 📖 Table of Contents
+- [About](#about)
+- [Features](#features)
+- [Getting Started](#getting-started)
+    - [Prerequisites](#prerequisites)
+    - [Installation](#installation--running)
+- [Usage](#usage)
+- [Data Storage](#data-storage)
+- [Testing](#testing)
+
+---
+
+## About
+RaisinChat helps you keep track of your daily tasks, deadlines, and events. It bridges the gap between a text-based chatbot and a modern desktop application.
+
+## Features
+
+* **GUI Interface:** A clean, responsive interface built with JavaFX.
+* **Task Management:** Add, delete, and list various types of tasks.
+* **Persistent Storage:** Automatically saves your tasks to the hard drive so you never lose data.
+* **Smart Parsing:** Understands natural language commands (e.g., "deadline submit report /by Monday").
+
+---
+
+## Getting Started
+
+### Prerequisites
+Ensure you have the following installed on your machine:
+* **Java 17** or higher (required to run the application).
+    * *To check if you have it installed, open your terminal and run:* `java -version`
+
+### Installation & Running
+1.  **Download the Release**
+    * Go to the [Releases page](https://github.com/RaisinMoldyBread/ip/releases/tag/A-Release) on GitHub.
+    * Download the latest `RaisinChat.jar` file.
+
+2.  **Run the Application**
+    * Open a command terminal (Command Prompt, PowerShell, or Terminal).
+    * Navigate to the folder where you downloaded the file.
+    * Run the following command:
+    ```bash
+    java -jar RaisinChat.jar
+    ```
+
+---
+
+## Usage
+
+Once the application launches, you can interact with RaisinChat using the text input box.
+
+### Common Commands
+
+| Action           | Command Format                         | Example                                                           |
+|:-----------------|:---------------------------------------|:------------------------------------------------------------------|
+| **Print Help**   | `help`                                 | `help`                                                            |
+| **Add Todo**     | `todo <description>`                   | `todo Buy grapes`                                                 |
+| **Add Deadline** | `deadline <desc> /by <date>`           | `deadline Return book /by 2024-02-20 10:00 AM`                    |
+| **Add Event**    | `event <desc> /from <start> /to <end>` | `event Meeting /from 2024-02-20 10:00 AM /to 2024-02-20 11:00 AM` |
+| **List Tasks**   | `list`                                 | `list`                                                            |
+| **Mark Done**    | `mark <task_index>`                    | `mark 1`                                                          |
+| **Unmark Done**  | `unmark <task_index>`                  | `unmark 1`                                                        |
+| **Delete Task**  | `delete <task_index>`                  | `delete 3`                                                        |
+| **Exit**         | `bye`                                  | `bye`                                                             |
+
+
+More commands will be featured at the 'help' command
+
+## Data Storage
+
+RaisinChat automatically saves your data to a local file.
+* **File Location:** `./data/RaisinChatTaskDb.txt`
+* **Behavior:** The file is updated after every command that modifies the task list. If the file does not exist, it will be created automatically on startup.
+
+---
+
+## Testing
+
+We use JUnit for testing. The project includes a `TestFixtures` class to provide consistent objects for unit tests.
+
+To run tests:
+1.  **Clone the repository**
+    ```bash
+    
+    git clone [https://github.com/RaisinMoldyBread/RaisinChat.git](https://github.com/YOUR_USERNAME/RaisinChat.git)
+    
+    ```
+2.  Open in IntelliJ IDEA
+    * File > Open > Select the `RaisinChat` folder.
+3.  Open the **Gradle** (or Maven) tab in your IDE.
+2.  Navigate to `Tasks` > `verification`.
+3.  Double-click `test`.
+
+The tests use a separate database file (`./data/RaisinChatTaskTestDb.txt`) to ensure your actual data is not overwritten during testing.
+
+---
+
+## Contact
+Created by **RaisinMoldyBread** - feel free to contact me at **dylankoh@u.nus.edu**!
