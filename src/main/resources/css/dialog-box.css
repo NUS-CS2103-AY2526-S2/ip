@@ -1,0 +1,36 @@
+.label {
+    -fx-background-color: rgba(30, 41, 59, 0.9);
+    -fx-border-color: rgba(148, 163, 184, 0.25);
+    -fx-border-width: 1px;
+    -fx-background-radius: 18 18 2 18;
+    -fx-border-radius: 18 18 2 18;
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(2, 6, 23, 0.55), 14, 0.25, 0, 6);
+}
+
+.reply-label {
+    -fx-background-color: linear-gradient(to bottom right, rgba(14, 165, 233, 0.45), rgba(99, 102, 241, 0.45));
+    -fx-border-color: rgba(129, 140, 248, 0.45);
+    -fx-background-radius: 18 18 18 2;
+    -fx-border-radius: 18 18 18 2;
+}
+
+.error-label {
+    -fx-background-color: linear-gradient(to bottom right, rgba(239, 68, 68, 0.45), rgba(110, 21, 21, 0.45));
+    -fx-border-color: rgba(248, 113, 113, 0.6);
+    -fx-background-radius: 18 18 18 2;
+    -fx-border-radius: 18 18 18 2;
+}
+
+#displayPicture {
+    /* Shadow effect on image. */
+    -fx-effect: dropshadow(gaussian, rgba(2, 6, 23, 0.6), 10, 0.35, 0, 4);
+
+    /* Change size of image. */
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+
+    /* Rotate image clockwise by degrees. */
+    -fx-rotate: 0;
+}

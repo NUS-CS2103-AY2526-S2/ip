@@ -1,3 +1,6 @@
+# .class files
+*.class
+
 # IDEA files
 /.idea/
 /out/
@@ -15,3 +18,5 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+**/data/
+/META-INF
