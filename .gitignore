@@ -10,8 +10,17 @@ src/main/resources/docs/
 
 # MacOS custom attributes files created by Finder
 .DS_Store
+Thumbs.db
 *.iml
 bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Others
+*.class
+*.log
+.idea/
+
+/data/
+out/
