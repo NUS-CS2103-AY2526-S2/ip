@@ -1,30 +1,111 @@
-# Duke User Guide
+## Blitz User Guide
 
-// Update the title above to match the actual product name
+![Image](Ui.png)
 
-// Product screenshot goes here
+Take a look at Blitz, a chatbot that is perfect for handling your everyday tasks! It's
+- text-based
+- easy to learn
+- _SUPER FAST_ to use!
 
-// Product intro goes here
+---
+
+## Features
+
+## Adding todo
+Adds a todo task to the task list, with the uncompleted state.
+
+Example: `todo running`
+
+Expected outcome:
+`[T][ ] running`
+
+Expected output:
+`[T][ ] running`
 
 ## Adding deadlines
+Adds a Deadline task to the task list, with the uncompleted state.
 
-// Describe the action and its outcome.
+Example: `deadline CS2103T assignment /by Friday 4pm`
 
-// Give examples of usage
+Expected outcome:
+`[D][ ] CS2103T assignment (by: Friday 4pm)`
 
-Example: `keyword (optional arguments)`
+Expected output:
+`[D][ ] CS2103T assignment (by: Friday 4pm)`
 
-// A description of the expected outcome goes here
+## Adding events
+Adds a Event task to the task list, with the uncompleted state.
 
-```
-expected output
-```
+Example: `event travelling overseas /from 2026-02-23 /to 2026-03-02`
 
-## Feature ABC
+Expected outcome:  
+`[E][ ] travelling overseas (from: 2026-02-23 to: 2026-03-02)`
 
-// Feature details
+Expected output:  
+`[E][ ] travelling overseas (from: 2026-02-23 to: 2026-03-02)`
 
+## Listing
+Displays all tasks in the task list.
 
-## Feature XYZ
+Example: `list`
 
-// Feature details
+## Mark and Unmark tasks
+Marks or unmark tasks as completed or uncompleted accordingly, with an X, based on the index in the task list. 
+
+Example: `mark 1`  
+
+Example: `unmark 1`  
+
+Expected outcome:  
+`[T][X] running`  
+
+`[T][ ] running`  
+
+Expected output:  
+`[T][X] running`  
+
+`[T][ ] running`  
+
+## Deleting task
+Deletes a task based on the index in the task list.
+
+Example: `delete 1`
+
+Expected outcome:  
+`Now you have 0 tasks in the list.`
+
+Expected output:  
+`Now you have 0 tasks in the list.`
+
+## Finding task
+Finds a task based on the prefix of the task name  
+
+Example: `find r`  
+
+Example: `find ru`  
+
+Example: `find run`  
+
+Expected outcome:  
+`[T][ ] running`
+
+Expected output:  
+`[T][ ] running`
+
+## Detecting Duplicates
+Detects duplicates when adding todo, deadline and event tasks into the task list
+
+Example: `todo swimming`  
+
+Example: `todo swimming`  
+
+Expected outcome:  
+`Error: This task is already in your list!`  
+
+Expected output:  
+`Error: This task is already in your list!`  
+
+## Exit
+Exits program after a short delay
+
+Example: `bye`
