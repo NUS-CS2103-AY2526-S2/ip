@@ -1,0 +1,21 @@
+list
+todo task1
+deadline task 2 2 /by 1000/11/11 10:00    
+event task 3 /from 1000/11/11 10:00 /to 1000/12/25 11:00
+list
+find task 2
+mark 2
+list
+unmark 2
+delete 2
+list
+todo
+bruh
+deadline /by a
+event this should fail /to qwerty
+event this should fail also /from 1000/11/11 10:00 /to 1000/11/11 08:00
+delete 9999
+mark 9999
+delete 1
+delete 1
+bye
