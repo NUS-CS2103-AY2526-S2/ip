@@ -1,0 +1,7 @@
+T | 1 | read book
+D | 1 | return book | 2019-06-06
+T | 1 | join sports club
+E | 0 | project meeting | 2019-06-06T14:00:00 | 2019-06-06T16:00:00
+T | 0 | lick
+D | 0 | cs2103t | 2026-02-15
+D | 0 | cs5275 | 2026-02-20

@@ -1,26 +1,80 @@
-# Duke project template
+# Aoko Chatbot
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+![Aoko Aozaki](https://static.wikia.nocookie.net/typemoon/images/9/9d/Melty_blood_aoko_ending.png/revision/latest?cb=20130622095353)
 
-## Setting up in Intellij
+Aoko is a simple task-tracking chatbot with:
+- A **CLI** (terminal) mode
+- A **JavaFX GUI** mode
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Commands
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+- `todo <description>`
+- `deadline <description> /by <date>`
+- `event <description> /from <start> /to <end>`
+- `list`, `mark <n>`, `unmark <n>`, `delete <n>`, `find <keyword>`, `on <date>`, `bye`
+- `undo` (undoes the most recent successful change)
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Requirements
+
+- **Java 17** (recommended: Temurin/OpenJDK 17)
+
+## Run (developer)
+
+CLI:
+
+```powershell
+./gradlew run
+```
+
+GUI:
+
+```powershell
+./gradlew runGui
+```
+
+## Build jars (for end users)
+
+Build both jars:
+
+```powershell
+./gradlew shadowJar shadowGuiJar
+```
+
+Outputs:
+- `build/libs/Aoko.jar` (CLI)
+- `build/libs/Aoko-gui.jar` (GUI)
+
+## Run jars (end users)
+
+CLI jar:
+
+```bash
+java -jar Aoko.jar
+```
+
+GUI jar:
+
+```bash
+java -jar Aoko-gui.jar
+```
+
+## Open GUI by double-clicking a file (Windows)
+
+The GUI jar supports an optional first argument: a path to the save file.
+
+Example:
+
+```bash
+java -jar Aoko-gui.jar "C:\path\to\my-save.txt"
+```
+
+To make “double-click a file to open the GUI” work on Windows, you need to associate your chosen file type (e.g. `.aoko`) to a command like:
+
+```text
+javaw -jar "C:\path\to\Aoko-gui.jar" "%1"
+```
+
+Notes:
+- `javaw` avoids opening a console window.
+- This requires Java 17+ installed on the user’s machine.
+- If you think a method is too long, it's probably filled with assertions.

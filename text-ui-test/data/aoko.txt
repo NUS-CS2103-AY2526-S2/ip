@@ -1,0 +1,11 @@
+T | 1 | read book
+T | 1 | join sports club
+D | 1 | return book | 2019-06-06
+E | 0 | project meeting | Aug 6th 2pm | 4pm
+T | 0 | join sports club
+T | 0 | borrow book
+T | 0 | read book
+D | 0 | return book | 2019-06-06
+E | 0 | project meeting | Aug 6th 2pm | 4pm
+T | 0 | join sports club
+T | 0 | borrow book
