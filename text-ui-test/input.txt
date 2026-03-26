@@ -1,0 +1,39 @@
+list
+list clear
+todo
+todo
+todo borrow library books
+todo finish CS2103T tutorial
+list
+mark 2
+list
+unmark 2
+mark -1
+mark 100
+deadline
+deadline /by 2026-02-01
+deadline submit PA
+deadline submit PA /by
+deadline submit PA /by 2026-02-01
+event
+event project meeting
+event /from Monday /to Wednesday
+event project meeting /to Wednesday
+event project meeting /from /to Wednesday
+event project meeting /from Monday
+event project meeting /from Monday /to
+event project meeting /from Monday /to Wednesday
+event eat ice soup /from 2026-02-01 /to 2026-05-02
+event eat bingsu /from 2026-05-02 /to 2026-02-01T20:21:00
+tasks on 2026-02-01
+mark 4
+list
+unmark 4
+list
+delete 3
+delete 4
+delete -2
+list
+meow
+woof
+bye
