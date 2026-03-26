@@ -1,0 +1,59 @@
+/* The solution below adapted from https://se-education.org/guides/tutorials/javaFx.html */
+
+.root {
+    main-color: #111b21;
+    -fx-background-color: main-color;
+}
+
+.text-field {
+    -fx-border-radius: 1em;
+    -fx-background-radius: 1em;
+    -fx-background-color: #202c33;
+    -fx-text-fill: #e9edef;
+    -fx-font: 20px "Arial";
+    -fx-border-color: #2a3942;
+    -fx-border-width: 2px;
+
+}
+
+.button {
+    -fx-border-radius: 1em;
+    -fx-background-radius: 1em;
+    -fx-background-color: #00a884;
+    -fx-font: italic bold 16px "Arial";
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-background-color:#00b892;
+    -fx-font-size: 18px;
+    -fx-text-fill: black;
+}
+
+.button:pressed {
+    -fx-background-color:#008c6f;
+    -fx-font-size: 20px;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px;  /* Change width of scroll bar. */
+    -fx-background-color: main-color;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #ff9cb4;
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+

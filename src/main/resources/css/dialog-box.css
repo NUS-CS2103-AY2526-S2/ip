@@ -1,0 +1,34 @@
+/* The solution below adapted from https://se-education.org/guides/tutorials/javaFx.html */
+
+.label {
+    -fx-background-color: #005c4b;
+    -fx-border-color: #004c3f;
+    -fx-border-width: 2px;
+    -fx-background-radius: 1em 1em 0 1em;
+    -fx-border-radius: 1em 1em 0 1em;
+    -fx-font-family: "arial";
+    -fx-font-weight: bold;
+    -fx-text-fill: #e9edef;
+    -fx-font-size: 16px;
+}
+
+.reply-label {
+    -fx-background-color: #1f2c34;
+    -fx-border-color: #2a3942;
+    -fx-font-family: "monospace";
+    -fx-background-radius: 1em 1em 1em 0;
+    -fx-border-radius: 1em 1em 1em 0;
+}
+
+#displayPicture {
+    /* Shadow effect on image. */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.5, 5, 5);
+
+    /* Change size of image. */
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+
+    /* Rotate image clockwise by degrees. */
+    -fx-rotate: 0;
+}
+
