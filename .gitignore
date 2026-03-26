@@ -15,3 +15,11 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Emacs stuff
+*~
+\#*#
+.\#*
+
+# Data
+data/
