@@ -3,15 +3,30 @@
 /out/
 /*.iml
 
+# VS Code
+/.vscode/
+
 # Gradle build files
 /.gradle/
 /build/
 src/main/resources/docs/
+
+# Java class files
+*.class
+
+# Log files
+*.log
 
 # MacOS custom attributes files created by Finder
 .DS_Store
 *.iml
 bin/
 
-/text-ui-test/ACTUAL.TXT
-text-ui-test/EXPECTED-UNIX.TXT
+# Nexus local databank file
+/data/
+
+# JAR files
+*.jar
+
+/text-ui-test/ACTUAL*.TXT
+/text-ui-test/EXPECTED-UNIX.TXT
