@@ -1,7 +1,171 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+____________________________________________________________
+[NotJippity] What's up?
 
+>> [NotJippity] Idk what's "randcmd". Typo maybe?
+
+>> [NotJippity] Nothing here yet man, wanna add some stuff? (todo, deadline, event)
+
+>> [NotJippity] Idk what's "test". Typo maybe?
+
+>> [NotJippity] Nothing here yet man, wanna add some stuff? (todo, deadline, event)
+
+>> [NotJippity] Nothing here yet man, wanna add some stuff? (todo, deadline, event)
+
+>> [NotJippity] Sooo... what's this task called? (todo <Name>)
+
+>> [NotJippity] ++ [ ][T] ToDo 1 (1 total)
+
+>> [NotJippity] ++ [ ][T] ToDo Plus Leading Space (2 total)
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+
+>> [NotJippity] First things first, what's this task called? (Format: /deadline <Name> --by <Deadline>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /deadline <Name> --by <Deadline>)
+
+>> [NotJippity] Didja forget to put something at the back of --by? (Format: /deadline <Name> --by <Deadline>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /deadline <Name> --by <Deadline>)
+
+>> [NotJippity] ++ [ ][D] New Deadline [This Date] (3 total)
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] Np but tell me when it's to be done by (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] Np but tell me when it's to be done by (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] Didja forget to put something at the back of --from or --to? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] Write --from before --to pls (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] First things first, what's this task called? (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] Write --from before --to pls (Format: /event <Name> --from <From> --to <To>)
+
+>> [NotJippity] ++ [ ][E] TestEvent [This Sat - Next Wed] (4 tasks)
+
+>> [NotJippity] ++ [ ][T] Spaced     Out (5 total)
+
+>> [NotJippity] ++ [ ][D] Spaced     Out   2 [Tomorrow] (6 total)
+
+>> [NotJippity] ++ [ ][E] Spaced   Out   3 [This Day - That Day] (7 tasks)
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [ ][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] [ ][T] ToDo 1
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [ ][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] [X][T] ToDo 1
+
+>> [NotJippity] Here's what we have so far:
+             1. [X][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [ ][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] [ ][T] ToDo 1
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [ ][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] [X][T] ToDo 1
+
+>> [NotJippity] Here's what we have so far:
+             1. [X][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [ ][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] Uhhhh we don't have task #-1, maybe check with "list" again?
+
+>> [NotJippity] Uhhhh we don't have task #8, maybe check with "list" again?
+
+>> [NotJippity] [X][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] Here's what we have so far:
+             1. [X][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+             5. [ ][T] Spaced     Out
+             6. [ ][D] Spaced     Out   2 [Tomorrow]
+             7. [X][E] Spaced   Out   3 [This Day - That Day]
+
+>> [NotJippity] -- [ ][T] Spaced     Out (6 total)
+
+>> [NotJippity] -- [ ][D] Spaced     Out   2 [Tomorrow] (5 total)
+
+>> [NotJippity] -- [X][E] Spaced   Out   3 [This Day - That Day] (4 total)
+
+>> [NotJippity] Uhhhh we don't have task #5, maybe check with "list" again?
+
+>> [NotJippity] Here's what we have so far:
+             1. [X][T] ToDo 1
+             2. [ ][T] ToDo Plus Leading Space
+             3. [ ][D] New Deadline [This Date]
+             4. [ ][E] TestEvent [This Sat - Next Wed]
+
+>> [NotJippity] Uhhhh we don't have task #-1, maybe check with "list" again?
+
+>> [NotJippity] Uhhhh we don't have task #0, maybe check with "list" again?
+
+>> [NotJippity] -- [X][T] ToDo 1 (3 total)
+
+>> [NotJippity] Wrong format bro, enter the index of the task as seen in the "list" command
+
+>> [NotJippity] Here's what we have so far:
+             1. [ ][T] ToDo Plus Leading Space
+             2. [ ][D] New Deadline [This Date]
+             3. [ ][E] TestEvent [This Sat - Next Wed]
+
+>> [NotJippity] Idk what's "byeeee". Typo maybe?
+
+>> [NotJippity] Aite cool, cya.
+____________________________________________________________
