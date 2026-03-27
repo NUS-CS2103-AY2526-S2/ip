@@ -1,3 +1,5 @@
+*class
+
 # IDEA files
 /.idea/
 /out/
@@ -15,3 +17,5 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+testingcommand.txt
+META-INF/MANIFEST.MF
