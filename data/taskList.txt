@@ -1,0 +1,6 @@
+E | 0 | project meeting | 2026-03-01 1200 | 2026-03-01 1600
+E | 0 | project meeting | 2026-03-01 1400 | 2026-03-01 1600
+E | 0 | project meeting | 2026-03-01 1400 | 2026-03-01 1200
+D | 0 | submit assignment | 2026-03-15 2359
+T | 0 | read book
+T | 0 | ttt
