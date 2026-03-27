@@ -1,0 +1,28 @@
+Hello! I'm Qlin.
+What can I do for you?
+Ok, all tasks had been deleted.
+Got it. I've added this task:
+  [T][ ] 1
+Now you have 1 tasks in the list.
+Got it. I've added this task:
+  [T][ ] 2
+Now you have 2 tasks in the list.
+Got it. I've added this task:
+  [D][ ] 3 (due at Nov 11 2011 0000)
+Now you have 3 tasks in the list.
+Got it. I've added this task:
+  [E][ ] wedding (from Dec 12 2012 2200 to Dec 13 2012 0000)
+Now you have 4 tasks in the list.
+Nice! I've marked this task as done:
+  [D][X] 3 (due at Nov 11 2011 0000)
+Noted. I've removed this task:
+  [T][ ] 1
+Now you have 3 tasks in the list.
+Here are the tasks in your list:
+1. [T][ ] 2
+2. [D][X] 3 (due at Nov 11 2011 0000)
+3. [E][ ] wedding (from Dec 12 2012 2200 to Dec 13 2012 0000)
+Here are the matching tasks in your list:
+1. [D][X] 3 (due at Nov 11 2011 0000)
+No task with such name is found.
+Goodbye, hope to not see you again!
