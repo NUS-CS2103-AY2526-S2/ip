@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" stylesheets="@../css/main.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bob.gui.MainWindow">
+    <children>
+      <HBox fx:id="headerBar" prefHeight="49.0" prefWidth="400.0" styleClass="top-bar" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+          <ImageView fx:id="headerImg" fitHeight="35" fitWidth="35" preserveRatio="true">
+              <image>
+                  <Image url="@/images/bob.png" />
+              </image>
+          </ImageView>
+          <Label styleClass="top-bar-title" text="BOB" />
+      </HBox>
+        <TextField fx:id="userInput" layoutX="14.0" layoutY="554.0" onAction="#handleUserInput" prefHeight="36.0" prefWidth="319.0" promptText="Add a task..." stylesheets="@../css/main.css" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="67.0">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </TextField>
+        <Button fx:id="sendButton" layoutX="346.0" layoutY="552.0" mnemonicParsing="false" onAction="#handleUserInput" prefHeight="29.0" prefWidth="67.0" stylesheets="@../css/main.css" AnchorPane.bottomAnchor="8.0" AnchorPane.rightAnchor="14.0">
+            <graphic>
+                <ImageView fitHeight="20" fitWidth="20" preserveRatio="true">
+                    <image>
+                        <Image url="@/images/send.png" />
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <ScrollPane fx:id="scrollPane" fitToWidth="true" hbarPolicy="NEVER" layoutY="49.333333333333336" prefHeight="501.0" prefWidth="400.0" AnchorPane.bottomAnchor="50.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="49.0">
+            <content>
+                <VBox fx:id="dialogContainer" prefWidth="397.0" spacing="10" style="-fx-padding: 10 0 0 0;" />
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>
