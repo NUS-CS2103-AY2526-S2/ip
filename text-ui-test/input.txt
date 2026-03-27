@@ -1,0 +1,13 @@
+todo Walk dog
+deadline Investigate red herring /by Sunday 3pm
+Event wild goose chase /from 5pm friday /to 5pm sunday
+todo
+event malaysian from Sunday 7th Novemeber to Sunday 7th Nov
+blah
+list
+mark 2
+unmark 2
+list
+delete 2
+list
+bye
