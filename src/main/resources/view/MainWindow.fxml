@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity"
+            minHeight="-Infinity" minWidth="-Infinity"
+            prefHeight="700.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="jeff.gui.MainWindow"
+            stylesheets="@../styles/styles.css"
+            id="main" >
+    <children>
+        <ScrollPane fx:id="scrollPane"
+                    hbarPolicy="NEVER"
+                    fitToWidth="true"
+                    AnchorPane.topAnchor="0.0"
+                    AnchorPane.leftAnchor="0.0"
+                    AnchorPane.rightAnchor="0.0"
+                    AnchorPane.bottomAnchor="60.0"
+                    styleClass="scroll-pane">
+            <content>
+                <VBox fx:id="dialogContainer"
+                      id="dialogContainer"
+                      spacing="10.0">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10" />
+                    </padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+        <StackPane AnchorPane.rightAnchor="30.0"
+                   AnchorPane.bottomAnchor="80.0"
+                   prefWidth="40"
+                   prefHeight="40">
+            <Button fx:id="scrollButton"
+                    text="▼"
+                    StackPane.alignment="BOTTOM_RIGHT"
+                    prefWidth="40"
+                    prefHeight="40"
+                    onAction="#scrollToBottom"/>
+        </StackPane>
+        <StackPane AnchorPane.leftAnchor="20.0"
+                   AnchorPane.rightAnchor="20.0"
+                   AnchorPane.bottomAnchor="20.0"
+                   prefHeight="41.0">
+            <TextField fx:id="userInput"
+                       onAction="#handleUserInput"
+                       prefHeight="41.0"
+                       promptText="Type a message..."
+                       styleClass="text-field" />
+            <Button fx:id="sendButton"
+                    onAction="#handleUserInput"
+                    text="➤"
+                    styleClass="send-button"
+                    StackPane.alignment="CENTER_RIGHT"/>
+        </StackPane>
+    </children>
+</AnchorPane>
