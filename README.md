@@ -1,26 +1,137 @@
-# Duke project template
+# Leo - Task Manager Chatbot
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+![Ui](./docs/Ui.png)
 
-## Setting up in Intellij
+## Introduction
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+Leo is a command-line task manager chatbot that helps you organize daily tasks with support for Todos, Deadlines, and Events.
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
+---
+
+## Quick Start
+
+1. **Download** the `leo.jar` file
+2. Ensure you have installed **Java 17** JDK.
+3. **Run** the application:
+   ```bash
+   java -jar leo.jar
    ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+4. **Start typing** commands!
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+---
+
+## Features
+
+### Tasks
+
+Leo supports three types of tasks:
+
+| Task Type | Description | Example |
+|-----------|-------------|---------|
+| **Todo** | A simple task with no deadline | `todo buy groceries` |
+| **Deadline** | A task with a deadline | `deadline submit report /by 2025-12-31 2359` |
+| **Event** | A task with a start and end time | `event meeting /from 2025-06-15 1400 /to 2025-06-15 1600` |
+
+### Managing Tasks
+
+#### Add a Todo: `todo`
+
+Adds a todo task to Leo.
+
+Format: `todo <description>`
+
+Example: `todo buy groceries`
+
+#### Add a Deadline: `deadline`
+
+Adds a deadline task to Leo.
+
+Format: `deadline <description> /by <datetime>`
+
+Example: `deadline submit report /by 2025-12-31 2359`
+
+#### Add an Event: `event`
+
+Adds an event task to Leo.
+
+Format: `event <description> /from <datetime> /to <datetime>`
+
+Example: `event meeting /from 2025-06-15 1400 /to 2025-06-15 1600`
+
+#### List all tasks: `list`
+
+Shows a list of all tasks stored in Leo.
+
+Format: `list`
+
+#### Mark a task as done: `mark`
+
+Marks a task as done.
+
+Format: `mark <task_number>`
+
+Example: `mark 1`
+
+#### Mark a task as not done: `unmark`
+
+Marks a task as not done.
+
+Format: `unmark <task_number>`
+
+Example: `unmark 1`
+
+#### Delete a task: `delete`
+
+Deletes a task from Leo.
+
+Format: `delete <task_number>`
+
+Example: `delete 1`
+
+#### Find tasks: `find`
+
+Finds tasks whose descriptions contain the given keyword.
+
+Format: `find <keyword>`
+
+Example: `find meeting`
+
+#### Undo last action: `undo`
+
+Undoes the last action that modified the task list.
+
+Format: `undo`
+
+#### Exit the program: `bye`
+
+Exits Leo.
+
+Format: `bye`
+
+---
+
+## Date/Time Formats
+
+Leo supports the following date/time formats:
+
+| Format | Example |
+|--------|---------|
+| Date only | `2025-12-31` |
+| Date + Time | `2025-12-31 2359` |
+| Slash format | `31/12/2025 2359` |
+
+---
+
+## Data Storage
+
+Leo automatically saves all tasks to `data/leo.txt`. You do not need to manually save anything.
+
+---
+
+## System Requirements
+
+- **Java 17**
+
+---
+
+*Leo - Your personal task management assistant*
