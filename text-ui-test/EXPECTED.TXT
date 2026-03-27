@@ -1,7 +1,37 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+Oh. You are back.
+What do you want this time?
+Fine. I added it.
+  [T][ ] borrow book
+You now have 1 tasks. Manage them responsibly.
+Fine. I added it.
+  [D][ ] return book (by: Mar 15 2026)
+You now have 2 tasks. Manage them responsibly.
+Fine. I added it.
+  [E][ ] project meeting (from: Mar 12 2026 14:00 to: Mar 12 2026 16:00)
+You now have 3 tasks. Manage them responsibly.
+📊 stats
+total: 3
+done: 0
+pending: 3
+types: todo=1, deadline=1, event=1
+🗄 Archived task:
+  [D][ ] return book (by: Mar 15 2026)
+Now you have 2 tasks in the list.
+Here is your list. Try not to panic.
+1.[T][ ] borrow book
+Here is your list. Try not to panic.
+2.[E][ ] project meeting (from: Mar 12 2026 14:00 to: Mar 12 2026 16:00)
+📊 stats
+total: 2
+done: 0
+pending: 2
+types: todo=1, deadline=0, event=1
+🗄 Archived 2 task(s). Find them in the bin next time. Your list is now empty.
+There is NOTHING in your list. Wow! How empty!
+📊 stats
+total: 0
+done: 0
+pending: 0
+types: todo=0, deadline=0, event=0
+Finally. Goodbye.
+Do not break anything while I am gone.
