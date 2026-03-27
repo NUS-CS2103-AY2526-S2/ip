@@ -1,0 +1,17 @@
+todo read book
+go to gym
+deadline return book /by Sunday
+event project meeting /from Mon 2pm /to 4pm
+mark 1
+mark 2
+list
+unmark 1
+list
+deadline
+mark 5
+unmark 0
+delete 2
+list
+delete 3
+bye
+
