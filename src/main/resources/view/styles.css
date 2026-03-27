@@ -1,0 +1,110 @@
+/* Basic styling for Veigar app */
+
+/* Font options
+   Add one of these classes to your Scene root or main container to change the app font:
+     - font-sans   -> modern UI sans-serif (default)
+     - font-serif  -> classic serif
+     - font-mono   -> monospace (useful for code-like display)
+   Example (Java): scene.getRoot().getStyleClass().add("font-serif");
+*/
+.root {
+    font-family: "Georgia", "Times New Roman", "Times", serif;
+    -fx-font-family: "Georgia", "Times New Roman", "Times", serif;
+    font-size: 14px; /* default application font size */
+    -fx-font-size: 14px; /* default application font size */
+}
+
+.font-sans {
+    font-family: "Segoe UI", "Helvetica Neue", Arial;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial;
+}
+
+.font-serif {
+    font-family: "Georgia", "Times New Roman", "Times", serif;
+    -fx-font-family: "Georgia", "Times New Roman", "Times", serif;
+}
+
+.font-mono {
+    font-family: "Consolas", "Courier New", monospace;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+}
+
+/* Style the user input and send button */
+.text-field {
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 6px;
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-background-radius: 6px;
+}
+
+.button {
+    background-color: #6f1354;
+    color: black;
+    border-radius: 6px;
+    -fx-background-color: #6f1354;
+    -fx-text-fill: black;
+    -fx-background-radius: 6px;
+}
+
+/* Make the scroll pane and its viewport transparent so the background image (ImageView) shows through */
+.scroll-pane {
+    background-color: transparent;
+    -fx-background-color: transparent; /* correct JavaFX property */
+}
+.scroll-pane .viewport {
+    background-color: transparent;
+    -fx-background-color: transparent;
+}
+
+/* Dialog container should be transparent so background shows through */
+#dialogContainer, .vbox {
+    background-color: transparent;
+    -fx-background-color: transparent;
+}
+
+/* Dialog box styling */
+/* We target the dialog label by its fx:id (#dialog) inside the dialog container
+   and provide distinct colors for user and Veigar (bot) messages. */
+.user-dialog #dialog {
+    background-color:#2b2b2b;
+    padding: 10px;
+    max-width: 280px;
+    font-size: 13px;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #7b61ff, #2bb0ff);
+    -fx-text-fill: white;
+    -fx-padding: 10px;
+    -fx-background-radius: 12px;
+    -fx-max-width: 280px;
+    -fx-font-size: 13px;
+    -fx-wrap-text: true;
+}
+
+.veigar-dialog #dialog {
+    background-color:#2b2b2b;
+    padding: 10px;
+    max-width: 280px;
+    font-size: 13px;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #2b2b2b, #4b4b6b);
+    -fx-text-fill: #f1f1f1;
+    -fx-padding: 10px;
+    -fx-background-radius: 12px;
+    -fx-max-width: 280px;
+    -fx-font-size: 13px;
+}
+
+/* Alignment helpers for the dialog HBox root (keeps consistency with flip()) */
+.user-dialog {
+    -fx-alignment: TOP_RIGHT;
+}
+
+.veigar-dialog {
+    -fx-alignment: TOP_LEFT;
+}
+
+/* Image styling for the avatar */
+#displayPicture {
+    padding: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 6, 0.5, 0, 2);
+    -fx-padding: 4px;
+}
+
