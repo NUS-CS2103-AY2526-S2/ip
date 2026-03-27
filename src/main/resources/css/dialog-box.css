@@ -1,0 +1,37 @@
+/* Base container for each message row */
+.dialog-box {
+    -fx-padding: 4 10 4 10;
+    -fx-spacing: 8;
+}
+
+/* Avatar */
+#displayPicture {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 10, 0.35, 2, 2);
+}
+
+/* Base bubble style */
+.bubble {
+    -fx-padding: 8 10 8 10;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-font-size: 14px;
+}
+
+/* Bot bubble */
+.bubble-bot {
+    -fx-background-color: rgba(245, 245, 245, 0.95);
+    -fx-border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* User bubble */
+.bubble-user {
+    -fx-background-color: rgba(210, 235, 255, 0.95);
+    -fx-border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Error bubble (for invalid commands) */
+.bubble-error {
+    -fx-background-color: rgba(255, 225, 225, 0.95);
+    -fx-border-color: rgba(200, 80, 80, 0.7);
+    -fx-border-width: 1;
+}

@@ -1,17 +1,46 @@
-# IDEA files
-/.idea/
-/out/
-/*.iml
+############################
+# IntelliJ IDEA files
+############################
+**/.idea/
+*.iml
+out/
 
-# Gradle build files
-/.gradle/
-/build/
+############################
+# Compiled Java files
+############################
+*.class
+
+############################
+# Gradle files
+############################
+.gradle/
+build/
+
+############################
+# Runtime data (Level 7 storage)
+############################
+data/
+
+############################
+# Resources / docs
+############################
 src/main/resources/docs/
 
-# MacOS custom attributes files created by Finder
+############################
+# macOS
+############################
 .DS_Store
-*.iml
+
+############################
+# Other build outputs
+############################
 bin/
 
-/text-ui-test/ACTUAL.TXT
+############################
+# Text UI test outputs
+############################
+text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+/build/
+*.jar
