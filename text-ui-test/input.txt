@@ -1,0 +1,7 @@
+list
+todo borrow book
+deadline return book by Sunday
+deadline return book /by 2026-02-25
+event project meeting /from Mon 2pm /to 4pm
+list
+bye
