@@ -1,0 +1,155 @@
+/* Palette (hex values used directly) */
+/* Prussian Blue: #0C0F25
+   Blue Slate:   #1D6380
+   Prussian Blue2:#0C172E
+   Space Indigo: #182759
+   Ink Black:    #0B0B1E
+   Accent Neon:  #6EE7F3 */
+
+/* Global font and spacing */
+.root {
+  /* Futuristic subtle gradient background that stays dark enough for bubbles to pop */
+  -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #071426 0%, #0C172E 40%, #0B0B1E 100%);
+  -fx-font-family: "Inter", "Roboto", "Segoe UI", "Helvetica Neue", Arial;
+  -fx-font-size: 13px;
+}
+
+/* Add a faint translucent overlay for the dialog pane area to separate it from header/footer */
+#dialogContainer {
+  /* light bluish-gray panel to visually separate the chat area from the dark backdrop */
+  -fx-background-color: rgba(234,246,250,0.12); /* soft bluish gray */
+  -fx-padding: 12 10 12 10;
+  -fx-background-radius: 12px;
+}
+
+/* Header */
+.label.header {
+  -fx-font-size: 16px;
+  -fx-font-weight: bold;
+  -fx-padding: 6 8 6 8;
+  -fx-text-fill: #6EE7F3; /* Neon-ish accent for header */
+}
+
+/* Dialog bubble container */
+.dialog-box {
+  -fx-padding: 4 6 4 6;
+  -fx-background-color: transparent;
+  -fx-spacing: 8px;
+}
+
+/* User bubble: strong accent, white text for contrast */
+.dialog-box.user .dialog-label {
+  -fx-background-color: linear-gradient(#1D6380, #184F63); /* slightly deeper blue gradient */
+  -fx-background-radius: 14px 14px 8px 14px;
+  -fx-padding: 10 12 10 12;
+  -fx-text-fill: white;
+  -fx-border-color: transparent;
+  -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.12), 6, 0.0, 0, 2);
+}
+
+/* Ensure Text nodes inside user bubble are white */
+.dialog-box.user .dialog-label Text {
+  -fx-fill: white;
+}
+
+/* Kira bubble: darker neutral using Prussian Blue 2; remove visible border so no rectangular outline */
+.dialog-box.kira .dialog-label {
+  -fx-background-color: linear-gradient(#0C172E, #071426); /* subtle gradient to add depth */
+  -fx-border-color: transparent; /* remove visible rectangular outline */
+  -fx-border-width: 0px;
+  -fx-background-radius: 14px 14px 14px 8px;
+  -fx-padding: 10 12 10 12;
+  -fx-text-fill: #F8F9FB; /* very light text */
+  -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.10), 6, 0.0, 0, 2);
+}
+
+/* Ensure Text nodes inside Kira bubble are very light for contrast */
+.dialog-box.kira .dialog-label Text {
+  -fx-fill: #F8F9FB;
+}
+
+/* Error style for Kira messages (keep visible border for errors) */
+.dialog-box.kira.error .dialog-label {
+  -fx-background-color: linear-gradient(#8B0000, #6A0000);
+  -fx-border-color: #e74c3c;
+  -fx-border-width: 1px;
+  -fx-background-radius: 12px;
+  -fx-text-fill: #FFFFFF;
+}
+
+/* Alignments */
+.dialog-box.user {
+  -fx-alignment: CENTER_RIGHT;
+}
+
+.dialog-box.kira {
+  -fx-alignment: CENTER_LEFT;
+}
+
+/* Image sizing and style */
+.image-view {
+  -fx-fit-width: 36px;
+  -fx-fit-height: 36px;
+  -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.16), 6, 0.0, 0, 2);
+  -fx-background-radius: 50%;
+  -fx-border-radius: 50%;
+}
+
+/* TextFlow (dialogFlow) specific styling - apply rounded background via .dialog-label selectors above */
+.text-flow.dialog-label {
+  -fx-text-fill: #0C0F25; /* default text color if needed */
+  -fx-line-spacing: 4px;
+}
+
+/* Input area: rounded text field and button */
+.text-field {
+  -fx-font-size: 14px;
+  -fx-background-radius: 18px;
+  -fx-border-radius: 18px;
+  -fx-background-color: rgba(255,255,255,0.06);
+  -fx-text-fill: #E8F8FB;
+  -fx-prompt-text-fill: rgba(232,248,251,0.6);
+  -fx-padding: 8 12 8 12;
+  -fx-border-color: transparent;
+  -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.12), 4, 0.0, 0, 1);
+}
+
+.text-field:focused {
+  -fx-background-color: rgba(110,231,243,0.06);
+  -fx-effect: dropshadow(two-pass-box, rgba(110,231,243,0.12), 8, 0.0, 0, 2);
+}
+
+.button {
+  -fx-font-size: 14px;
+  -fx-background-radius: 18px;
+  -fx-border-radius: 18px;
+  -fx-background-color: linear-gradient(#6EE7F3, #4FC7D9);
+  -fx-text-fill: #04202A;
+  -fx-padding: 8 14 8 14;
+  -fx-cursor: hand;
+  -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.14), 6, 0.0, 0, 2);
+}
+
+.button:hover {
+  -fx-background-color: linear-gradient(#7FEFFB, #59E0E0);
+}
+
+.button:pressed {
+  -fx-background-color: linear-gradient(#4FC7D9, #33AEB4);
+  -fx-effect: none;
+}
+
+/* Make scrollpane content use available width */
+.scroll-pane > .viewport {
+  -fx-background-color: transparent;
+}
+
+/* Small helper for compact dialog-labels */
+.dialog-label {
+  -fx-wrap-text: true;
+}
+
+/* Slight tweak to ensure dialog container doesn't stretch bubbles fully on very wide screens */
+.dialog-box .dialog-label {
+  -fx-max-width: 760px;
+}
