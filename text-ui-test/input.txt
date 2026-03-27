@@ -1,0 +1,13 @@
+todo borrow book
+deadline return book /by 31/01/2026 12:00:00
+event project meeting /from 31/01/2026 12:00:00 /to 31/01/2026 15:00:00
+list
+mark 1
+list
+unmark 1
+list
+mark 4
+asdasd
+delete 2
+list
+bye
