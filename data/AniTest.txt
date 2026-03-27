@@ -1,0 +1,3 @@
+D |#study| 0 | read book | Jan 1 2025
+T |#read| 0 | borrow book
+T |#chill| 0 | boost drink purchase
