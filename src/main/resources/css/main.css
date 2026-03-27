@@ -1,0 +1,80 @@
+.root {
+    background-color: #f8fffc;
+    -fx-background-color: linear-gradient(to bottom right, #f8fffc, #e0f7fa);
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+    /* Add farm background image */
+    -fx-background-image: url("../images/background.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.text-field {
+    background-color: #e0ffe8;
+    -fx-background-color: #e0ffe8;
+    font: 18px 'Segoe UI', 'Arial', sans-serif;
+    -fx-font: 18px 'Segoe UI', 'Arial', sans-serif;
+    font-size: 18px;
+    padding: 6px 10px;
+    -fx-padding: 6 10 6 10;
+    -fx-background-radius: 8px;
+    border-radius: 8px;
+}
+
+.button {
+    background-color: #00e676;
+    -fx-background-color: #00e676;
+    font: italic bold 16px 'Segoe UI', 'Arial', sans-serif;
+    -fx-font: italic bold 16px 'Segoe UI', 'Arial', sans-serif;
+    font-size: 16px;
+    border-radius: 8px;
+    -fx-background-radius: 8px;
+    color: #fff;
+    -fx-text-fill: #fff;
+    cursor: pointer;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    background-color: #1de9b6;
+    -fx-background-color: #1de9b6;
+    font-size: 18px;
+    -fx-font-size: 18px;
+}
+
+.button:pressed {
+    background-color: #ffb300;
+    -fx-background-color: #ffb300;
+    font-size: 20px;
+    -fx-font-size: 20px;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    background-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    font-size: 10px;
+    -fx-font-size: 10px;
+    background-color: #f8fffc;
+    -fx-background-color: #f8fffc;
+}
+
+.scroll-bar .thumb {
+    background-color: #b2f7ef;
+    -fx-background-color: #b2f7ef;
+    border-radius: 1em;
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    opacity: 0;
+    -fx-opacity: 0;
+}
+

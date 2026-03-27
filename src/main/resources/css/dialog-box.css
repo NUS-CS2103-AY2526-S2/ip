@@ -1,0 +1,85 @@
+.label {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 15px;
+    -fx-font-size: 15px;
+    background-color: #e0ffe8;
+    -fx-background-color: linear-gradient(to bottom right, #e0ffe8, #b2f7ef);
+    border-color: #b2f7ef;
+    -fx-border-color: #b2f7ef;
+    border-width: 1px;
+    -fx-border-width: 1px;
+    border-radius: 12px 12px 4px 12px;
+    -fx-background-radius: 12px 12px 4px 12px;
+    -fx-border-radius: 12px 12px 4px 12px;
+    color: #222;
+    -fx-text-fill: #222;
+    padding: 8px 12px 8px 12px;
+    -fx-padding: 8 12 8 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 2, 0.2, 0, 1);
+}
+
+.reply-label {
+    background-color: #e6f0ff;
+    -fx-background-color: linear-gradient(to bottom right, #e6f0ff, #dbeafe);
+    border-color: #b2c7ff;
+    -fx-border-color: #b2c7ff;
+    border-radius: 12px 12px 12px 4px;
+    -fx-background-radius: 12px 12px 12px 4px;
+    -fx-border-radius: 12px 12px 12px 4px;
+    color: #1a237e;
+    -fx-text-fill: #1a237e;
+}
+
+.add-label {
+    background-color: #fffde7;
+    -fx-background-color: #fffde7;
+    color: #795548;
+    -fx-text-fill: #795548;
+}
+
+.marked-label {
+    background-color: #e8f5e9;
+    -fx-background-color: #e8f5e9;
+    color: #388e3c;
+    -fx-text-fill: #388e3c;
+}
+
+.delete-label {
+    background-color: #ffebee;
+    -fx-background-color: #ffebee;
+    color: #c62828;
+    -fx-text-fill: #c62828;
+}
+
+.error-label {
+    background-color: #ffeaea;
+    -fx-background-color: #ffeaea;
+    color: #b71c1c;
+    -fx-text-fill: #b71c1c;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    border-color: #ff5252;
+    -fx-border-color: #ff5252;
+    border-width: 2px;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.08), 4, 0.3, 0, 2);
+}
+
+#displayPicture {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.10), 4, 0.2, 1, 1);
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+    rotate: 0deg;
+    -fx-rotate: 0;
+    -fx-background-radius: 20px;
+    border-radius: 20px;
+    -fx-border-radius: 20px;
+}
+
+/* Reduce HBox padding for space optimization */
+#dialogBoxRoot {
+    padding: 2px 2px 2px 2px;
+    -fx-padding: 2 2 2 2;
+    -fx-spacing: 4;
+}
