@@ -1,0 +1,7 @@
+T | 0 | Finish CS2103 Tutorial 6
+E | 1 | Chinese New Year holiday | 2026-02-17 | 2026-02-18
+D | 0 | CS2102 assignment | 2026-02-20
+T | 1 | Wash dishes and do laundry
+T | 1 | run 14km during valentine's
+T | 0 | Review my homework
+T | 0 | do past year papers
