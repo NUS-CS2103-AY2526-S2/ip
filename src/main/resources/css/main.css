@@ -1,0 +1,65 @@
+.root {
+    main-color: #fffdf1; /* Create a looked-up color called "main-color" within root. */
+    -fx-background-color: main-color;
+    -fx-font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.inputBox {
+    -fx-background-color: #f4efe9;
+    -fx-border-color: transparent;
+    -fx-padding: 8 12 8 12;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: transparent;
+    -fx-padding: 8 14 8 14;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0.2, 0, 2);
+}
+
+.text-field:focused {
+    -fx-border-color: #d99d87;
+    -fx-border-width: 1;
+}
+
+.button {
+    -fx-background-color: #683321;
+    -fx-background-radius: 50%;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0.2, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #8a4a35;
+}
+
+.button:pressed {
+    -fx-background-color: #f28705;
+    -fx-translate-y: 1;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px; /* Change width of scroll bar. */
+    -fx-background-color: main-color;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #ffe3d2;
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
