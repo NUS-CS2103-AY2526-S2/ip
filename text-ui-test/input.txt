@@ -1,0 +1,25 @@
+list
+todo read book
+deadline return book /by 2025-01-01 13:00
+event project meeting /from 2025-08-31 14:00 /to 2025-09-02 08:00
+mark 1
+list
+mark 3
+list
+unmark 3
+list
+todo join sports club
+todo borrow book
+list
+mark 4
+list
+deadline return book /by 2026-03-10 14:30
+event project meeting /from 2025-04-26 19:00 /to 2025-04-26 21:00
+list
+delete 3
+todo
+deadline submit report
+event birthday party /from
+deadline return book /by Sunday
+blah
+bye

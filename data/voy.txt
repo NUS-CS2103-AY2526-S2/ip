@@ -1,0 +1,5 @@
+D | 1 | submit report | 2026-03-12T14:30
+E | 0 | meeting | 2026-08-31T14:00 | 2026-09-02T08:00
+T | 0 | read book
+D | 0 | CS2103 iP | 2026-02-19T12:00
+E | 0 | celebrate Chinese New Year | 2026-02-17T00:00 | 2026-02-18T23:59

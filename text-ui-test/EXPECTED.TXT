@@ -1,7 +1,176 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+  ____   ____  ____  ___ _____
+ / __ \ / __ \|  _ \|_ _|_   _|
+| |  | | |  | | |_) || |  | |
+| |  | | |  | |  _ < | |  | |
+| |__| | |__| | |_) || |  | |
+ \____/ \____/|____/|___| |_|
+──────────────────────────────────────────────────────────────────
+ Hello! I'm voy.OrbitCli
+ What can I do for you?
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][X] join sports club
+ 4. [T][ ] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [T][ ] read book
+Now you have 7 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [D][ ] return book (by: Jan 1 2025 01:00pm)
+Now you have 8 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+Now you have 9 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Nice! I've marked this task as done:
+   [T][X] read book
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][X] join sports club
+ 4. [T][ ] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Nice! I've marked this task as done:
+   [T][X] join sports club
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][X] join sports club
+ 4. [T][ ] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ OK, I've marked this task as not done yet:
+   [T][ ] join sports club
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][ ] join sports club
+ 4. [T][ ] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [T][ ] join sports club
+Now you have 10 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [T][ ] borrow book
+Now you have 11 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][ ] join sports club
+ 4. [T][ ] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+ 10. [T][ ] join sports club
+ 11. [T][ ] borrow book
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Nice! I've marked this task as done:
+   [T][X] borrow book
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][ ] join sports club
+ 4. [T][X] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+ 10. [T][ ] join sports club
+ 11. [T][ ] borrow book
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [D][ ] return book (by: Mar 10 2026 02:30pm)
+Now you have 12 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Got it. I've added this task:
+ [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+Now you have 13 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Here are the tasks in your list:
+ 1. [T][X] read book
+ 2. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 3. [T][ ] join sports club
+ 4. [T][X] borrow book
+ 5. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 6. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+ 7. [T][ ] read book
+ 8. [D][ ] return book (by: Jan 1 2025 01:00pm)
+ 9. [E][ ] project meeting (from: Aug 31 2025 02:00pm to: Sep 2 2025 08:00am)
+ 10. [T][ ] join sports club
+ 11. [T][ ] borrow book
+ 12. [D][ ] return book (by: Mar 10 2026 02:30pm)
+ 13. [E][ ] project meeting (from: Apr 26 2025 07:00pm to: Apr 26 2025 09:00pm)
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+Noted. I've removed this task:
+ [T][ ] join sports club
+Now you have 12 tasks in the list.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Invalid todo task. Please include task name.
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Invalid deadline task description.
+ Please include "deadline [task name] /by [deadline date/time]".
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Invalid event task description. Please include
+ "event [task name] /from [start date/time] /to [end date/time]".
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Invalid deadline date and/or time format.
+ Please follow: [YYYY-MM-DD HH:MM]
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Invalid input: blah
+──────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Bye. Hope to see you again soon!
+──────────────────────────────────────────────────────────────────
