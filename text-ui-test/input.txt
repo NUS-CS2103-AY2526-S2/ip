@@ -1,0 +1,20 @@
+todo read book
+deadline submit report /by 2026-02-01 12:00
+event team meeting /from 2026-01-26 10:00 /to 2026-01-26 11:00
+list
+find meeting
+mark 2
+unmark 2
+mark 99
+mark x
+todo
+deadline finish /by 2026-01-30 18:00
+event party /from 2026-02-14 19:00 /to 2026-02-14 22:00
+delete 2
+list
+delete 1
+delete 1
+delete 1
+delete 1
+list
+bye
