@@ -1,0 +1,25 @@
+/* Uses Github Copilot to refine my UI */
+
+.label {
+    -fx-background-color: #2f2f2f;
+    -fx-background-radius: 16;
+    -fx-padding: 12px 16px;
+    -fx-font-family: "Söhne Halbfett", "Söhne", "Segoe UI", "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ececec;
+    -fx-line-spacing: 4;
+}
+
+.reply-label {
+    -fx-background-color: #212121;
+    -fx-background-radius: 16;
+    -fx-border-color: #424242;
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+    -fx-text-fill: #d1d5db;
+}
+
+#displayPicture {
+    -fx-effect: none;
+}
