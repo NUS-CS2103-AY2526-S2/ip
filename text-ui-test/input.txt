@@ -1,0 +1,16 @@
+todo go toilet
+deadline clean toilet /by 08/09/2024
+event guests come /from dusk /to dawn
+event guests come /from Mar 9 2025 /to Mar 10 2025
+baby im right here weeeuuueeeueueueeue
+list
+mark 1
+mark 2
+list
+unmark 2
+list
+delete 4
+list
+delete 3
+list
+bye

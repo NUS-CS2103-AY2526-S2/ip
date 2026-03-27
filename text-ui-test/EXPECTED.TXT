@@ -1,7 +1,93 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+==============================
+Hello! I'm Pookie :3
+What can I do for you? OwO
+==============================
+
+==============================
+Pookie has added your task! ^w^
+  [T][ ] go toilet
+Now you have 1 tasks in the list! UwU
+==============================
+
+==============================
+Pookie has added your task! ^w^
+  [D][ ] clean toilet (by: Sep 8 2024)
+Now you have 2 tasks in the list! UwU
+==============================
+
+==============================
+>w<! Pookie doesn't know this format: "dusk". Please use something like: Jan 28 2026 or 2026-01-28 ^w^
+==============================
+
+==============================
+Pookie has added your task! ^w^
+  [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+Now you have 3 tasks in the list! UwU
+==============================
+
+==============================
+Pookie doesn't know the task: baby. Please use 'todo', 'deadline', or 'event'. ;w;
+==============================
+
+==============================
+Here are the tasks in your list :3
+1. [T][ ] go toilet
+2. [D][ ] clean toilet (by: Sep 8 2024)
+3. [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+==============================
+
+==============================
+Nice! Pookie will mark this task as done x3
+  1. [T][X] go toilet
+==============================
+
+==============================
+Nice! Pookie will mark this task as done x3
+  2. [D][X] clean toilet (by: Sep 8 2024)
+==============================
+
+==============================
+Here are the tasks in your list :3
+1. [T][X] go toilet
+2. [D][X] clean toilet (by: Sep 8 2024)
+3. [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+==============================
+
+==============================
+OK, I've marked this task as not done yet ;w;
+  2. [D][ ] clean toilet (by: Sep 8 2024)
+==============================
+
+==============================
+Here are the tasks in your list :3
+1. [T][X] go toilet
+2. [D][ ] clean toilet (by: Sep 8 2024)
+3. [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+==============================
+
+==============================
+Owo? The task index 4 doesn't exist! >w<!
+==============================
+
+==============================
+Here are the tasks in your list :3
+1. [T][X] go toilet
+2. [D][ ] clean toilet (by: Sep 8 2024)
+3. [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+==============================
+
+==============================
+I've deleted this task! >:3
+  3. [E][ ] guests come (from: Mar 9 2025 to: Mar 10 2025)
+==============================
+
+==============================
+Here are the tasks in your list :3
+1. [T][X] go toilet
+2. [D][ ] clean toilet (by: Sep 8 2024)
+==============================
+
+==============================
+Bye bye! TwT
+==============================
 
