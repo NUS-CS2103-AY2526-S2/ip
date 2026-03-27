@@ -1,0 +1,10 @@
+T | 0 | aaa
+T | 0 | read book
+D | 1 | return book | 2026-01-20
+E | 1 | project meeting | Mon 2pm | Mon 4pm
+D | 1 | renew passport | 2026-02-01
+D | 0 | book flight | 2025-12-20
+D | 0 | buy birthday gift | 2026-01-15
+T | 0 | read book
+D | 1 | return book | 2026-01-01
+E | 0 | hi | 2026-02-01 | 2025-03-01
