@@ -15,3 +15,13 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Agent rules
+.agent/
+
+# Data files
+data/
+text-ui-test/data/
+
+.vscode/
+eclipse-java-formatter.xml
