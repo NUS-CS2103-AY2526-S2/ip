@@ -1,0 +1,73 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'com.github.johnrengelman.shadow' version '7.1.2'
+    id 'org.openjfx.javafxplugin' version '0.0.13'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter-api', version: '5.10.0'
+    testRuntimeOnly group: 'org.junit.jupiter', name: 'junit-jupiter-engine', version: '5.10.0'
+    implementation "org.openjfx:javafx-controls:17.0.9"
+    implementation "org.openjfx:javafx-fxml:17.0.9"
+
+    runtimeOnly "org.openjfx:javafx-controls:17.0.9:win"
+    runtimeOnly "org.openjfx:javafx-controls:17.0.9:linux"
+    runtimeOnly "org.openjfx:javafx-controls:17.0.9:mac"
+
+    runtimeOnly "org.openjfx:javafx-graphics:17.0.9:win"
+    runtimeOnly "org.openjfx:javafx-graphics:17.0.9:linux"
+    runtimeOnly "org.openjfx:javafx-graphics:17.0.9:mac"
+
+    runtimeOnly "org.openjfx:javafx-base:17.0.9:win"
+    runtimeOnly "org.openjfx:javafx-base:17.0.9:linux"
+    runtimeOnly "org.openjfx:javafx-base:17.0.9:mac"
+}
+
+javafx {
+    version = '17.0.9'
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+
+test {
+    useJUnitPlatform()
+
+    testLogging {
+        events "passed", "skipped", "failed"
+
+        showExceptions true
+        exceptionFormat "full"
+        showCauses true
+        showStackTraces true
+        showStandardStreams = false
+    }
+}
+
+application {
+    mainClass.set("Launcher")
+}
+
+shadowJar {
+    archiveBaseName = "chatterbox"
+    archiveClassifier = null
+}
+// Ensure the jar manifest contains the main class for java -jar
+shadowJar {
+    manifest {
+        attributes 'Main-Class': 'Launcher'
+    }
+}
+
+run{
+    standardInput = System.in
+}
