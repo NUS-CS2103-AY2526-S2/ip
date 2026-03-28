@@ -1,3 +1,6 @@
+*.class
+/.vscode
+
 # IDEA files
 /.idea/
 /out/
@@ -15,3 +18,7 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+/text-ui-test/data/
+/data/
+/docs/javadoc/
+eclipse-java-formatter.xml
