@@ -1,0 +1,9 @@
+todo read book
+list
+event attend meeting /from 25-12-24 /to 25-12-24
+deadline submit report /by 31-12-24
+mark 1
+unmark 1
+delete 2
+list
+bye
