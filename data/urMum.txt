@@ -1,0 +1,9 @@
+T | 0 | read
+T | 0 | work
+T | 0 | ur mum
+T | 0 | thank someone special
+T | 0 | work rly hard
+D | 0 | finish ip | 2026-02-20 2359
+E | 0 | lock in | 2026-02-20 1800 to 2026-02-20 2200
+T | 0 | something
+T | 0 | something
