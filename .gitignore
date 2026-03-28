@@ -2,6 +2,7 @@
 /.idea/
 /out/
 /*.iml
+/config/
 
 # Gradle build files
 /.gradle/
@@ -15,3 +16,4 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+/data/Jelly.txt
