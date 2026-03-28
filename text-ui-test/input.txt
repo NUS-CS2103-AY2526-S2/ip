@@ -1,0 +1,49 @@
+todo borrow book
+deadline return book /by Mon
+event project meeting /from 04-02-2026 1200 /to 04-02-2026 1400
+event project meeting /from 05-02-2026 0000 /to 06-02-2026 2359
+todo return book
+deadline bake bread /by 08-02-2026 2359
+testtest
+list
+find project
+find project meeting
+find book
+find bood
+mark 1
+mark 3
+mark 5
+list
+unmark 1
+unmark 2
+unmark 3
+mark 2
+mark 4
+list
+mark
+mark 101
+mark asd
+unmark
+unmark 101
+unmark das
+todo
+todo 123asd
+todo asd 321
+list
+deadline error by today
+deadline error /by today /by next week
+deadline error /by today /by next week /by next month
+event error from today to next week
+event error /from today /to next week /from tomorrow
+event error /from today /to next week /to tomorrow
+event error /to today /from next week
+delete 6
+delete 6
+delete 3
+delete 2
+list
+delete 10
+delete
+delete 1 asd
+bye
+no
