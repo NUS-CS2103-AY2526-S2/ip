@@ -13,5 +13,12 @@ src/main/resources/docs/
 *.iml
 bin/
 
+#testing stuff
+src/main/java/Mark.java
+src/main/java/Unmark.java
+
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+test/
+memory/

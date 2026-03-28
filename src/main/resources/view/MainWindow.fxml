@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="arkanian.gui.MainWindow">
+
+    <!-- CENTER: Chat Area -->
+    <center>
+        <ScrollPane fx:id="scrollPane"
+                    hbarPolicy="NEVER"
+                    fitToWidth="true">
+            <content>
+                <VBox fx:id="dialogContainer"
+                      spacing="8"
+                      style="-fx-padding: 10;" />
+            </content>
+        </ScrollPane>
+    </center>
+
+    <!-- BOTTOM: Input Area -->
+    <bottom>
+        <HBox spacing="8" style="-fx-padding: 10;">
+            <TextField fx:id="userInput"
+                       HBox.hgrow="ALWAYS"
+                       onAction="#handleUserInput"
+                       promptText="Type a command..." />
+            <Button fx:id="sendButton"
+                    text="Send"
+                    onAction="#handleUserInput" />
+        </HBox>
+    </bottom>
+
+</BorderPane>
