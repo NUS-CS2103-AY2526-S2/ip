@@ -1,7 +1,35 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+<greeting>
 
+<add-confirmation for: [T][ ] read book>
+<count shows 1>
+
+<list header>
+1. [T][ ] read book
+
+<add-confirmation for: [D][ ] return book (by: 2026-02-20)>
+<count shows 2>
+
+<add-confirmation for: [E][ ] project meeting (from: 2026-02-20 to: 2026-02-21)>
+<count shows 3>
+
+<mark-confirmation for: [T][X] read book>
+
+<unmark-confirmation for: [T][ ] read book>
+
+<find-results header for keyword "read">
+1. [T][ ] read book
+
+<delete-confirmation removed: [E][ ] project meeting (from: 2026-02-20 to: 2026-02-21)>
+<count shows 2>
+
+<list header>
+1. [T][ ] read book
+2. [D][ ] return book (by: 2026-02-20)
+
+<error: unknown command>
+
+<error: todo missing description>
+
+<error: index out of range>
+
+<bye message>

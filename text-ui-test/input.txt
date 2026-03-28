@@ -1,0 +1,13 @@
+todo read book
+list
+deadline return book /by 2026-02-20
+event project meeting /from 2026-02-20 /to 2026-02-21
+mark 1
+unmark 1
+find read
+delete 3
+list
+asdfghjkl
+todo
+mark 999
+bye
