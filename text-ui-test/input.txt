@@ -1,0 +1,40 @@
+
+hello
+remove 1
+todo borrow book
+todo read book
+list
+deadline return book /by 2026-03-04
+deadline submit report /by 2026-03-04
+list
+event project meeting /from 2026-03-04 /to 2026-03-04
+event team outing /from 2026-03-04 /to 2026-03-04
+list
+ToDo Study
+LiSt
+MARK 1
+UnMark 1
+DEADLINE Finish project /by 2026-03-04
+EvEnT Party /from 2026-03-04 /to 2026-03-04
+list
+mark
+unmark
+mark abc
+unmark 100
+mark -1
+todo
+event /from 2026-01-02 /to 2026-04-14
+deadline return book
+event project meeting /from 2026-01-12
+event project meeting /to 2026-10-14
+event project meeting /to 2026-11-04 /from 2026-12-04
+delete 3
+list
+due 2026-03-04
+due 19834
+due
+find
+find ajdfnaoe
+find 12047
+find book
+bye
