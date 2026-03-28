@@ -1,0 +1,11 @@
+todo asdf
+event event /from now /to tmr
+deadline wrong deadline /by tmr
+deadline correct deadline /by 2022-12-20
+list
+mark 1
+delete 1
+list
+unmark 2
+list
+bye

@@ -1,7 +1,48 @@
 Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+ _____ _                 _
+|_   _| |__   ___  _ __ | | __
+  | | | '_ \ / _ \| '_ \| |/ /
+  | | | | | | (_) | | | |   <
+  |_| |_| |_|\___/|_| |_|_|\_\
+what u want 
+_______________________________
 
+
+Noted with thanks, 
+added asdf to ur list
+Currently u have 1 of stuff
+
+Noted with thanks, 
+added event  to ur list
+Currently u have 2 of stuff
+
+Please make sure it is in YYYY-MM-DD format
+
+Noted with thanks, 
+added correct deadline  to ur list
+Currently u have 3 of stuff
+
+1. [T][ ] asdf
+2. [E][ ] event  (from:  now  to  tmr)
+3. [D][ ] correct deadline  (by: 20/12/2022)
+
+ok slay its done
+[T][X] asdf
+
+
+Noted with thanks, 
+say bye bye to asdf from ur list
+1. [E][ ] event  (from:  now  to  tmr)
+2. [D][ ] correct deadline  (by: 20/12/2022)
+
+1. [E][ ] event  (from:  now  to  tmr)
+2. [D][ ] correct deadline  (by: 20/12/2022)
+
+not marked
+[D][ ] correct deadline  (by: 20/12/2022)
+
+
+1. [E][ ] event  (from:  now  to  tmr)
+2. [D][ ] correct deadline  (by: 20/12/2022)
+
+Good bye
