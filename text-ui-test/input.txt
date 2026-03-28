@@ -1,0 +1,33 @@
+todo borrow book
+deadline return book /by Sunday 2pm
+event book club /from Friday 4pm /to Friday 6pm
+list
+mark 1
+list
+mark 3
+list
+unmark 3
+list
+todo
+list
+deadline
+deadline /by 
+deadline hi /by
+event
+event /from
+event /to
+event hi
+event hi /from
+event hi /from start
+event hi /from start /to
+event hi /to b /from a
+blegh
+delete
+delete 5
+delete 3
+list
+mark
+mark 5
+unmark
+unmark 5
+bye

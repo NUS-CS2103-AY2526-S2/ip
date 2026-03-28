@@ -1,7 +1,145 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+________________________________________________
+Hello I'm Frogge! *ribbit*
+What can I do for you?
+________________________________________________
+________________________________________________
+*ribbit* I've added todo task:
+    [T][ ] borrow book
+Now you have 1 tasks in the list
+________________________________________________
+________________________________________________
+*ribbit* I've added deadline task:
+    [D][ ] return book (by: Sunday 2pm)
+Now you have 2 tasks in the list
+________________________________________________
+________________________________________________
+*ribbit* I've added event:
+    [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+Now you have 3 tasks in the list
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][ ] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* I've marked this as done!
+[T][X] borrow book
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][X] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* I've marked this as done!
+[E][X] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][X] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][X] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* I've marked this as not done yet!
+[E][ ] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][X] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for todo:
+   todo [description]
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][X] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for deadline:
+   deadline [description] /by [deadline]
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for deadline:
+   deadline [description] /by [deadline]
+________________________________________________
+________________________________________________
+*ribbit* I need a deadline! Follow the following format for deadline:
+   deadline [description] /by [deadline]
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need a description! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need a start time! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need a start time! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need an end time! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I need an end time! Follow the following format for event:
+   event [description] /from [start] /to [end]
+________________________________________________
+________________________________________________
+*ribbit* I've added event:
+    [E][ ] hi (from: a to: b)
+Now you have 4 tasks in the list
+________________________________________________
+________________________________________________
+*ribbit* i don't understand you >~<
+________________________________________________
+________________________________________________
+*ribbit* what task do you want to delete?
+________________________________________________
+________________________________________________
+*ribbit* i can't find that task! >~<
+________________________________________________
+________________________________________________
+*ribbit* i've removed this task:
+    [E][ ] book club (from: Friday 4pm to: Friday 6pm)
+You have 3 tasks left
+________________________________________________
+________________________________________________
+*ribbit* Here are the tasks in your list:
+1. [T][X] borrow book
+2. [D][ ] return book (by: Sunday 2pm)
+3. [E][ ] hi (from: a to: b)
+________________________________________________
+________________________________________________
+*ribbit* what task do you want to mark as done?
+________________________________________________
+________________________________________________
+*ribbit* i can't find that task! >~<
+________________________________________________
+________________________________________________
+*ribbit* what task do you want to mark as not done?
+________________________________________________
+________________________________________________
+*ribbit* i can't find that task! >~<
+________________________________________________
+________________________________________________
+Goodbye! *ribbit*
+________________________________________________
