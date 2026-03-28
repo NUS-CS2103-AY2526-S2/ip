@@ -1,0 +1,43 @@
+list
+todo Mana compression
+deadline Send letters to Plantin Company /by fourth bell
+event Tea party with Charlotte /from fourth bell /to fifth bell
+list
+mark 1
+list
+mark 2
+unmark 1
+list
+mark 4
+unmark 4
+mark 0
+unmark 0
+mark -1
+unmark -1
+mark 0.3
+unmark 0.3
+mark asdf
+unmark asdf
+delete 1
+list
+delete 4
+delete
+delete asd
+todo
+deadline
+deadline /by
+deadline   /by
+deadline a /by
+deadline  /by b
+event
+event  /from
+event  /to
+event  /from  /to
+event  /from  /to
+event a /from  /to
+event a /from b /to
+event a /from  /to c
+event  /from b /to
+event  /from b /to c
+event  /from  /to c
+bye

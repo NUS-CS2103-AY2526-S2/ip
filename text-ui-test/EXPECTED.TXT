@@ -1,7 +1,159 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+________________________________________
+Good day to you. My name is
+___  ___
+|  \/  |
+| .  . |_   _ _ __   ___
+| |\/| | | | | '_ \ / _ \
+| |  | | |_| | | | |  __/
+\_|  |_/\__, |_| |_|\___|
+         __/ |
+        |___/
+May our meeting, ordained by the gods be blessed on this fruitful day.
+________________________________________
+________________________________________
+Hm... It appears you are under-worked. Shall we remedy that?
+________________________________________
+________________________________________
+I entrust you with this task.
+  [T][ ] Mana compression
+________________________________________
+________________________________________
+I entrust you with this task.
+  [D][ ] Send letters to Plantin Company (by: fourth bell)
+________________________________________
+________________________________________
+I entrust you with this task.
+  [E][ ] Tea party with Charlotte (from: fourth bell to: fifth bell)
+________________________________________
+________________________________________
+Behold, your tasks!
+  1.[T][ ] Mana compression
+  2.[D][ ] Send letters to Plantin Company (by: fourth bell)
+  3.[E][ ] Tea party with Charlotte (from: fourth bell to: fifth bell)
+________________________________________
+________________________________________
+You have carried out your task with utmost diligence. Very good.
+  [T][X] Mana compression
+________________________________________
+________________________________________
+Behold, your tasks!
+  1.[T][X] Mana compression
+  2.[D][ ] Send letters to Plantin Company (by: fourth bell)
+  3.[E][ ] Tea party with Charlotte (from: fourth bell to: fifth bell)
+________________________________________
+________________________________________
+You have carried out your task with utmost diligence. Very good.
+  [D][X] Send letters to Plantin Company (by: fourth bell)
+________________________________________
+________________________________________
+Ah, you would like to redo it? Very well.
+  [T][ ] Mana compression
+________________________________________
+________________________________________
+Behold, your tasks!
+  1.[T][ ] Mana compression
+  2.[D][X] Send letters to Plantin Company (by: fourth bell)
+  3.[E][ ] Tea party with Charlotte (from: fourth bell to: fifth bell)
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+Oh my! It seems that you only have 3 tasks at present.
+________________________________________
+________________________________________
+0.3 is not a valid task number.
+________________________________________
+________________________________________
+0.3 is not a valid task number.
+________________________________________
+________________________________________
+asdf is not a valid task number.
+________________________________________
+________________________________________
+asdf is not a valid task number.
+________________________________________
+________________________________________
+Let me take that back.
+  [T][ ] Mana compression
+________________________________________
+________________________________________
+Behold, your tasks!
+  1.[D][X] Send letters to Plantin Company (by: fourth bell)
+  2.[E][ ] Tea party with Charlotte (from: fourth bell to: fifth bell)
+________________________________________
+________________________________________
+Oh my! It seems that you only have 2 tasks at present.
+________________________________________
+________________________________________
+ is not a valid task number.
+________________________________________
+________________________________________
+asd is not a valid task number.
+________________________________________
+________________________________________
+myne.task.Todo description cannot be empty.
+________________________________________
+________________________________________
+myne.task.Deadline description cannot be empty.
+________________________________________
+________________________________________
+Missing description or due date.
+________________________________________
+________________________________________
+Missing description or due date.
+________________________________________
+________________________________________
+Missing description or due date.
+________________________________________
+________________________________________
+Missing description or due date.
+________________________________________
+________________________________________
+myne.task.Event description cannot be empty.
+________________________________________
+________________________________________
+Events must have a /from and /to.
+________________________________________
+________________________________________
+Events must have a /from and /to.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Missing description, start time, or end time.
+________________________________________
+________________________________________
+Farewell. May the time come when our threads of fate are woven together again.
+________________________________________
