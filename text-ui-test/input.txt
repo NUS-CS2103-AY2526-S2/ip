@@ -1,0 +1,7 @@
+todo make matcha
+deadline hojicha /by 2019-10-15 1800
+event open shop /from mon 2pm /to 4pm
+list
+mark 2
+delete 1
+bye
