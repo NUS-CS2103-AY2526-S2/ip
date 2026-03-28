@@ -1,7 +1,207 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+ ____                   _
+/ ___| _ __   __ _ _ __| | __
+\___ \| '_ \ / _` | '__| |/ /
+ ___) | |_) | (_| | |  |   <
+|____/| .__/ \__,_|_|  |_|\_\
+      |_|
+----------------
+Bark! Hello I am Spark! I am dog!
+What can I fetch for you today, Bark?
+----------------
+----------------
+Bark! I've added the task!
+[T][ ] borrow book
+You now have 1 tasks in list!
+----------------
+----------------
+1. [T][ ] borrow book
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: deadline return book /by 2019-12-02 1800
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+----------------
+----------------
+Bark! I've added the Event!
+[E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+You now have 2 tasks in list!
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+----------------
+----------------
+Bark! I've added the task!
+[D][ ] return book (by: Dec 2 2019, 6:00pm)
+You now have 3 tasks in list!
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: deadline return book /by 2019-12-02 1800
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: deadline return book /by 2019-12-02 1800
+----------------
+----------------
+Bark! Invalid format. Use: yyyy-MM-dd HHmm
+Example: deadline return book /by 2019-12-02 1800
+----------------
+----------------
+Bark! Here are the matching tasks in your list:
+1. [T][ ] borrow book
+2. [D][ ] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Bark! Here are the matching tasks in your list:
+1. [E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+----------------
+----------------
+1. [T][ ] borrow book
+2. [E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+3. [D][ ] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Marked as done! Awoo!
+[T][X] borrow book
+----------------
+----------------
+Marked as done! Awoo!
+[E][X] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+----------------
+----------------
+Marked as done! Awoo!
+[D][X] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+1. [T][X] borrow book
+2. [E][X] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+3. [D][X] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Marked as new! Awoo!
+[D][ ] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Marked as new! Awoo!
+[E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+----------------
+----------------
+Marked as new! Awoo!
+[T][ ] borrow book
+----------------
+----------------
+1. [T][ ] borrow book
+2. [E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+3. [D][ ] return book (by: Dec 2 2019, 6:00pm)
+----------------
+----------------
+Error Sniffed! Bark? todo (fill)?
+----------------
+----------------
+Error Sniffed! Bark? event (fill) /from (fill) /to (fill)?
+----------------
+----------------
+Error Sniffed! Bark? deadline (fill) /by (fill)?
+----------------
+----------------
+Error Sniffed! Bark? event (fill) /from (fill) /to (fill)?
+----------------
+----------------
+Bark! I've added the task!
+[T][ ] cook banana
+You now have 4 tasks in list!
+----------------
+----------------
+Bark! Here are the matching tasks in your list:
+1. [T][ ] cook banana
+----------------
+----------------
+Bark! Here are the matching tasks in your list:
+1. [T][ ] borrow book
+2. [D][ ] return book (by: Dec 2 2019, 6:00pm)
+3. [T][ ] cook banana
+----------------
+----------------
+Error Sniffed! Bark? deadline (fill) /by (fill)?
+----------------
+----------------
+Error Sniffed! Bark? I didn't quite get that! Fetch me a proper command!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+1. [T][ ] borrow book
+2. [E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+3. [D][ ] return book (by: Dec 2 2019, 6:00pm)
+4. [T][ ] cook banana
+----------------
+----------------
+Task removed! Removed the following Task Woof!
+[T][ ] cook banana
+You now have 3 tasks in list!
+----------------
+----------------
+Task removed! Removed the following Task Woof!
+[D][ ] return book (by: Dec 2 2019, 6:00pm)
+You now have 2 tasks in list!
+----------------
+----------------
+Task removed! Removed the following Task Woof!
+[E][ ] meeting (from: Dec 2 2019, 2:00pm to: Dec 2 2019, 4:00pm)
+You now have 1 tasks in list!
+----------------
+----------------
+Task removed! Removed the following Task Woof!
+[T][ ] borrow book
+You now have 0 tasks in list!
+----------------
+----------------
+
+----------------
+----------------
+Error Sniffed! Grrr, item does not exist! Try another Id Bark!
+----------------
+----------------
+Error Sniffed! Bark? I didn't quite get that! Fetch me a proper command!
+----------------
+----------------
+See you soon! Bark!
 

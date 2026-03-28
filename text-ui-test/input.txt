@@ -1,0 +1,49 @@
+todo borrow book
+list
+deadline return book /by Sunday
+event project meeting /from Mon 2pm /to 4pm
+event meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+event meeting /from 2019-12-02 1400 /to 2019-12-02 9999
+event meeting /from 2019-12-02 9999 /to 2019-12-02 1600
+event meeting /from 2019-12-02 1400 /to 2019-12-33 1600
+event meeting /from 2019-12-33 1400 /to 2019-12-02 1600
+deadline return book /by 2019-12-02 1800
+deadline return book /by 2019-12-02 9999
+deadline return book /by 2019-12-33 1800
+deadline return book /by 2019-33-02 1800
+find book
+find meeting
+list
+mark 1
+mark 2
+mark 3
+mark 4
+mark 5
+mark 6
+list
+unmark 6
+unmark 5
+unmark 4
+unmark 3
+unmark 2
+unmark 1
+list
+todo
+event
+deadline
+event eat banana
+todo cook banana
+find bana
+find ook
+deadline fry banana
+1234321
+delete 6
+delete 5
+list
+delete 4
+delete 3
+delete 2
+delete 1
+list
+delete 0
+delete -1
