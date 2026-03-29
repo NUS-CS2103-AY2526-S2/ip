@@ -1,0 +1,4 @@
+T | 1 | read book
+D | 0 | read book | 2026-02-02 1800
+T | 0 | read book
+D | 0 | read | 2026-02-02 1600
