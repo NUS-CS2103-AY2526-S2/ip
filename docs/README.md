@@ -1,30 +1,26 @@
-# Duke User Guide
+# Hihihaha
 
-// Update the title above to match the actual product name
+Hihihaha is a lightweight task-tracking chatbot with a GUI.
 
-// Product screenshot goes here
+* Add todos, deadlines, and events
+* Mark/unmark tasks
+* Find tasks by keyword
+* Remind yourself of upcoming deadlines
 
-// Product intro goes here
+## Getting started
 
-## Adding deadlines
+1. Install **Java 17**.
+2. Run the fat JAR:
 
-// Describe the action and its outcome.
+   ```bash
+   java -jar hihihaha.jar
+   ```
 
-// Give examples of usage
+3. Type commands in the input box and press **Enter**.
 
-Example: `keyword (optional arguments)`
+Tasks are saved automatically to `data/task.txt` when you exit (type `bye` or close the window).
 
-// A description of the expected outcome goes here
+## User guide
 
-```
-expected output
-```
+See the full user guide (with command syntax and examples) in `docs/index.md`.
 
-## Feature ABC
-
-// Feature details
-
-
-## Feature XYZ
-
-// Feature details

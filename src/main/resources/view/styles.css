@@ -1,0 +1,39 @@
+.dialog-box {
+    -fx-spacing: 10;
+    -fx-padding: 8 10 8 10;
+}
+
+.bubble {
+    -fx-background-radius: 12;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 13px;
+}
+
+.user .bubble {
+    -fx-background-color: #d7ebff;
+}
+
+.bot .bubble {
+    -fx-background-color: #ffffff;     /* solid */
+    -fx-text-fill: #111111;
+    -fx-border-color: #c9c9c9;         /* stronger border */
+    -fx-border-width: 1.2;
+}
+
+/* Pink error bubble (requested) */
+.error .bubble {
+    -fx-background-color: #ffd6eb;
+    -fx-text-fill: #7a0f3f;
+    -fx-border-color: #ff9ecf;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+/* Make the main scroll pane blend with background */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
