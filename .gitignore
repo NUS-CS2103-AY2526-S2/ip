@@ -13,5 +13,14 @@ src/main/resources/docs/
 *.iml
 bin/
 
+#Vs code settings
+.vscode/
+
+#Text file to ignore
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+bobby.txt
+
+#Jar file to ignore
+build/
+*.jar
