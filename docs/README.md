@@ -1,30 +1,49 @@
-# Duke User Guide
+# Roberto User Guide
 
-// Update the title above to match the actual product name
+![Ui.png.png](Ui.png.png)
 
-// Product screenshot goes here
+Manage your tasks with Roberto!
 
-// Product intro goes here
+## Adding Tasks
 
-## Adding deadlines
+Allows Roberto to insert tasks into a list
 
-// Describe the action and its outcome.
+Commands:
+- `todo <name>`
+- `deadline <name> /by <date: yyyy/mm//dd>`
+- `event <name> /from <date: yyyy/mm//dd> /to <date: yyyy/mm//dd>`
 
-// Give examples of usage
 
-Example: `keyword (optional arguments)`
-
-// A description of the expected outcome goes here
+Example: `deadline finish homework /by 2026-02-20`
 
 ```
-expected output
+Noted. I've added this task:
+[D][ ] finish homework (by: Feb 20 2026)
+Now you have 1 tasks in the list
 ```
 
-## Feature ABC
+## Display list
+Shows entire tasks within the list by order of insertion
 
-// Feature details
+Command: `list`
 
+## Deleting tasks
+Delete tasks by index from the list
 
-## Feature XYZ
+Command: `delete <index>`
 
-// Feature details
+## Updating tasks
+Mark/unmark tasks by index to update the status of your tasks
+
+Command: `mark <index>` `unmark <index>`
+
+## Undo
+Restore stored tasks to its previous state based on previous command.
+Commands do not save upon exit.
+
+Command: `undo`
+
+## Exit
+Exit the program
+
+Command: `bye`
