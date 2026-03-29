@@ -1,0 +1,5 @@
+T | 1 | Complete CS2103T iP documentation
+E | 1 | Weekly team standup | 2024-12-23 1000 | 2024-12-23 1030 | weekly
+D | 0 | Submit final report | 2024-12-25 2359
+E | 0 | Morning workout | 2024-12-20 0700 | 2024-12-20 0800 | daily
+T | 0 | Review pull requests
