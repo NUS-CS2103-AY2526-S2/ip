@@ -14,4 +14,12 @@ src/main/resources/docs/
 bin/
 
 /text-ui-test/ACTUAL.TXT
+/text-ui-test/EXPECTED.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Local runtime data and test scripts
+data/mrducky.txt
+/text-ui-test/runtest.bat
+/text-ui-test/runtest.sh
+
+
