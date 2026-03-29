@@ -1,0 +1,3 @@
+T | 0 | school | lecture
+D | 0 | NO TAG | tutorial | Feb 16 2026, 16:00
+D | 0 | NO TAG | lecture | Oct 16 2026, 16:00
