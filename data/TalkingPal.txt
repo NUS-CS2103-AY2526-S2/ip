@@ -1,0 +1,5 @@
+1. [E][ ] Charity Drive (from: Jun 06 2026 to: Jul 07 2026)
+2. [T][ ] Clear Trash
+3. [D][ ] Finish CS Project (by: Dec 31 2026)
+4. [T][X] Feed Yier
+5. [T][ ] Gym
