@@ -1,0 +1,72 @@
+/* ===== CAFE COLOR PALETTE ===== */
+.root {
+    -fx-cafe-dark: #3E2723;
+    -fx-cafe-medium: #5D4037;
+    -fx-cafe-light: #8D6E63;
+    -fx-cafe-cream: #EFEBE9;
+    -fx-cafe-accent: #D7CCC8;
+    -fx-error-red: #D32F2F;
+    -fx-success-green: #388E3C;
+    -fx-warning-orange: #F57C00;
+}
+
+.dialog-text {
+    -fx-font-size: 16px;
+    -fx-font-family: 'Inter', "Segoe UI", Arial, sans-serif;
+    -fx-fill: #3E2723;
+}
+
+.dialog-text-bold {
+    -fx-font-weight: bold;
+}
+
+TextFlow {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+
+.reply-flow {
+    -fx-background-color: #ebf6ff;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+
+.error-flow {
+    -fx-background-color: #FFEBEE;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+
+.success-flow {
+    -fx-background-color: #E8F5E9;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+
+.warning-flow {
+    -fx-background-color: #FFF3E0;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+
+.dialog-text.error-text {
+    -fx-fill: #C62828;
+}
+
+.dialog-text.success-text {
+    -fx-fill: #2E7D32;
+}
+
+.dialog-text.warning-text {
+    -fx-fill: #E65100;
+}
+
+.reply-flow:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 12, 0, 0, 3);
+}

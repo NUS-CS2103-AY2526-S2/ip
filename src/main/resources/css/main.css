@@ -1,0 +1,77 @@
+.root {
+    -fx-cafe-dark: #3E2723;
+    -fx-cafe-medium: #5D4037;
+    -fx-cafe-light: #8D6E63;
+    -fx-cafe-cream: #EFEBE9;
+    -fx-cafe-accent: #D7CCC8;
+    -fx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.root {
+    -fx-background-color: #EFEBE9;
+}
+
+#scrollPane {
+    -fx-background-color: transparent;
+    -fx-background: #EFEBE9;
+}
+
+#scrollPane .viewport {
+    -fx-background-color: #EFEBE9;
+}
+
+#scrollPane .scroll-bar:vertical {
+    -fx-background-color: #D7CCC8;
+    -fx-pref-width: 10px;
+}
+
+#scrollPane .scroll-bar:vertical .thumb {
+    -fx-background-color: #5D4037;
+    -fx-background-radius: 5px;
+}
+
+#scrollPane .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+#dialogContainer {
+    -fx-background-color: #EFEBE9;
+    -fx-padding: 10px;
+    -fx-spacing: 12px;
+}
+
+#userInput {
+    -fx-background-color: white;
+    -fx-text-fill: #3E2723;
+    -fx-font-size: 16px;
+    -fx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 0;
+    -fx-prompt-text-fill: #8D6E63;
+}
+
+#userInput:focused {
+    -fx-background-color: #FAFAFA;
+}
+
+#sendButton {
+    -fx-background-color: #5D4037;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    -fx-background-radius: 0;
+    -fx-border-width: 2px 2px 2px 0;
+    -fx-border-color: #5D4037;
+    -fx-cursor: hand;
+}
+
+#sendButton:hover {
+    -fx-background-color: #4E342E;
+    -fx-border-color: #4E342E;
+}
+
+#sendButton:pressed {
+    -fx-background-color: #3E2723;
+    -fx-border-color: #3E2723;
+}
