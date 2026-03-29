@@ -1,0 +1,55 @@
+.root {
+    main-color: rgb(20, 10, 30);       /* Create a looked-up color called "main-color" within root. */
+    -fx-background-color: main-color;
+    -fx-background-image: url("../images/fnaf-background.jpg"); /* Set image */
+    -fx-background-size: stretch;
+}
+
+.text-field {
+    -fx-background-color: #1a1a1a;
+    -fx-text-fill: #bc8f8f;
+    -fx-prompt-text-fill: #4b0082;
+    -fx-border-color: #4b0082;
+    -fx-border-width: 0 0 2 0;
+    -fx-font: 20px "Courier New";
+}
+
+.button {
+    -fx-background-color: #4b0082;
+    -fx-text-fill: white;
+    -fx-font: italic bold 16px "Arial";
+    -fx-border-color: #800080;
+}
+
+.button:hover {
+    -fx-background-color: #800080;
+    -fx-effect: dropshadow(three-pass-box, #ff00ff, 10, 0, 0, 0);
+}
+
+.button:pressed {
+    -fx-background-color:orange;
+    -fx-font-size: 20px;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px;  /* Change width of scroll bar. */
+    -fx-background-color: main-color;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #4b0082;
+    -fx-background-radius: 0;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+

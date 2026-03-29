@@ -1,0 +1,31 @@
+list
+mark 2
+unmark 10
+hello father
+todo
+todo free baby /from sister location
+todo free baby /by tomorrow
+todo free baby
+deadline
+deadline /by
+deadline fazbear frights /from today /to tomorrow
+deadline fazbear frights /by Fifth night
+event
+event pizzeria simulator /from /to
+event pizzeria simulator /from Night 1 /to
+event pizzeria simulator /to Night 1 /from The Party
+event pizzeria simulator /from Night 1 /to The Party
+list plans
+list
+mark sdfnouishfiasuefh
+mark 1
+mark 1987
+unmark 1993
+unmark 1
+delete
+delete ennard
+delete 2000
+delete 2
+delete 2
+delete 1
+bye
