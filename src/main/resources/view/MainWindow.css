@@ -1,0 +1,47 @@
+/* 1. THE DREAMY BACKGROUND */
+.root {
+    -fx-background-color: #ffe4e8; /* Deeper Milky Pink so white bubbles pop */
+}
+
+/* 2. GENERAL LABEL STYLING */
+.label {
+    -fx-padding: 12;
+    -fx-wrap-text: true;
+    -fx-max-width: 500;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+/* 3. ASYMMETRY: USER (Modern, Blue, Small) */
+.user-label {
+    -fx-background-color: #81d4fa;
+    -fx-text-fill: #01579b;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-background-radius: 20 20 0 20;
+}
+
+/* 4. ASYMMETRY: ALIOTH (Elegant, White, Large) */
+.alioth-label {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #5d4037;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 14px;
+    -fx-background-radius: 20 20 20 0;
+    -fx-border-color: #fce4ec;
+    -fx-border-width: 1;
+}
+
+/* 5. ERROR HIGHLIGHTING (Catchy & Different) */
+.error-label {
+    -fx-background-color: #ffebee;
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+    -fx-border-color: #ef9a9a;
+    -fx-border-style: dashed;
+    -fx-border-width: 2;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
