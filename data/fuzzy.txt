@@ -1,0 +1,8 @@
+T | 0 | Finish CS2103 assignment
+D | 1 | Submit report | 2026-03-01
+E | 0 | watch movie | 1400-1600
+D | 0 | buy (chocolate | vanilla) cake | 2005-01-16
+T | 0 | eat food
+T | 0 | dance
+T | 0 | eat
+T | 0 | kiss
