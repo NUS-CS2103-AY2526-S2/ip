@@ -1,26 +1,161 @@
-# Duke project template
+# sealriously
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+sealriously is a simple task manager chatbot that helps you manage todos, deadlines, and events efficiently.
 
-## Setting up in Intellij
+![sealriously UI](docs/Ui.png)
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+---
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+## Getting Started
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+1. Launch the application.
+2. Type a command in the input box.
+3. Press Enter to execute the command.
+
+---
+
+## Commands
+
+### list
+
+Displays all current tasks.
+
+```
+list
+```
+
+---
+
+### todo
+
+Adds a todo task.
+
+```
+todo DESCRIPTION
+```
+
+Example:
+
+```
+todo read book
+```
+
+---
+
+### deadline
+
+Adds a deadline task with a due date and time.
+
+```
+deadline DESCRIPTION DUE: yyyy-MM-dd HHmm
+```
+
+Example:
+
+```
+deadline return book DUE: 2026-02-20 1800
+```
+
+---
+
+### event
+
+Adds an event task with a start and end date-time.
+
+```
+event DESCRIPTION START: yyyy-MM-dd HHmm DUE: yyyy-MM-dd HHmm
+```
+
+Example:
+
+```
+event meeting START: 2026-02-20 1400 DUE: 2026-02-20 1600
+```
+
+---
+
+### mark
+
+Marks a task as completed.
+
+```
+mark INDEX
+```
+
+Example:
+
+```
+mark 2
+```
+
+Note: Task index starts from 1.
+
+---
+
+### delete
+
+Deletes a task.
+
+```
+delete INDEX
+```
+
+Example:
+
+```
+delete 3
+```
+
+Note: Task index starts from 1.
+
+---
+
+### find
+
+Finds tasks containing a keyword.
+
+```
+find KEYWORD
+```
+
+Example:
+
+```
+find book
+```
+
+---
+
+### tag
+
+Adds a tag to a task.
+
+```
+tag INDEX #tag
+```
+
+Example:
+
+```
+tag 1 #important
+```
+
+Note: You can add multiple tags by running the `tag` command multiple times.
+
+---
+
+### bye
+
+Exits the application.
+
+```
+bye
+```
+
+---
+
+## Notes
+
+- Date-time format must follow: `yyyy-MM-dd HHmm`
+- Index numbering starts from 1.
+- Commands are case-sensitive for keywords such as `DUE:` and `START:`.

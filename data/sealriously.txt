@@ -1,0 +1,4 @@
+E | [ ] | burn book | 2026-01-01 0000 | 2026-02-01 2359
+D | [X] | death note | 2026-01-01 0000
+T | [ ] | throw book | #dirty
+T | [ ] | write book
