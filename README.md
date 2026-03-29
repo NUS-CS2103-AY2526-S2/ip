@@ -1,26 +1,212 @@
-# Duke project template
+# Chad User Guide
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+Chad is a chatbot that helps you manage **tasks** and **notes** in one place.
 
-## Setting up in Intellij
+---
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Quick Start
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+1. Launch the app.
+2. Type a command into the input box at the bottom.
+3. Press **Enter** or click **Send**.
+4. Chad replies in the chat window.
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+Tip: Type `help` anytime to see the command list.
+
+---
+
+## Command Format
+
+- Words in `UPPER_CASE` are placeholders you replace.
+- Commands are **case-insensitive** (e.g., `LiSt` works).
+- Indexes are **1-based** (first item is `1`).
+
+Example:
+
+- `mark 2` marks the **2nd** task in the list.
+
+---
+
+## Task Features
+
+### List tasks
+
+Shows all tasks.
+
+**Command:** `list`
+
+---
+
+### Add a todo
+
+Adds a todo task.
+
+**Command:** `todo DESCRIPTION`
+
+**Example:**  
+`todo read chapter 5`
+
+---
+
+### Add a deadline
+
+Adds a deadline task with a due date.
+
+**Command:** `deadline DESCRIPTION /by YYYY-MM-DD`
+
+**Example:**  
+`deadline submit report /by 2026-02-20`
+
+---
+
+### Add an event
+
+Adds an event with a start and end date.
+
+**Command:** `event DESCRIPTION /from YYYY-MM-DD /to YYYY-MM-DD`
+
+**Example:**  
+`event hackathon /from 2026-03-01 /to 2026-03-02`
+
+---
+
+### Mark a task as done
+
+**Command:** `mark INDEX`
+
+**Example:**  
+`mark 1`
+
+---
+
+### Unmark a task
+
+**Command:** `unmark INDEX`
+
+**Example:**  
+`unmark 1`
+
+---
+
+### Delete a task
+
+Deletes a task by its index.
+
+**Command:** `delete INDEX`
+
+**Example:**  
+`delete 3`
+
+---
+
+### Find tasks
+
+Finds tasks containing a keyword in the description.
+
+**Command:** `find KEYWORD`
+
+**Example:**  
+`find report`
+
+---
+
+## Note Features
+
+### Add a note
+
+Adds a note with the given text.
+
+**Command:** `note add TEXT`
+
+**Example:**  
+`note add remind prof about resubmission email`
+
+---
+
+### List notes
+
+Lists all notes.
+
+**Command:** `note list`
+
+---
+
+### Delete a note
+
+Deletes a note by index.
+
+**Command:** `note delete INDEX`
+
+**Example:**  
+`note delete 1`
+
+---
+
+### Find notes
+
+Finds notes containing a keyword.
+
+**Command:** `note find KEYWORD`
+
+**Example:**  
+`note find prof`
+
+---
+
+## Help
+
+Shows all available commands.
+
+**Command:** `help`
+
+---
+
+## Exit
+
+Closes the application window.
+
+**Command:** `bye`
+
+---
+
+## FAQ / Troubleshooting
+
+### “Nothing happens when I type”
+
+Make sure you press **Enter** or click **Send**.
+
+### “I got an index error”
+
+- Indexes start from **1**.
+- Use `list` (or `note list`) to check the valid indexes.
+
+### “My date format is rejected”
+
+Use `YYYY-MM-DD` (e.g., `2026-02-18`).
+
+---
+
+## Command Summary
+
+Tasks:
+
+- `list`
+- `todo DESCRIPTION`
+- `deadline DESCRIPTION /by YYYY-MM-DD`
+- `event DESCRIPTION /from YYYY-MM-DD /to YYYY-MM-DD`
+- `mark INDEX`
+- `unmark INDEX`
+- `delete INDEX`
+- `find KEYWORD`
+
+Notes:
+
+- `note add TEXT`
+- `note list`
+- `note delete INDEX`
+- `note find KEYWORD`
+
+General:
+
+- `help`
+- `bye`
