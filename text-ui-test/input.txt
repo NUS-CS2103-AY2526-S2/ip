@@ -1,0 +1,16 @@
+list
+todo buy flour
+deadline knead dough /by 2pm
+event bake bread /from 3pm /to 5pm
+list
+mark 1
+mark 3
+unmark 1
+todo
+deadline make croissant
+event eat bread
+blah
+mark 100
+mark
+delete 3
+bye
