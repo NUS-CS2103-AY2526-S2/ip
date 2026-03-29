@@ -1,0 +1,4 @@
+T | 1 | CS2103 Tutorial
+D | 0 | Submit proposal | 2026-03-22
+D | 0 | Submit proposal | 2026-02-23
+E | 0 | Final exam | 2026-04-22 | 2026-04-23
