@@ -1,0 +1,7 @@
+T | 1 | read book
+D | 0 | return book | 06/06/2012 0800
+E | 0 | project meeting | 06/12/2012 0800 | 06/12/2012 1800
+T | 0 |  Join sports club
+E | 1 |  dance | 14/02/2026 0800 | 16/02/2026 0800
+D | 0 | hop | 15/02/2026 0900
+D | 0 | Complete cs2103! | 20/02/2026 2359
