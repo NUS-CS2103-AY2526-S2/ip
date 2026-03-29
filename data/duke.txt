@@ -1,0 +1,24 @@
+T | 1 | read book
+T | 0 | borrow book
+T | 0 | read book
+T | 0 | borrow book
+T | 0 | hi
+T | 0 | oi
+T | 0 | remove
+T | 0 | remove task
+T | 0 | tasklist
+T | 0 | showtasks
+T | 0 | a
+T | 0 | hi
+T | 0 | wheres my 6 7
+T | 0 | oifje
+T | 0 | ofijeoifjaef
+T | 0 | aejfoiaesjfoiaesjfioeasjfoiesajfioesajfaeioswfj
+T | 0 | tasks
+T | 0 | tasks
+T | 0 | tasks
+T | 0 | hi
+T | 0 | hey
+T | 0 | new task
+T | 0 | test
+D | 0 | dothistest | 2000-10-10 2000
