@@ -1,7 +1,44 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+_________________________________________
+Hello! I'm duke.Suu
+What can I do  for you?
+_________________________________________
+_________________________________________
+Got it. I've added this task:
+  [T][ ] read book
+Now you have 1 tasks in the list.
+_________________________________________
+_________________________________________
+Got it. I've added this task:
+  [T][ ] return book
+Now you have 2 tasks in the list.
+_________________________________________
+_________________________________________
+Got it. I've added this task:
+  [D][ ] homework (by: tonight)
+Now you have 3 tasks in the list.
+_________________________________________
+_________________________________________
+Here are the tasks in your list:
+1. [T][ ] read book
+2. [T][ ] return book
+3. [D][ ] homework (by: tonight)
+_________________________________________
+_________________________________________
+Noted. I've removed this task:
+  [T][ ] return book
+Now you have 2 tasks in the list.
+_________________________________________
+_________________________________________
+Here are the tasks in your list:
+1. [T][ ] read book
+2. [D][ ] homework (by: tonight)
+_________________________________________
+_________________________________________
+Oops! That task number does not exist.
+_________________________________________
+_________________________________________
+Oops! duke.Task number must be a number. Example: delete 2
+_________________________________________
+_________________________________________
+Bye. Hope to see you again soon!
+_________________________________________
