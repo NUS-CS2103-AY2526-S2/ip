@@ -1,0 +1,13 @@
+todo read book
+mark 1
+deadline return book /by 2019-06-06
+event project meeting /from 2019-08-06 1400 /to 1600
+todo join sports club
+mark 4
+todo borrow book
+list
+delete 1
+delete 2
+find book
+bye
+
