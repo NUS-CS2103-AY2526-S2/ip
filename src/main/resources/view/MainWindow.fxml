@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="MainWindow"
+            styleClass="app-root"
+            prefHeight="600.0" prefWidth="420.0">
+    <children>
+        <VBox AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+              styleClass="app-shell">
+
+            <!-- Top bar -->
+            <HBox styleClass="topbar" alignment="CENTER_LEFT">
+                <Label text="Sigma" styleClass="topbar-title"/>
+            </HBox>
+
+            <!-- Chat area -->
+            <ScrollPane fx:id="scrollPane"
+                        fitToWidth="true"
+                        hbarPolicy="NEVER"
+                        vbarPolicy="AS_NEEDED"
+                        styleClass="chat-scroll">
+                <VBox.vgrow>
+                    <Priority fx:constant="ALWAYS"/>
+                </VBox.vgrow>
+                <content>
+                    <VBox fx:id="dialogContainer"
+                          styleClass="chat-container"
+                          fillWidth="true" />
+                </content>
+            </ScrollPane>
+
+            <!-- Input bar -->
+            <HBox styleClass="inputbar" alignment="CENTER_LEFT" spacing="10">
+                <TextField fx:id="userInput"
+                           promptText="Type a message…"
+                           onAction="#handleUserInput"
+                           styleClass="chat-input">
+                    <HBox.hgrow>
+                        <Priority fx:constant="ALWAYS"/>
+                    </HBox.hgrow>
+                </TextField>
+
+                <Button fx:id="sendButton"
+                        mnemonicParsing="false"
+                        onAction="#handleUserInput"
+                        text="Send"
+                        styleClass="send-button" />
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>
