@@ -1,0 +1,84 @@
+/* Author note:
+ * AI assistance was used to propose an initial visual system (bubble spacing, colors, and typography),
+ * then refined values manually to match my app's tone and readability goals.
+ * AI also helped to tune layout rules for window-resize behavior
+ * and keep compact avatars readable without wasting space.
+ */
+
+/* Base chat bubble container spacing. */
+.dialog-box {
+    -fx-padding: 4 8 4 8;
+}
+
+/* Shared message text style for both user and bot bubbles. */
+.dialog-text {
+    -fx-background-radius: 11;
+    -fx-border-radius: 11;
+    -fx-padding: 7 10 7 10;
+    -fx-font-family: "Gill Sans MT", "Trebuchet MS", sans-serif;
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #12222f;
+}
+
+/* User message bubble styling. */
+.user-text {
+    -fx-background-color: #d6f2f7;
+    -fx-border-color: #7fb7c3;
+}
+
+/* Normal bot message bubble styling. */
+.barry-text {
+    -fx-background-color: #eef3f7;
+    -fx-border-color: #c8d3dc;
+}
+
+/* Error bubble styling:
+ * AI helped me land on a higher-contrast red palette so command errors are immediately noticeable.
+ */
+.barry-error-text {
+    -fx-background-color: #ffe7e5;
+    -fx-border-color: #d85f54;
+    -fx-text-fill: #7c211b;
+    -fx-font-weight: 700;
+}
+
+/* Resize behavior:
+ * These selectors keep the chat area and message column visually stable as window
+ * dimensions change.
+ */
+#scrollPane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+#scrollPane > .viewport {
+    -fx-background-color: linear-gradient(to bottom, #e8f2f8, #f5fafc);
+}
+
+#dialogContainer {
+    -fx-padding: 8 4 8 4;
+}
+
+/* Input-row polish for responsive layout. */
+#userInput {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-color: #a8becd;
+    -fx-background-color: #fbfdff;
+    -fx-font-family: "Gill Sans MT", "Trebuchet MS", sans-serif;
+    -fx-font-size: 12.5px;
+    -fx-padding: 0 10 0 10;
+}
+
+#sendButton {
+    -fx-background-color: linear-gradient(to bottom, #1f7aa8, #1b698f);
+    -fx-text-fill: white;
+    -fx-background-radius: 9;
+    -fx-font-family: "Gill Sans MT", "Trebuchet MS", sans-serif;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+}
+
+#sendButton:hover {
+    -fx-background-color: linear-gradient(to bottom, #236f97, #1a5e80);
+}
