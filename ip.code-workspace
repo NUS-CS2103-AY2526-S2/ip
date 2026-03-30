@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.project.sourcePaths": [
+			"src/main",
+			"src/test/java"
+		],
+		"java.project.referencedLibraries": []
+	}
+}

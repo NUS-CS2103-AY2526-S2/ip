@@ -1,0 +1,24 @@
+{
+  "java.jdt.ls.java.home": "",
+  "java.project.sourcePaths": [
+    "src/main/java"
+  ],
+  "java.project.referencedLibraries": [],
+  "cSpell.words": [
+    "azul",
+    "dialogbox",
+    "Flaticon",
+    "Freepik",
+    "gradlew",
+    "javac",
+    "javafx",
+    "johnrengelman",
+    "openjfx",
+    "seedu",
+    "semt",
+    "Unmarking",
+    "updation",
+    "updations",
+    "vectorart"
+  ]
+}
