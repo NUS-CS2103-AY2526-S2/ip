@@ -1,0 +1,67 @@
+/* Base style for both User and Sandrone */
+.label {
+    -fx-padding: 10;
+    -fx-border-width: 2;
+    -fx-background-insets: 0; /* Removing the 7px gap for consistency */
+    -fx-border-insets: 0;
+    -fx-font-size: 12;
+}
+
+/* todo, deadline, event */
+.label.add {
+    -fx-background-color: #1B5E20;
+    -fx-text-fill: #E8F5E9;
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+.label.error {
+    -fx-background-color: #7B1113; /* Crimson/Dark Red */
+    -fx-text-fill: white;
+    -fx-border-color: #FF0000;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+/* recur, drecur, sync */
+.label.recur {
+    -fx-background-color: #37474F;
+    -fx-text-fill: #CFD8DC;
+    -fx-border-color: #90A4AE;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+/* Sandrone's specific look (Left side) */
+.reply-label {
+    -fx-background-color: #FDF5E6; /* Antique Lace */
+    -fx-text-fill: #1A1A1D;
+    -fx-border-color: #7B1113; /* Marionette Crimson */
+    -fx-background-radius: 15 15 15 0; /* Square bottom-left */
+    -fx-border-radius: 15 15 15 0;
+}
+
+
+/* User's specific look (Right side) */
+.user-label {
+    -fx-background-color: #5D4037; /* Dark Bronze/Brown */
+    -fx-text-fill: #E0E0E0; /* Light grey text for readability */
+    -fx-background-radius: 15 15 0 15; /* Square bottom-right */
+    -fx-border-radius: 15 15 0 15;
+}
+
+#displayPicture {
+    /* Top, Right, Bottom, Left */
+    -fx-margin: 0 7 0 7;
+
+    /* Shadow effect you already have */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.5, 5, 5);
+
+    /* Change size of image. */
+    -fx-scale-x: 0.7;
+    -fx-scale-y: 0.7;
+
+    /* Rotate image clockwise by degrees. */
+    -fx-rotate: 0;
+}
