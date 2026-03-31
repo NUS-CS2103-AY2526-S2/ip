@@ -1,0 +1,52 @@
+.root {
+    main-color: #1e1e1e;       /* Create a looked-up color called "main-color" within root. */
+    -fx-background-color: main-color;
+}
+
+.text-field {
+    -fx-background-color: #2c2c2e;
+    -fx-text-fill: #f2f2f7;
+    -fx-prompt-text-fill: #8e8e93;
+    -fx-font: 18px "San Francisco", "Arial";
+    -fx-background-radius: 6px;
+    -fx-border-color: #3a3a3c;
+    -fx-border-radius: 6px;
+}
+
+.button {
+    -fx-background-color: #3a3a3c;
+    -fx-text-fill: #ffffff;
+    -fx-font: bold 15px "San Francisco", "Arial";
+    -fx-background-radius: 8px;
+}
+
+.button:hover {
+    -fx-background-color: #48484a;
+}
+
+.button:pressed {
+    -fx-background-color: #636366;
+}
+
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-font-size: 10px;  /* Change width of scroll bar. */
+    -fx-background-color: main-color;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #636366;
+    -fx-background-radius: 1em;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+
