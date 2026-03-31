@@ -1,0 +1,67 @@
+/* Use Copilot to generate a chat bot GUI */
+.root {
+    -fx-background-image: url("images/background.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-background-insets: 0;
+    -fx-padding: 10 14 10 14;
+    -fx-font: 16px "Arial";
+    -fx-border-color: rgba(0,0,0,0.08);
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 6, 0.5, 0, 2);
+    -fx-prompt-text-fill: derive(-fx-text-inner-color, -40%);
+}
+
+/* primary action button (send) */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #0096ff, #0077e6);
+    -fx-text-fill: white;
+    -fx-font: italic bold 14px "Arial";
+    -fx-padding: 8 12 8 12;
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.16), 6, 0.5, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #33a8ff, #0088ff);
+    -fx-font-size: 15px;
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #0070cc, #005fb2);
+    -fx-font-size: 14px;
+}
+
+/* Scroll pane + bar styling keeps light backdrop but slimmer, modern scrollbar */
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-pref-width: 10px;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #b2b2b2;
+    -fx-background-radius: 6;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+/* Hides the increment and decrement buttons. */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}

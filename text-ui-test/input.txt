@@ -1,0 +1,42 @@
+list
+todo borrow book
+todo read book
+list
+deadline return book /by Sunday
+list
+deadline return book / by 2030-01-01 00:00:00
+list
+deadline return book /by 2030-01-01 00:00:00
+list
+event project meeting /from Mon 2pm /to 4pm
+event project meeting / from 2030-01-01 12:00:00/ to 2030-01-01 15:00:00
+list
+event project meeting /from 2030-01-01 12:00:00 /to 2030-01-01 15:00:00
+list
+mark 1
+mark 2
+list
+find book
+list
+mark 4
+list
+unmark 2
+list
+mark 2
+list
+unmark 4
+unmark 2
+list
+balabala
+todo
+todo learn C
+deadline submit project
+deadline submit project /by
+list
+event project meeting /from /to
+list
+delete 1
+list
+delete 4
+list
+bye
