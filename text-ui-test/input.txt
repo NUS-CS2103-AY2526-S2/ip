@@ -1,0 +1,12 @@
+deadline return book /by 2019-12-02 18:00
+event project meeting /from 2019-12-02 14:00 /to 2019-12-02 16:00
+todo jump
+mark 2
+list
+mark 3
+todo eat
+todo jumping jacks
+list
+find jump
+list
+bye
