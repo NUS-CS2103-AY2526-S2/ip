@@ -1,0 +1,30 @@
+todo borrow book
+deadline return book /by Sunday
+find book
+find
+event project meeting /from Mon 2pm /to 4pm
+mark 2
+list
+unmark 2
+list
+mark me
+unmark me
+mark 9
+unmark 9
+todo
+delete 1
+delete 9
+delete me
+list
+event now /from 2015-10-11 /to now
+event now /from now /to 2015-10-11
+deadline time /by 2019-10-15
+list
+deadline /by
+event /from /to
+event /to /from
+deadline /by now
+deadline now /by
+blah
+list
+bye
