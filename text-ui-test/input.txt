@@ -1,0 +1,9 @@
+todo read book
+deadline return book /by 2024-12-12
+event project meeting /from 2023-12-12 /to 2025-05-17
+deadline illegal activities /by 34432523452345
+list
+mark 1
+unmark 1
+delete 1
+bye
