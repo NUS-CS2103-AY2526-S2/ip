@@ -1,0 +1,5 @@
+T | 1 | Read CS2103T textbook chapter 5
+D | 0 | Submit assignment | 2026-02-15T23:59
+T | 0 | Buy groceries
+E | 1 | Team meeting | 2026-02-12T14:00 | 2026-02-12T16:00
+T | 0 | Read a book
