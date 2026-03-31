@@ -1,0 +1,322 @@
+2026-02-26T04:14:51.532060Z|DATE|Today
+2026-02-26T04:14:58.578862Z|ME|lis
+2026-02-26T04:14:59.003380Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-02-26T04:15:01.034045Z|ME|list
+2026-02-26T04:15:01.474921Z|BIT|Here are the tasks in your list:\n1.[T][ ] make noodle\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help
+2026-02-26T04:15:03.595966Z|ME|list
+2026-02-26T04:15:04.020310Z|BIT|Here are the tasks in your list:\n1.[T][ ] make noodle\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help
+2026-02-26T04:15:05.618187Z|ME|list
+2026-02-26T04:15:06.045515Z|BIT|Here are the tasks in your list:\n1.[T][ ] make noodle\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help
+2026-02-26T04:17:21.198900Z|ME|help
+2026-02-26T04:17:21.628343Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-02-26T04:17:32.359327Z|ME|byw
+2026-02-26T04:17:32.782593Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-02-26T04:17:34.218268Z|ME|bye
+2026-02-26T04:17:34.649621Z|BIT|Bye. Hope to see you again soon!
+2026-02-26T04:17:34.651625Z|SESSION_END|BYE
+2026-02-26T04:17:53.922379Z|ME|find read
+2026-02-26T04:17:54.356257Z|BIT|Here are the matching tasks in your list:\n1.[D][ ] read book (by: Dec 02 2029)\n2.[D][ ] eat bread (by: Dec 30 2029)
+2026-02-26T04:17:57.507289Z|ME|find shower
+2026-02-26T04:17:57.931838Z|BIT|Here are the matching tasks in your list:\nNo matching tasks found.
+2026-02-26T04:18:26.365748Z|ME|byw
+2026-02-26T04:18:26.790687Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-02-26T04:18:29.154247Z|ME|bye
+2026-02-26T04:18:29.582344Z|BIT|Bye. Hope to see you again soon!
+2026-02-26T04:18:29.583421Z|SESSION_END|BYE
+2026-02-26T04:23:33.922373Z|ME|list
+2026-02-26T04:23:34.367472Z|BIT|Here are the tasks in your list:\n1.[T][ ] make noodle\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help
+2026-02-26T04:42:50.173530Z|ME|bye
+2026-02-26T04:42:50.609707Z|BIT|Bye. Hope to see you again soon!
+2026-02-26T04:42:50.610544Z|SESSION_END|BYE
+2026-02-26T13:54:17.765673Z|ME|list
+2026-02-26T13:54:18.211336Z|BIT|Here are the tasks in your list:\n1.[T][ ] make noodle\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help
+2026-02-26T14:08:58.047945Z|ME|todo read bookupdate 1 read book chapter 2list
+2026-02-26T14:08:58.480666Z|BIT|Got it. I've added this task:\n  [T][ ] read bookupdate 1 read book chapter 2list\nNow you have 10 tasks in the list.
+2026-02-26T14:09:17.089153Z|ME|update 1 read book chapter 2
+2026-02-26T14:09:17.517013Z|BIT|Nice! I've updated this task:\n  [T][ ] read book chapter 2
+2026-02-26T14:09:20.190843Z|ME|list
+2026-02-26T14:09:20.631060Z|BIT|Here are the tasks in your list:\n1.[T][ ] read book chapter 2\n2.[T][ ] hello\n3.[T][ ] return 2 book\n4.[D][ ] read book (by: Dec 02 2029)\n5.[D][ ] eat lunch (by: Oct 19 2023)\n6.[D][ ] return book (by: Dec 19 2023)\n7.[D][ ] eat bread (by: Dec 30 2029)\n8.[T][ ] help me\n9.[T][ ] help\n10.[T][ ] read bookupdate 1 read book chapter 2list
+2026-02-26T14:09:27.347298Z|ME|delete 10
+2026-02-26T14:09:27.771138Z|BIT|Noted. I've removed this task:\n  [T][ ] read bookupdate 1 read book chapter 2list\nNow you have 9 tasks in the list.
+2026-02-26T14:20:46.116845Z|ME|list
+2026-02-26T14:20:46.548858Z|BIT|Here are the tasks in your list:\n1. [T][ ] read book chapter 2\n2. [T][ ] hello\n3. [T][ ] return 2 book\n4. [D][ ] read book (by: Dec 02 2029)\n5. [D][ ] eat lunch (by: Oct 19 2023)\n6. [D][ ] return book (by: Dec 19 2023)\n7. [D][ ] eat bread (by: Dec 30 2029)\n8. [T][ ] help me\n9. [T][ ] help
+2026-02-26T14:26:01.482248Z|ME|list
+2026-02-26T14:26:01.913372Z|BIT|Here are the tasks in your list:\n1. [T][ ] read book chapter 2\n2. [T][ ] hello\n3. [T][ ] return 2 book\n4. [D][ ] read book (by: Dec 02 2029)\n5. [D][ ] eat lunch (by: Oct 19 2023)\n6. [D][ ] return book (by: Dec 19 2023)\n7. [D][ ] eat bread (by: Dec 30 2029)\n8. [T][ ] help me\n9. [T][ ] help
+2026-02-26T14:27:43.418838Z|ME|list
+2026-02-26T14:27:43.860912Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help
+2026-02-26T14:58:39.131449Z|ME|list
+2026-02-26T14:58:39.567643Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help
+2026-02-26T14:59:35.444976Z|ME|deadline submit report /by 2026-03-01 2359
+2026-02-26T14:59:35.873916Z|BIT|Got it! I've added this task:\n  [D][ ] submit report (by: Mar 01 2026, 11:59PM)\nNow you have 10 tasks in the list.
+2026-02-26T15:18:54.982001Z|ME|bye
+2026-02-26T15:18:55.412543Z|BIT|Bye. Hope to see you again soon!
+2026-02-26T15:18:55.413282Z|SESSION_END|BYE
+2026-02-27T12:27:45.448897Z|DATE|Today
+2026-03-01T04:52:47.265505Z|DATE|Today
+2026-03-01T04:53:09.949705Z|ME|bye
+2026-03-01T04:53:10.373290Z|BIT|Bye. Hope to see you again soon!
+2026-03-01T04:53:10.374063Z|SESSION_END|BYE
+2026-03-01T05:10:53.396734Z|ME|list
+2026-03-01T05:10:53.835022Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-01T05:10:54.970181Z|ME|lis
+2026-03-01T05:10:55.399292Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-01T05:10:57.387665Z|ME|bye
+2026-03-01T05:10:57.816830Z|BIT|Bye. Hope to see you again soon!
+2026-03-01T05:10:57.817621Z|SESSION_END|BYE
+2026-03-02T04:36:19.634276Z|DATE|Today
+2026-03-02T04:38:39.685673Z|ME|event test event /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T04:38:40.111111Z|BIT|Got it! I've added this task:\n  [E][ ] test event (from: Mar 10 2026, 6:00PM to: Mar 10 2026, 5:00PM)\nNow you have 11 tasks in the list.
+2026-03-02T04:38:46.698033Z|ME|list
+2026-03-02T04:38:47.127814Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)\n11) [E][ ] test event (from: Mar 10 2026, 6:00PM to: Mar 10 2026, 5:00PM)
+2026-03-02T04:42:45.261270Z|ME|byw
+2026-03-02T04:42:45.690170Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T04:42:47.086677Z|ME|bye
+2026-03-02T04:42:47.516757Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T04:42:47.517521Z|SESSION_END|BYE
+2026-03-02T04:46:02.876106Z|ME|event test /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T04:46:14.412902Z|ME|event test /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T04:53:10.094592Z|ME|event test /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T04:53:10.529598Z|BIT|OOPS! The end time must be AFTER the start time.\nExample: event meeting /from 2026-03-10 1800 /to 2026-03-10 1900
+2026-03-02T06:12:39.881207Z|ME|list
+2026-03-02T06:12:40.308031Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:14:16.319371Z|ME|list
+2026-03-02T06:14:16.745542Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:14:22.249507Z|ME|mark 1
+2026-03-02T06:14:22.678252Z|BIT|Nice! I've marked this task as done:\n  [T][X] read book chapter 2
+2026-03-02T06:14:24.473710Z|ME|list
+2026-03-02T06:14:24.902926Z|BIT|Here are the tasks in your list:\n 1) [T][X] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:14:28.258031Z|ME|unmark 1
+2026-03-02T06:14:28.686324Z|BIT|OK, I've marked this task as not done yet:\n  [T][ ] read book chapter 2
+2026-03-02T06:14:29.835601Z|ME|list
+2026-03-02T06:14:30.261265Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hello\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] help\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:14:36.575084Z|ME|update 2 hi
+2026-03-02T06:14:37.003041Z|BIT|Nice! I've updated this task:\n  [T][ ] hi
+2026-03-02T06:14:43.418896Z|ME|find bo
+2026-03-02T06:14:43.844304Z|BIT|Here are the matching tasks in your list:\n1. [T][ ] read book chapter 2\n2. [T][ ] return 2 book\n3. [D][ ] read book (by: Dec 02 2029)\n4. [D][ ] return book (by: Dec 19 2023)
+2026-03-02T06:14:57.309340Z|ME|update 9 bo
+2026-03-02T06:14:57.736317Z|BIT|Nice! I've updated this task:\n  [T][ ] bo
+2026-03-02T06:15:00.399415Z|ME|find bo
+2026-03-02T06:15:00.822497Z|BIT|Here are the matching tasks in your list:\n1. [T][ ] read book chapter 2\n2. [T][ ] return 2 book\n3. [D][ ] read book (by: Dec 02 2029)\n4. [D][ ] return book (by: Dec 19 2023)\n5. [T][ ] bo
+2026-03-02T06:38:49.634638Z|ME|hello
+2026-03-02T06:38:50.062595Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T06:38:53.617097Z|ME|list
+2026-03-02T06:38:54.046882Z|BIT|Here are the tasks in your list:\n 1) [T][ ] read book chapter 2\n 2) [T][ ] hi\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] bo\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:38:56.809252Z|ME|mark 1
+2026-03-02T06:38:57.238229Z|BIT|Nice! I've marked this task as done:\n  [T][X] read book chapter 2
+2026-03-02T06:38:58.553885Z|ME|list
+2026-03-02T06:38:58.979521Z|BIT|Here are the tasks in your list:\n 1) [T][X] read book chapter 2\n 2) [T][ ] hi\n 3) [T][ ] return 2 book\n 4) [D][ ] read book (by: Dec 02 2029)\n 5) [D][ ] eat lunch (by: Oct 19 2023)\n 6) [D][ ] return book (by: Dec 19 2023)\n 7) [D][ ] eat bread (by: Dec 30 2029)\n 8) [T][ ] help me\n 9) [T][ ] bo\n10) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:39:01.801609Z|ME|unmark 1
+2026-03-02T06:39:02.229675Z|BIT|OK, I've marked this task as not done yet:\n  [T][ ] read book chapter 2
+2026-03-02T06:39:05.067894Z|ME|delete 1
+2026-03-02T06:39:05.496379Z|BIT|Noted. I've removed this task:\n  [T][ ] read book chapter 2\nNow you have 9 tasks in the list.
+2026-03-02T06:39:10.036755Z|ME|delete 2
+2026-03-02T06:39:10.462111Z|BIT|Noted. I've removed this task:\n  [T][ ] return 2 book\nNow you have 8 tasks in the list.
+2026-03-02T06:39:27.590977Z|ME|delete 3
+2026-03-02T06:39:28.017014Z|BIT|Noted. I've removed this task:\n  [D][ ] eat lunch (by: Oct 19 2023)\nNow you have 7 tasks in the list.
+2026-03-02T06:39:31.690994Z|ME|find boo
+2026-03-02T06:39:32.116948Z|BIT|Here are the matching tasks in your list:\n 2) [D][ ] read book (by: Dec 02 2029)\n 3) [D][ ] return book (by: Dec 19 2023)
+2026-03-02T06:39:37.997884Z|ME|delete 2
+2026-03-02T06:39:38.425509Z|BIT|Noted. I've removed this task:\n  [D][ ] read book (by: Dec 02 2029)\nNow you have 6 tasks in the list.
+2026-03-02T06:39:44.222588Z|ME|delete 3
+2026-03-02T06:39:44.650521Z|BIT|Noted. I've removed this task:\n  [D][ ] eat bread (by: Dec 30 2029)\nNow you have 5 tasks in the list.
+2026-03-02T06:39:46.097363Z|ME|delete 4
+2026-03-02T06:39:46.525500Z|BIT|Noted. I've removed this task:\n  [T][ ] bo\nNow you have 4 tasks in the list.
+2026-03-02T06:39:48.047268Z|ME|delete 5
+2026-03-02T06:39:48.475177Z|BIT|Invalid task number.
+2026-03-02T06:39:52.041174Z|ME|delete 6
+2026-03-02T06:39:52.466811Z|BIT|Invalid task number.
+2026-03-02T06:39:56.422653Z|ME|list
+2026-03-02T06:39:56.850325Z|BIT|Here are the tasks in your list:\n 1) [T][ ] hi\n 2) [D][ ] return book (by: Dec 19 2023)\n 3) [T][ ] help me\n 4) [D][ ] submit report (by: Mar 01 2026, 11:59PM)
+2026-03-02T06:39:59.739066Z|ME|delete 1
+2026-03-02T06:40:00.167939Z|BIT|Noted. I've removed this task:\n  [T][ ] hi\nNow you have 3 tasks in the list.
+2026-03-02T06:40:01.806995Z|ME|delete 2
+2026-03-02T06:40:02.235186Z|BIT|Noted. I've removed this task:\n  [T][ ] help me\nNow you have 2 tasks in the list.
+2026-03-02T06:40:03.856920Z|ME|delete 3
+2026-03-02T06:40:04.285378Z|BIT|Invalid task number.
+2026-03-02T06:40:06.715921Z|ME|delete 1
+2026-03-02T06:40:07.144623Z|BIT|Noted. I've removed this task:\n  [D][ ] return book (by: Dec 19 2023)\nNow you have 1 tasks in the list.
+2026-03-02T06:40:09.209425Z|ME|delete2
+2026-03-02T06:40:09.636445Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T06:40:13.319690Z|ME|delete 2
+2026-03-02T06:40:13.745389Z|BIT|Invalid task number.
+2026-03-02T06:40:16.875863Z|ME|delete 1
+2026-03-02T06:40:17.304333Z|BIT|Noted. I've removed this task:\n  [D][ ] submit report (by: Mar 01 2026, 11:59PM)\nNow you have 0 tasks in the list.
+2026-03-02T06:40:42.927302Z|ME|todo hello
+2026-03-02T06:40:43.355794Z|BIT|Got it! I've added this task:\n  [T][ ] hello\nNow you have 1 tasks in the list.
+2026-03-02T06:40:46.569155Z|ME|mark 1
+2026-03-02T06:40:46.997514Z|BIT|Nice! I've marked this task as done:\n  [T][X] hello
+2026-03-02T06:40:50.153148Z|ME|bye
+2026-03-02T06:40:50.580635Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T06:40:50.581065Z|SESSION_END|BYE
+2026-03-02T06:40:58.661842Z|ME|list
+2026-03-02T06:40:59.089627Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello
+2026-03-02T06:41:08.995075Z|ME|todo read book
+2026-03-02T06:41:09.423165Z|BIT|Got it! I've added this task:\n  [T][ ] read book\nNow you have 2 tasks in the list.
+2026-03-02T06:41:14.511106Z|ME|bye
+2026-03-02T06:41:14.939190Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T06:41:14.939835Z|SESSION_END|BYE
+2026-03-02T06:41:22.843516Z|ME|list
+2026-03-02T06:41:23.271641Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] read book
+2026-03-02T07:15:51.355387Z|ME|list
+2026-03-02T07:15:51.782568Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] read book
+2026-03-02T07:15:54.304711Z|ME|mark 1
+2026-03-02T07:15:54.733667Z|BIT|Nice! I've marked this task as done:\n  [T][X] hello
+2026-03-02T07:15:58.038114Z|ME|unmark 1
+2026-03-02T07:15:58.466574Z|BIT|OK, I've marked this task as not done yet:\n  [T][ ] hello
+2026-03-02T07:16:01.089473Z|ME|list
+2026-03-02T07:16:01.516472Z|BIT|Here are the tasks in your list:\n 1) [T][ ] hello\n 2) [T][ ] read book
+2026-03-02T07:16:02.872635Z|ME|bye
+2026-03-02T07:16:03.299795Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T07:20:25.641760Z|ME|list
+2026-03-02T07:20:26.067682Z|BIT|Here are the tasks in your list:\n 1) [T][ ] hello\n 2) [T][ ] read book
+2026-03-02T07:20:28.298743Z|ME|bye
+2026-03-02T07:20:28.725436Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T07:20:28.725933Z|SESSION_END|BYE
+2026-03-02T07:20:53.910241Z|ME|mark 1
+2026-03-02T07:20:54.338686Z|BIT|Nice! I've marked this task as done:\n  [T][X] hello
+2026-03-02T07:20:57.193385Z|ME|list
+2026-03-02T07:20:57.621584Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] read book
+2026-03-02T07:21:04.402756Z|ME|lis
+2026-03-02T07:21:04.829747Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T07:21:06.719776Z|ME|bye
+2026-03-02T07:21:07.146424Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T07:21:07.146907Z|SESSION_END|BYE
+2026-03-02T08:15:17.871409Z|ME|list
+2026-03-02T08:15:18.297644Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] read book
+2026-03-02T08:15:19.872486Z|ME|bye
+2026-03-02T08:15:20.297547Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T08:15:20.298093Z|SESSION_END|BYE
+2026-03-02T08:15:37.360889Z|ME|todo read booktodo finish assignment
+2026-03-02T08:15:37.787031Z|BIT|Got it! I've added this task:\n  [T][ ] read booktodo finish assignment\nNow you have 3 tasks in the list.
+2026-03-02T08:15:47.087343Z|ME|todo read book todo finish assignment
+2026-03-02T08:15:47.515156Z|BIT|Got it! I've added this task:\n  [T][ ] read book todo finish assignment\nNow you have 4 tasks in the list.
+2026-03-02T08:16:00.274954Z|ME|list
+2026-03-02T08:16:00.702756Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] read book\n 3) [T][ ] read booktodo finish assignment\n 4) [T][ ] read book todo finish assignment
+2026-03-02T08:16:04.969018Z|ME|delete 3
+2026-03-02T08:16:05.394558Z|BIT|Noted. I've removed this task:\n  [T][ ] read booktodo finish assignment\nNow you have 3 tasks in the list.
+2026-03-02T08:16:06.892401Z|ME|delete 4
+2026-03-02T08:16:07.319131Z|BIT|Invalid task number.
+2026-03-02T08:16:12.417296Z|ME|delete 4
+2026-03-02T08:16:12.844082Z|BIT|Invalid task number.
+2026-03-02T08:16:15.483435Z|ME|delete 3
+2026-03-02T08:16:15.911093Z|BIT|Noted. I've removed this task:\n  [T][ ] read book todo finish assignment\nNow you have 2 tasks in the list.
+2026-03-02T08:16:22.608292Z|ME|delete 2
+2026-03-02T08:16:23.035967Z|BIT|Noted. I've removed this task:\n  [T][ ] read book\nNow you have 1 tasks in the list.
+2026-03-02T08:16:36.953843Z|ME|todo finish assignment
+2026-03-02T08:16:37.381634Z|BIT|Got it! I've added this task:\n  [T][ ] finish assignment\nNow you have 2 tasks in the list.
+2026-03-02T08:16:40.329880Z|ME|list
+2026-03-02T08:16:40.756495Z|BIT|Here are the tasks in your list:\n 1) [T][X] hello\n 2) [T][ ] finish assignment
+2026-03-02T08:16:44.056207Z|ME|mark 1
+2026-03-02T08:16:44.481794Z|BIT|Nice! I've marked this task as done:\n  [T][X] hello
+2026-03-02T08:16:47.154937Z|ME|mark 2
+2026-03-02T08:16:47.581621Z|BIT|Nice! I've marked this task as done:\n  [T][X] finish assignment
+2026-03-02T08:16:51.446588Z|ME|unmark 1
+2026-03-02T08:16:51.873341Z|BIT|OK, I've marked this task as not done yet:\n  [T][ ] hello
+2026-03-02T08:16:54.804943Z|ME|delete 2
+2026-03-02T08:16:55.231582Z|BIT|Noted. I've removed this task:\n  [T][X] finish assignment\nNow you have 1 tasks in the list.
+2026-03-02T08:17:00.741979Z|ME|deadline submit report /by 2026-03-10
+2026-03-02T08:17:01.168928Z|BIT|Got it! I've added this task:\n  [D][ ] submit report (by: Mar 10 2026)\nNow you have 2 tasks in the list.
+2026-03-02T08:17:06.941416Z|ME|deadline project demo /by 2026-03-10 1800
+2026-03-02T08:17:07.370192Z|BIT|Got it! I've added this task:\n  [D][ ] project demo (by: Mar 10 2026, 6:00PM)\nNow you have 3 tasks in the list.
+2026-03-02T08:17:12.533288Z|ME|list
+2026-03-02T08:17:12.960453Z|BIT|Here are the tasks in your list:\n 1) [T][ ] hello\n 2) [D][ ] submit report (by: Mar 10 2026)\n 3) [D][ ] project demo (by: Mar 10 2026, 6:00PM)
+2026-03-02T08:17:17.717984Z|ME|deadline test /by
+2026-03-02T08:17:18.143518Z|BIT|Please use: deadline <description> /by <time>
+2026-03-02T08:17:30.404984Z|ME|deadline test /by 2026
+2026-03-02T08:17:30.830910Z|BIT|Please use: YYYY-MM-DD or YYYY-MM-DD HHmm (e.g. 2019-10-15 or 2019-10-15 1400)
+2026-03-02T08:17:43.116358Z|ME|event meeting /from 2026-03-10 1800 /to 2026-03-10 2000
+2026-03-02T08:17:43.544114Z|BIT|Got it! I've added this task:\n  [E][ ] meeting (from: Mar 10 2026, 6:00PM to: Mar 10 2026, 8:00PM)\nNow you have 4 tasks in the list.
+2026-03-02T08:17:51.738857Z|ME|event conference /from 2026-04-01 0900 /to 2026-04-01 1700
+2026-03-02T08:17:52.164426Z|BIT|Got it! I've added this task:\n  [E][ ] conference (from: Apr 01 2026, 9:00AM to: Apr 01 2026, 5:00PM)\nNow you have 5 tasks in the list.
+2026-03-02T08:18:01.008952Z|ME|event wrong /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T08:18:01.434996Z|BIT|OOPS! The end time must be after the start time.\nExample: event meeting /from 2026-03-10 1800 /to 2026-03-10 1900
+2026-03-02T08:18:13.654640Z|ME|event meeting
+2026-03-02T08:18:14.080626Z|BIT|Please use: event <description> /from <start> /to <end>
+2026-03-02T08:18:22.858701Z|ME|event meeting /from 2026-03-10
+2026-03-02T08:18:23.284727Z|BIT|Please use: event <description> /from <start> /to <end>
+2026-03-02T08:18:29.212117Z|ME|mark 1
+2026-03-02T08:18:29.639179Z|BIT|Nice! I've marked this task as done:\n  [T][X] hello
+2026-03-02T08:18:32.037254Z|ME|mark 2
+2026-03-02T08:18:32.464181Z|BIT|Nice! I've marked this task as done:\n  [D][X] submit report (by: Mar 10 2026)
+2026-03-02T08:18:33.580606Z|ME|mark 3
+2026-03-02T08:18:34.005788Z|BIT|Nice! I've marked this task as done:\n  [D][X] project demo (by: Mar 10 2026, 6:00PM)
+2026-03-02T08:18:41.720439Z|ME|unmark 2
+2026-03-02T08:18:42.147529Z|BIT|OK, I've marked this task as not done yet:\n  [D][ ] submit report (by: Mar 10 2026)
+2026-03-02T08:18:47.096411Z|ME|delete 1
+2026-03-02T08:18:47.522375Z|BIT|Noted. I've removed this task:\n  [T][X] hello\nNow you have 4 tasks in the list.
+2026-03-02T08:18:52.279887Z|ME|delete 2
+2026-03-02T08:18:52.705632Z|BIT|Noted. I've removed this task:\n  [D][X] project demo (by: Mar 10 2026, 6:00PM)\nNow you have 3 tasks in the list.
+2026-03-02T08:18:56.037925Z|ME|todo task1
+2026-03-02T08:18:56.464017Z|BIT|Got it! I've added this task:\n  [T][ ] task1\nNow you have 4 tasks in the list.
+2026-03-02T08:18:59.629617Z|ME|todo task
+2026-03-02T08:19:00.055589Z|BIT|Got it! I've added this task:\n  [T][ ] task\nNow you have 5 tasks in the list.
+2026-03-02T08:19:03.671309Z|ME|todo task2
+2026-03-02T08:19:04.097264Z|BIT|Got it! I've added this task:\n  [T][ ] task2\nNow you have 6 tasks in the list.
+2026-03-02T08:19:06.612190Z|ME|todo task3
+2026-03-02T08:19:07.038888Z|BIT|Got it! I've added this task:\n  [T][ ] task3\nNow you have 7 tasks in the list.
+2026-03-02T08:19:09.104716Z|ME|todo task4
+2026-03-02T08:19:09.530551Z|BIT|Got it! I've added this task:\n  [T][ ] task4\nNow you have 8 tasks in the list.
+2026-03-02T08:19:13.720549Z|ME|todo task5
+2026-03-02T08:19:14.147163Z|BIT|Got it! I've added this task:\n  [T][ ] task5\nNow you have 9 tasks in the list.
+2026-03-02T08:19:17.346209Z|ME|todo task6
+2026-03-02T08:19:17.771462Z|BIT|Got it! I've added this task:\n  [T][ ] task6\nNow you have 10 tasks in the list.
+2026-03-02T08:19:20.988131Z|ME|todo task7
+2026-03-02T08:19:21.414092Z|BIT|Got it! I've added this task:\n  [T][ ] task7\nNow you have 11 tasks in the list.
+2026-03-02T08:19:23.137484Z|ME|todo task8
+2026-03-02T08:19:23.563720Z|BIT|Got it! I've added this task:\n  [T][ ] task8\nNow you have 12 tasks in the list.
+2026-03-02T08:19:25.870441Z|ME|todo task9
+2026-03-02T08:19:26.297124Z|BIT|Got it! I've added this task:\n  [T][ ] task9\nNow you have 13 tasks in the list.
+2026-03-02T08:19:31.546335Z|ME|todo task10
+2026-03-02T08:19:31.971984Z|BIT|Got it! I've added this task:\n  [T][ ] task10\nNow you have 14 tasks in the list.
+2026-03-02T08:19:34.837143Z|ME|list
+2026-03-02T08:19:35.263534Z|BIT|Here are the tasks in your list:\n 1) [D][ ] submit report (by: Mar 10 2026)\n 2) [E][ ] meeting (from: Mar 10 2026, 6:00PM to: Mar 10 2026, 8:00PM)\n 3) [E][ ] conference (from: Apr 01 2026, 9:00AM to: Apr 01 2026, 5:00PM)\n 4) [T][ ] task1\n 5) [T][ ] task\n 6) [T][ ] task2\n 7) [T][ ] task3\n 8) [T][ ] task4\n 9) [T][ ] task5\n10) [T][ ] task6\n11) [T][ ] task7\n12) [T][ ] task8\n13) [T][ ] task9\n14) [T][ ] task10
+2026-03-02T08:19:49.750406Z|ME|mark
+2026-03-02T08:19:50.175421Z|BIT|Please provide a task number.
+2026-03-02T08:19:52.175357Z|ME|delete
+2026-03-02T08:19:52.600564Z|BIT|Please provide a task number.
+2026-03-02T08:19:55.325630Z|ME|randomcommand
+2026-03-02T08:19:55.750619Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:20:02.325577Z|ME|todo
+2026-03-02T08:20:02.750609Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:24:47.657090Z|ME|todo
+2026-03-02T08:24:48.081837Z|BIT|Please use: todo <description>
+2026-03-02T08:26:12.468461Z|ME|todo
+2026-03-02T08:26:12.893577Z|BIT|Please use: todo <description>
+2026-03-02T08:26:14.326260Z|ME|deadline
+2026-03-02T08:26:14.760258Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:26:17.485542Z|ME|event
+2026-03-02T08:26:17.918577Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:27:57.464258Z|ME|find
+2026-03-02T08:27:57.888723Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:29:35.180287Z|ME|find
+2026-03-02T08:29:35.604597Z|BIT|What do you want to find?\nTry: find <keyword>\nExample: find meeting
+2026-03-02T08:40:47.711676Z|ME|task
+2026-03-02T08:40:48.137103Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:40:50.361599Z|ME|todo
+2026-03-02T08:40:50.786966Z|BIT|Want to add something to your task list? 📝\nTell me what you need to do.\nExample: todo finish homework
+2026-03-02T08:42:27.044888Z|ME|find
+2026-03-02T08:42:27.482601Z|BIT|OOPS!!! I'm sorry, but I don't know what that means 😔
+2026-03-02T08:43:16.919564Z|ME|find
+2026-03-02T08:43:17.345136Z|BIT|What do you want to find? 🔎\nTry: find <keyword>\nExample: find meeting
+2026-03-02T08:43:51.754919Z|ME|find
+2026-03-02T08:43:52.178296Z|BIT|Looking for something? 🔍\nTell me the keyword and I'll search your tasks.\nExample: find meeting
+2026-03-02T08:43:56.087676Z|ME|todo
+2026-03-02T08:43:56.519972Z|BIT|Want to add something to your task list? 📝\nTell me what you need to do.\nExample: todo finish homework
+2026-03-02T08:43:59.612494Z|ME|deadline
+2026-03-02T08:44:00.036625Z|BIT|Got a deadline coming up? ⏰\nTell me the task and when it's due.\nExample: deadline submit report /by 2026-03-10 1800
+2026-03-02T08:44:16.013120Z|ME|bye
+2026-03-02T08:44:16.436664Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T08:44:16.437214Z|SESSION_END|BYE
+2026-03-02T08:49:48.003506Z|ME|todo
+2026-03-02T08:49:48.427574Z|BIT|Want to add something to your task list? 📝\nTell me what you need to do.\nExample: todo finish homework
+2026-03-02T08:49:51.495045Z|ME|find
+2026-03-02T08:49:51.927340Z|BIT|Looking for something? 🔍\nTell me the keyword and I'll search your tasks.\nExample: find meeting
+2026-03-02T08:49:57.413228Z|ME|event
+2026-03-02T08:49:57.848214Z|BIT|Planning an event? 📅\nTell me when it starts and ends.\nExample: event team meeting /from 2026-03-10 1800 /to 2026-03-10 1900
+2026-03-02T08:50:19.403418Z|ME|event wrong /from 2026-03-10 1800 /to 2026-03-10 1700
+2026-03-02T08:50:19.830895Z|BIT|Oops — the end time must be after the start time 🙂\nExample: event team meeting /from 2026-03-10 1800 /to 2026-03-10 1900
+2026-03-02T08:50:29.561508Z|ME|event meeting /from 2026-03-10
+2026-03-02T08:50:29.985454Z|BIT|I need a start and end time 🙂\nTry: event <description> /from <start> /to <end>\nExample: event team meeting /from 2026-03-10 1800 /to 2026-03-10 1900
+2026-03-02T08:50:44.320086Z|ME|bye
+2026-03-02T08:50:44.743447Z|BIT|Bye. Hope to see you again soon!
+2026-03-02T08:50:44.743898Z|SESSION_END|BYE
