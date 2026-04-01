@@ -1,26 +1,114 @@
-# Duke project template
+# Nut Task Manager
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+A Java task manager with a chat-style interface (GUI) and command-driven workflow.
 
-## Setting up in Intellij
+> [!TIP]
+> Type `help` anytime to view the supported commands in-app.
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Table of Contents
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Run](#run)
+- [Command Reference](#command-reference)
+- [Duplicate Confirmation](#duplicate-confirmation)
+- [Storage](#storage)
+- [Testing](#testing)
+- [Project Structure](#project-structure)
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+## Features
+- Add tasks: `todo`, `deadline`, `event`
+- List tasks
+- Find tasks by keyword
+- Mark and unmark tasks
+- Delete tasks
+- Duplicate task confirmation flow (`yes`/`y`, `no`/`n`)
+- Greeting commands: `hi`, `hello`, `hey`
+- Help command: `help`
+- Graceful exit after `bye` (3-second delay)
+- Automatic persistence in `nut.txt`
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Quick Start Example
+```text
+todo submit tutorial
+deadline submit report /by 15/09/2026 1800
+list
+mark 2
+bye
+```
+
+## Prerequisites
+- JDK `17`
+- Gradle (or use the included wrapper `./gradlew`)
+
+## Run
+### GUI mode
+```bash
+./gradlew run
+```
+
+### CLI mode
+```bash
+./gradlew classes
+java -cp build/classes/java/main nut.Nut
+```
+
+### Run built JAR (GUI)
+```bash
+java -jar build/libs/ip.jar
+```
+
+## Build Distribution JAR
+Create a single runnable JAR (output: `build/libs/ip.jar`):
+```bash
+./gradlew clean shadowJar
+```
+
+## Command Reference
+### Command notes
+- Use lowercase command keywords and delimiters: `todo`, `deadline`, `event`, `mark`, `unmark`, `delete`, `/by`, `/from`, `/to`
+- `find` keyword matching is case-insensitive
+- During duplicate confirmation, only `yes`/`y` or `no`/`n` is accepted until resolved
+
+### Create tasks
+- `todo <task>`
+  - Example: `todo read chapter 3`
+- `deadline <task> /by <dd/MM/yyyy HHmm>`
+  - Example: `deadline submit report /by 15/09/2026 1800`
+- `deadline <task> /by <dd/MM/yyyy>`
+  - Example: `deadline submit report /by 15/09/2026`
+- `event <task> /from <start> /to <end>`
+  - Example: `event project sync /from Mon 2pm /to Mon 3pm`
+
+### Manage tasks
+- `list`
+- `find <keyword>`
+- `mark <task number>`
+- `unmark <task number>`
+- `delete <task number>`
+
+### Utility
+- `hi`, `hello`, `hey`
+- `help`
+- `bye` (shows goodbye response, then exits after 3 seconds)
+
+## Duplicate Confirmation
+When adding a task with the same normalized name as an existing task, Nut asks for confirmation:
+- `yes` or `y` to proceed
+- `no` or `n` to cancel
+
+## Storage
+Tasks are auto-saved to `nut.txt` at the project root after each command.
+
+## Testing
+Run all tests:
+```bash
+./gradlew test
+```
+
+## Project Structure
+- `src/main/java/nut` - app logic
+- `src/main/java/nut/parser` - command parsing
+- `src/main/java/nut/command` - command implementations
+- `src/main/java/nut/task` - task models
+- `src/main/resources` - FXML, CSS, images, fonts
+- `src/test/java` - unit tests
