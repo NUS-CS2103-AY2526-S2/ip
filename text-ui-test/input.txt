@@ -1,0 +1,7 @@
+todo read book
+deadline return book /by 2026-02-01
+list
+mark 1
+find 2026-02-01
+delete 1
+bye
