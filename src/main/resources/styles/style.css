@@ -1,0 +1,174 @@
+/*
+ * CSS Styling for Zwee Application
+ * AI Attribution: Claude Haiku 4.5 assisted with error message styling and responsive design
+ * Enhanced for improved user experience with color-coded messages and visual feedback
+ */
+
+/* Main Window Styling */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 11pt;
+    -fx-text-fill: #2c3e50;
+    -fx-background-color: #f5f5f5;
+}
+
+/* Dialog Container */
+.dialog-container {
+    -fx-padding: 12 8 12 8;
+    -fx-background-color: #f5f5f5;
+}
+
+/* Input Area */
+.input-area {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 0;
+}
+
+/* Text Input Field */
+.text-input, .text-input:focused {
+    -fx-font-size: 11pt;
+    -fx-padding: 8 12 8 12;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-text-fill: #2c3e50;
+    -fx-prompt-text-fill: #999999;
+}
+
+.text-input:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+/* Send Button */
+.button {
+    -fx-font-size: 11pt;
+    -fx-padding: 8 16 8 16;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-background-color: #3498db;
+    -fx-text-fill: #ffffff;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.button:pressed {
+    -fx-background-color: #21618c;
+}
+
+/* Dialog Text */
+.dialog-text {
+    -fx-font-size: 11pt;
+    -fx-padding: 8 12 8 12;
+    -fx-text-fill: #2c3e50;
+    -fx-wrap-text: true;
+    -fx-line-spacing: 1.2;
+}
+
+/* User Message Box */
+.dialog-user {
+    -fx-background-color: #3498db;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+
+.dialog-user .dialog-text {
+    -fx-text-fill: #ffffff;
+    -fx-padding: 0;
+}
+
+/* Bot Message Box */
+.dialog-bot {
+    -fx-background-color: #ecf0f1;
+    -fx-text-fill: #2c3e50;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+
+.dialog-bot .dialog-text {
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0;
+}
+
+/* Error Message - Highly visible with bright red background */
+.dialog-error {
+    -fx-background-color: #ff6666;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #cc0000;
+    -fx-border-width: 3;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14 16 14 16;
+    -fx-effect: dropshadow(gaussian, rgba(200, 0, 0, 0.5), 8, 0, 0, 3);
+}
+
+.dialog-error .dialog-text {
+    -fx-text-fill: #ffffff;
+    -fx-padding: 0;
+    -fx-font-weight: bold;
+    -fx-font-size: 12pt;
+    -fx-line-spacing: 1.4;
+}
+
+/* Success Message */
+.dialog-success {
+    -fx-background-color: #d4edda;
+    -fx-text-fill: #155724;
+    -fx-border-color: #c3e6cb;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+
+.dialog-success .dialog-text {
+    -fx-text-fill: #155724;
+    -fx-padding: 0;
+}
+
+/* Scroll Pane */
+.scroll-pane {
+    -fx-background-color: #f5f5f5;
+    -fx-padding: 0;
+}
+
+.scroll-pane:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Scroll Bar */
+.scroll-bar {
+    -fx-font-size: 10pt;
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #bdc3c7;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #95a5a6;
+}
+
+/* Image View for Profile Pictures */
+.image-view {
+    -fx-opacity: 0.8;
+}
