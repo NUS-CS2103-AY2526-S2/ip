@@ -1,7 +1,69 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+Loaded saved file! Ready to serve you!
+___________________________________________________________
+Hello! I'm toto.toto! Here is what I can do:
+- list
+- mark <toto.Task Number>
+- unmark <toto.Task Number>
+- delete <toto.Task Number>
+- todo <toto.Task>
+- deadline <toto.Task Name> /by <yyyy/M/dd>
+- event <toto.Task Name> /from <yyyy/M/dd hhmm> /to <yyyy/M/dd hhmm>
+- bye
+So, what can I do for you?
+___________________________________________________________
+
+___________________________________________________________
+toto.Task received! toto.toto had added this task:
+[T][ ] read book
+Now You have 4 task(s) in the list!
+___________________________________________________________
+
+return book
+Invalid date format :(
+Please use yyyy/M/dd:
+___________________________________________________________
+Done! toto.toto is very happy :)
+[T][X] read book
+___________________________________________________________
+
+___________________________________________________________
+Oh no! Back to work!
+[T][ ] borrow book
+___________________________________________________________
+
+___________________________________________________________
+toto.toto can't find the item :(
+Please try again:
+___________________________________________________________
+toto.toto doesn't understand :(
+Please input a command from the following:
+- list
+- mark <toto.Task Number>
+- unmark <toto.Task Number>
+- delete <toto.Task Number>
+- todo <toto.Task>
+- deadline <toto.Task Name> /by <yyyy/M/dd>
+- event <toto.Task Name> /from <yyyy/M/dd hhmm> /to <yyyy/M/dd hhmm>
+- bye
+toto.toto is waiting:
+return book
+Invalid date format :(
+Please use yyyy/M/dd:
+Invalid date-time format :(
+Please use yyyy/M/dd HHmm:
+___________________________________________________________
+toto.toto can't find the item :(
+Please try again:
+___________________________________________________________
+
+toto.Task delivery! toto.toto's got your back:
+1.[T][X] read book
+2.[T][ ] join sports club
+3.[T][ ] borrow book
+4.[T][ ] read book
+___________________________________________________________
+
+___________________________________________________________
+Bye bye! Hope to see you again soon!
+___________________________________________________________
 
