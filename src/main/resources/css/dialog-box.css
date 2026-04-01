@@ -1,0 +1,55 @@
+.message-box {
+    -fx-background-color: #e896f595;
+    -fx-border-color: #545454a1;
+    -fx-border-width: 2px;
+    -fx-background-radius: 1em 1em 0 1em;
+    -fx-border-radius: 1em 1em 0 1em;
+    -fx-padding: 8px 10px;
+    -fx-min-height: 0;
+}
+
+.main-label {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+}
+
+.special-label {
+    -fx-text-fill: gray;
+    -fx-font-style: italic;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-padding: 0px 6px 0px 0px;    
+}
+
+.message-box.system {
+    -fx-background-color: #97e6f479;
+}
+
+.message-box.success {
+    -fx-background-color: #9ff3b372;
+}
+
+.message-box.warning {
+    -fx-background-color: #f7df916f;
+}
+
+.message-box.error {
+    -fx-background-color: #fea1a974;
+}
+
+.message-box.reply-label {
+    -fx-background-radius: 1em 1em 1em 0;
+    -fx-border-radius: 1em 1em 1em 0;
+}
+
+#displayPicture {
+    /* Shadow effect on image. */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.5, 5, 5);
+
+    /* Change size of image. */
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+
+    /* Rotate image clockwise by degrees. */
+    -fx-rotate: 0;
+}

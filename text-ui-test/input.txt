@@ -1,0 +1,36 @@
+add revision
+list
+delete 2
+mark 1
+todo
+todo groceries
+list
+deadline
+deadline return book
+deadline return book /by
+deadline /by
+deadline /by Monday
+deadline return book /by Monday
+event
+event project meeting
+event /from /to
+event project meeting /from Mon 2pm
+event /from Mon 2pm /to 4pm
+event project meeting /from /to
+event project meeting /to Mon 2pm /from 4pm
+event project meeting /from Mon 2pm /to 4pm
+delete
+delete -3
+delete two
+delete 1
+list
+mark
+unmark
+mark -1
+unmark 0
+unmark 5
+mark 1
+mark 2
+mark 3
+unmark 1 
+bye

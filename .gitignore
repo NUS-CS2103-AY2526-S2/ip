@@ -3,6 +3,9 @@
 /out/
 /*.iml
 
+# Compiled class files
+*.class
+
 # Gradle build files
 /.gradle/
 /build/
@@ -15,3 +18,9 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# VS Code files
+.vscode/
+
+# Data storage
+/data/
