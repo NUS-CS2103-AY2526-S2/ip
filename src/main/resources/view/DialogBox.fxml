@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<fx:root type="javafx.scene.layout.HBox"
+         xmlns="http://javafx.com/javafx/17"
+         xmlns:fx="http://javafx.com/fxml/1"
+         alignment="TOP_RIGHT"
+         spacing="15">
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+    </padding>
+    <StackPane fx:id="bubble">
+        <Label fx:id="dialog"
+               text="Label"
+               wrapText="true"
+               maxWidth="1.7976931348623157E308"/>
+    </StackPane>
+    <ImageView fx:id="displayPicture"
+               fitHeight="90.0"
+               fitWidth="90.0"
+               pickOnBounds="true"
+               preserveRatio="true"/>
+</fx:root>
