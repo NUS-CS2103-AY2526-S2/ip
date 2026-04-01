@@ -1,0 +1,16 @@
+T | 0 | asdasda
+T | 0 | Task 
+T | 0 | Deadline 123 from 12 to 12
+T | 0 | abc
+T | 0 | xyz
+T | 0 | todo apple
+T | 0 | Event /from 5 Feb 2026 /to 6 Feb 2026
+T | 0 | git status
+T | 0 | Score A
+T | 0 | abc
+T | 0 | something
+T | 0 | abc
+W | 0 | collect certificate | Jan 15 | Jan 25
+T | 0 | a
+T | 0 | Win
+T | 0 | read book

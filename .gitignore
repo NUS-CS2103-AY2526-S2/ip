@@ -7,6 +7,7 @@
 /.gradle/
 /build/
 src/main/resources/docs/
+JAR Test Folder/
 
 # MacOS custom attributes files created by Finder
 .DS_Store
@@ -15,3 +16,7 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+# Hide .swp files
+*.swp
+
