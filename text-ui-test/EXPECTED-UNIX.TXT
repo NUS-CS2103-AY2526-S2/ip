@@ -1,0 +1,53 @@
+____________________________________________________________
+Hello Fatty! I'm ragebait.ragebait.Ragebait! What can I do for you? :)
+____________________________________________________________
+____________________________________________________________
+Got it. I've added this ragebait.ragebait.task:
+[T][ ] borrow book
+Now you have 1 ragebait.ragebait.task(s) in the list.
+____________________________________________________________
+____________________________________________________________
+Here are the tasks in your list:
+1.[T][ ] borrow book
+____________________________________________________________
+____________________________________________________________
+Got it. I've added this ragebait.ragebait.task:
+[D][ ] return book (by: Sunday)
+Now you have 2 ragebait.ragebait.task(s) in the list.
+____________________________________________________________
+____________________________________________________________
+Got it. I've added this ragebait.ragebait.task:
+[E][ ] project meeting (from: Mon 2pm to: 4pm)
+Now you have 3 ragebait.ragebait.task(s) in the list.
+____________________________________________________________
+____________________________________________________________
+NICE LA! You managed to accomplish something in your life for once.
+[D][X] return book (by: Sunday)
+____________________________________________________________
+____________________________________________________________
+NICE LA! You managed to accomplish something in your life for once.
+[E][X] project meeting (from: Mon 2pm to: 4pm)
+____________________________________________________________
+____________________________________________________________
+NICE LA! You managed to accomplish something in your life for once.
+[T][X] borrow book
+____________________________________________________________
+____________________________________________________________
+WHY ARE YOU SKIVING.
+[D][ ] return book (by: Sunday)
+____________________________________________________________
+____________________________________________________________
+Here are the tasks in your list:
+1.[T][X] borrow book
+2.[D][ ] return book (by: Sunday)
+3.[E][X] project meeting (from: Mon 2pm to: 4pm)
+____________________________________________________________
+____________________________________________________________
+Specify the ragebait.ragebait.task number to mark!
+____________________________________________________________
+____________________________________________________________
+Please enter a ragebait.taskCommand. (todo, list, deadline, event, blah or bye)
+____________________________________________________________
+____________________________________________________________
+Finally! I was getting tired of you!
+____________________________________________________________

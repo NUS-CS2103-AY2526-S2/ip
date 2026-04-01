@@ -3,19 +3,24 @@
 REM create bin directory if it doesn't exist
 if not exist ..\bin mkdir ..\bin
 
-REM delete output from previous run
+REM delete previous output
 if exist ACTUAL.TXT del ACTUAL.TXT
 
-REM compile the code into the bin folder
-javac  -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\*.java
+REM create a temporary file list of all java files recursively
+if exist sources.txt del sources.txt
+for /R ..\src\main\java %%f in (*.java) do echo %%f >> sources.txt
+
+REM compile all java files from the list
+javac -Xlint:none -d ..\bin @sources.txt
 IF ERRORLEVEL 1 (
     echo ********** BUILD FAILURE **********
+    del sources.txt
     exit /b 1
 )
-REM no error here, errorlevel == 0
+del sources.txt
 
-REM run the program, feed commands from input.txt file and redirect the output to the ACTUAL.TXT
-java -classpath ..\bin Duke < input.txt > ACTUAL.TXT
+REM run the program, feed commands from input.txt file and redirect output
+java -classpath ..\bin ragebait.Ragebait < input.txt > ACTUAL.TXT
 
 REM compare the output to the expected output
 FC ACTUAL.TXT EXPECTED.TXT

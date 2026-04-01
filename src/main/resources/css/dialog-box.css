@@ -1,0 +1,69 @@
+/* AI Assisted to make the dialog look clearer. Asked ChatGPT for better font and size */
+/* DEFAULT CHAT BUBBLE */
+.label {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #ffe58f;
+    -fx-border-width: 2;
+    -fx-background-radius: 16 16 4 16;
+    -fx-border-radius: 16 16 4 16;
+    -fx-text-fill: #222222;       /* darker text */
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;           /* bigger text */
+    -fx-font-weight: 600;          /* semi-bold but crisp */
+    -fx-padding: 8 12 8 12;
+}
+
+/* BOT / REPLY BUBBLE (flipped corner) */
+.reply-label {
+    -fx-background-color: #fff4b3;
+    -fx-border-color: #ffd966;
+    -fx-background-radius: 16 16 16 4;
+    -fx-border-radius: 16 16 16 4;
+    -fx-text-fill: #222222;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+/* ADD MESSAGE */
+.add-label {
+    -fx-background-color: #e6ffcc;
+    -fx-border-color: #b3e6a8;
+    -fx-text-fill: #222222;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+/* MARKED MESSAGE */
+.marked-label {
+    -fx-background-color: #d9fdd3;
+    -fx-border-color: #a8e6a1;
+    -fx-text-fill: #222222;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+/* DELETE MESSAGE */
+.delete-label {
+    -fx-background-color: #ffd6d6;
+    -fx-border-color: #ff9e9e;
+    -fx-text-fill: #222222;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+.text-flow-bubble {
+    -fx-background-color: #fff4b3;
+    -fx-border-color: #ffd966;
+    -fx-border-width: 2;
+    -fx-background-radius: 16 16 16 4;
+    -fx-border-radius: 16 16 16 4;
+    -fx-text-fill: #222222;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 12 2 12;  /* bottom padding smaller */
+}
+

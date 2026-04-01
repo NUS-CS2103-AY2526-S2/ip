@@ -1,0 +1,5 @@
+jack | 1234 | 123@gmail.com
+jack | 1234 asa | 123@gmail.com
+jack | 12345678 | 123@gmail.com
+jack | 12341111 | 123@gmail.com
+Jack | 91234567 | jack@example.com
