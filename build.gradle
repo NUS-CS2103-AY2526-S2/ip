@@ -1,0 +1,57 @@
+import java.io.FileInputStream
+
+plugins {
+    id 'java'
+    id 'application'
+    id 'com.github.johnrengelman.shadow' version '7.1.2'
+    id 'checkstyle'
+    // REMOVE: id 'org.openjfx.javafxplugin'
+}
+
+repositories {
+    mavenCentral()
+}
+
+checkstyle {
+    toolVersion = '11.0.0'
+}
+
+def javafxVersion = '17.0.14'
+def javafxModules = ['base', 'graphics', 'controls', 'fxml']
+def javafxPlatforms = ['win', 'linux', 'mac', 'mac-aarch64']
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+
+    // Include JavaFX natives for Windows + Linux + macOS (x64 + Apple Silicon)
+    javafxModules.each { m ->
+        javafxPlatforms.each { p ->
+            implementation "org.openjfx:javafx-${m}:${javafxVersion}:${p}"
+        }
+    }
+}
+
+test {
+    useJUnitPlatform()
+}
+
+application {
+    mainClass = 'peggy.Launcher'
+}
+
+shadowJar {
+    archiveBaseName = "peggy"
+    archiveClassifier = null
+
+    // Avoid build failures due to duplicate resources across platform jars
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+run {
+    jvmArgs '-ea'
+    if (project.hasProperty("input")) {
+        standardInput = new FileInputStream(project.property("input").toString())
+    } else {
+        standardInput = System.in
+    }
+}
