@@ -1,0 +1,12 @@
+list
+todo read book
+deadline return book /by 2019-06-06
+event project meeting /from Aug 6th 2pm /to 4pm
+list
+delete 1
+list
+delete 5
+delete abc
+delete
+list
+bye
