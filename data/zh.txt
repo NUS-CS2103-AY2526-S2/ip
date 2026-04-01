@@ -1,0 +1,13 @@
+T | 1 | clean room
+T | 1 | return book
+T | 0 | clean room
+T | 0 | read book
+T | 0 | return book
+D | 0 | submit report | 2026-02-04
+E | 0 | project meeting | 2pm | 4pm
+T | 0 | sleep
+T | 0 | read book
+D | 0 | submit report | 2026-02-25
+T | 0 | 2
+T | 0 | 1
+T | 0 | CS2103T Tasks
