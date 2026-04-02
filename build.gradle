@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'com.github.johnrengelman.shadow' version '7.1.2'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+application {
+    mainClass = 'krex.Launcher'
+}
+
+dependencies {
+    def javafxVersion = "17.0.10"
+    def platforms = ["win", "linux", "mac"]
+
+    platforms.each { p ->
+        implementation "org.openjfx:javafx-base:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-graphics:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-controls:${javafxVersion}:${p}"
+        implementation "org.openjfx:javafx-fxml:${javafxVersion}:${p}"
+    }
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+
+}
+
+tasks.shadowJar {
+    archiveClassifier.set('all')
+}
+
+tasks.build {
+    dependsOn tasks.shadowJar
+}
+
+test {
+    useJUnitPlatform()
+}
