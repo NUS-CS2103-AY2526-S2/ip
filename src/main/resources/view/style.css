@@ -1,0 +1,39 @@
+#mainPane {
+    -fx-background-image: url("/images/background.jpg");
+    -fx-background-size: cover;
+}
+
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+#dialogContainer {
+    -fx-background-color: transparent;
+}
+
+.dialog-label {
+    -fx-text-fill: black;
+    -fx-padding: 10;
+    -fx-background-radius: 10;
+}
+
+.user-label {
+    -fx-background-color: #ADD8E6; /* Light Blue */
+    -fx-background-radius: 15 15 0 15;
+}
+
+.duke-label {
+    -fx-background-color: #E0E0E0; /* Light Gray */
+    -fx-background-radius: 15 15 15 0;
+}
+
+.error-label {
+    -fx-background-color: #FFCCCC; /* Pale Red */
+    -fx-font-weight: bold;
+    -fx-text-fill: red;
+}

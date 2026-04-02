@@ -1,0 +1,13 @@
+todo read book
+deadline return book /by 2019-06-06
+event project meeting /from Aug 6th 2pm /to 4pm
+deadline do homework /by 2021-10-15
+deadline this will fail /by Monday
+list
+mark 2
+list
+unmark 2
+list
+delete 1
+list
+bye

@@ -6,6 +6,7 @@
 # Gradle build files
 /.gradle/
 /build/
+/config/
 src/main/resources/docs/
 
 # MacOS custom attributes files created by Finder
@@ -15,3 +16,6 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+build_output.txt
+build_output2.txt
