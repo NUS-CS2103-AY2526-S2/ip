@@ -1,26 +1,69 @@
-# Duke project template
+# Yuzu Chatbot - User Guide 🪽
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+**Yuzu** is a lightweight, text-based task management assistant designed to help you stay up with your daily schedule with ease!
 
-## Setting up in Intellij
+---
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Quick Start
+1. Ensure you have **Java 17** or higher installed on your computer.
+2. Open your terminal or command prompt.
+3. Run the chatbot using: `java -jar yuzu.jar`
+4. Type your command and press **Enter**!
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+---
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Features 
+
+### 1. Adding Tasks
+Yuzu helps you track three different types of tasks:
+
+* **Todo**: A simple task without any date.
+    * **Format**: `todo DESCRIPTION`
+    * **Example**: `todo Read a book`
+* **Deadline**: A task that needs to be finished by a specific date.
+    * **Format**: `deadline DESCRIPTION /by YYYY-MM-DD`
+    * **Example**: `deadline Return library book /by 2026-03-01`
+* **Event**: A task that occurs on specific date with a time period.
+    * **Format**: `event DESCRIPTION /on YYYY-MM-DD /from HH:mm /to HH:mm`
+    * **Example**: `event Project meeting /on 2026-03-01 /from 14:00 /to 16:00`
+
+### 2. Manage Your Tasks
+* **List Tasks**: See all your tasks in one list.
+    * **Command**: `list`
+* **Mark as Done**: Mark a task be completed after you finish it.
+    * **Command**: `mark INDEX` (eg. `mark 1`)
+* **Unmark**: Mark a task as not done.
+    * **Command**: `unmark INDEX`
+* **Delete Tasks**: Remove a task from your list.
+    * **Command**: `delete INDEX`
+
+### 3. Find && Filter Tasks 
+* **Search by Keyword**: Find tasks that contain a specific word in the description.
+    * **Command**: `find KEYWORD`
+* **Check Due Date**: Find tasks that due on a specific date.
+    * **Command**: `due on YYYY-MM-DD`
+
+### 4. Snooze Tasks (Postpone)
+Want to change your task date? Reschedule your deadlines or events to another date.
+* **Format**: `snooze INDEX /to YYYY-MM-DD`
+* **Example**: `snooze 2 /to 2026-03-12`
+
+---
+
+# Command Summary Table
+
+| Action       | Format                                                           |
+|--------------|------------------------------------------------------------------|
+| Add Todo     | `todo <description>`                                             |
+| Add Deadline | `deadline <description> /by <YYYY-MM-DD>`                        |
+| Add Event    | `event <description> /on <YYYY-MM-DD> /from <HH:mm> /to <HH:mm>` |
+| List Tasks   | `list`                                                           |
+| Mark Task    | `mark <index>`                                                   |
+| Unmark Task  | `unmark <index>`                                                 |
+| Snooze       | `snooze <index> /to <YYYY-MM-DD>`                                |
+| Delete       | `delete <index>`                                                 |
+| Find         | `find <keyword>`                                                 |
+| Due On       | `due on <YYYY-MM-DD>`                                            |
+| Exit         | `bye`                                                            |
+
+---
