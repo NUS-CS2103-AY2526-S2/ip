@@ -1,0 +1,76 @@
+wrong
+list
+todo
+todo read book
+todo read book /priority 1
+todo read book /priority a
+todo read book /priority LoW
+list
+deadline
+deadline return book
+deadline return book /wrong June 6th 
+deadline return book / by June 6th 
+deadline /by June 6th 
+deadline return book /by June 6th
+deadline return book /by 06-06-2010
+deadline return book /by 06-06-20101730
+deadline return book /by 06-32-2010
+deadline return book /by 13-32-2010
+deadline return book /by 06-06-2010 2430
+deadline return book /by 06-06-2010 1760
+deadline return book /priority MEd
+deadline return book /priority MEd /by 06-06-2010 1760
+deadline return book /priority MEd /by 06-06-2010 1730
+list
+event project meeting
+event project meeting /from Aug 6th 2pm
+event project meeting /to Aug 6th 2pm
+event project meeting / from Aug 6th 2pm /to 4pm
+event /from Aug 6th 2pm /to 4pm
+event project meeting /from Aug 6th 2pm /to 4pm
+event project meeting /from 06-07-2010 1400 /to 06-07-2010 1600
+event project meeting /from 06-07-2010 1400 /priority mediUM /to 06-07-2010 1600
+event sunbathing /from 01-03-2011 1200 /to 01-01-2011 1300 /priority hIGh
+event sunbathing /from 01-01-2011 1200 /to 01-03-2011 1300 /priority hIGh
+list
+event exercising /to 4pm /from Aug 7th 2pm 
+list
+todo join sports club /priority HIGH
+todo borrow book /priority LOW
+sort /direction down
+list
+mark 0
+list
+mark 7
+list
+mark 1
+list
+mark 6
+list
+mark 2
+list
+mark 4
+list
+mark 5
+list
+unmark 0
+list
+unmark 7
+list
+unmark 1
+list
+unmark 6
+list
+unmark 5
+list
+delete 0
+list
+delete 7
+list
+delete 1
+list
+delete 5
+list
+delete 3
+list
+bye
