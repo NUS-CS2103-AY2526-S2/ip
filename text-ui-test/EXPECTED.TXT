@@ -1,7 +1,202 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+____________________________________________________________
+ Hello! I'm Iris
+ What can I do for you?
+____________________________________________________________
+
+What would you like me to do?:
+> ____________________________________________________________
+Added the following task:
+[D][ ] return book (by: 2019-10-15 00:00) ⚠ OVERDUE
+It is called a Deadline for a reason, better hurry up
+        Now you have 1 tasks in the list.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Added the following task:
+[E][ ] project meeting (from: 2030-12-02 16:00 to: 2030-12-03 18:00)
+Sounds like fun... or a chore...
+        Now you have 2 tasks in the list.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Here are the tasks in your list:
+1. [D][ ] return book (by: 2019-10-15 00:00) ⚠ OVERDUE
+2. [E][ ] project meeting (from: 2030-12-02 16:00 to: 2030-12-03 18:00)
+
+Light work... Hopefully right?
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Was just wondering when you were going to complete that...
+I've marked this task as done:
+[D][X] return book (by: 2019-10-15 00:00)
+        Now you have 2 tasks in the list.
+
+Move on, I'm not here to give out rewards
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Looks like someone is slow... I have marked it as undone for you:
+[D][ ] return book (by: 2019-10-15 00:00) ⚠ OVERDUE
+        Now you have 2 tasks in the list.
+
+What are you waiting for? Go on then.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Added the following task:
+[T][ ] tutorial homework
+Better get it done early... or you could just be lazy
+        Now you have 3 tasks in the list.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Was just wondering when you were going to complete that...
+I've marked this task as done:
+[T][X] tutorial homework
+        Now you have 3 tasks in the list.
+
+Move on, I'm not here to give out rewards
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+One of us just made an error and I'm sure it wasn't me
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+I'm not omniscient you know? Give me more details.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Added the following task:
+[D][ ] assignment (by: 2027-03-19 23:59)
+It is called a Deadline for a reason, better hurry up
+        Now you have 4 tasks in the list.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Did you develop dementia? You missed out some crucial information!
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Added the following task:
+[E][ ] family dinner (from: 2026-02-03 17:30 to: 2026-02-03 19:00)
+Sounds like fun... or a chore...
+        Now you have 5 tasks in the list.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Here are the tasks in your list:
+1. [D][ ] return book (by: 2019-10-15 00:00) ⚠ OVERDUE
+2. [E][ ] project meeting (from: 2030-12-02 16:00 to: 2030-12-03 18:00)
+3. [T][X] tutorial homework
+4. [D][ ] assignment (by: 2027-03-19 23:59)
+5. [E][ ] family dinner (from: 2026-02-03 17:30 to: 2026-02-03 19:00)
+
+Are you that busy or do you just like to procrastinate?
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+It appears that you are lacking a frontal lobe and have
+asked me to remove something that has not yet existed...
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+Here I was beginning to think you have forgotten about this...
+I have removed the following task:
+[T][X] tutorial homework
+        Now you have 4 tasks in the list.
+
+More free time for you then... Enjoy.
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNXOl'...''..   ......................          .,o0NNNNNNNNNNNNNNNNNNN
+NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNKd,.  ....      .......................    .     .;xXNNNNNNNNNNNNNNNNN
+NNNNNNNNNNNNNNNNNNNWNNNNNNNNNNNNNNNNNNNNNNNNNNNNWWWWWWWWNNNNNNNNNNNNNNNNWWNWWWNKl.    .............',''......    .......           .oKNWWWWWWWWWNNNNNW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNO:.    ......''....''......            ..             .:ONWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXx,    .........''.. .... .                               'kNWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXko:.   ....'....   ...   .                       ..          'kNWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXl.     .......       ..                           ...          'kWWWMWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNx'    ........                                     ..            ;OWMMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNo.   ......                                                      .:KMMMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMXl    .......       ..',..............                             'kWMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMWk'     ...........',:lddlllc;,,,;;;;;,'.....   ...     ...         .dWMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMXo.   .......,;;:codxkO0K000Okxxxxxxxxxdolc:,''....... ..           .dWMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMXo.     ....cdxkkO00KKKKKKKKK000OOO00OOOkxdolc:;,,''..              ;0WMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMNx.        'dOOOOO00KKKKKKKK0000OOOOOOOkkxdolccc::;,..             .lNMMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMNd'       ,dOOOOOO00KKKKK0000OOOOOOOOkkxdollcclcc;,..             .dNMMMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMWx..     'okOOOOO00000000000OOOOkkkkkxddollclllc;'..            .cKWMMMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMNo,.    .lkOOOO0000000000000OOOOOOOkkxddollllc:,'..            .dWMMMMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMN0o..  'okOOOO00KKKKKK000000000OOOkkxxdooolc:;,'...           .dWWMMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMXo. .cxxdolcllloodxkO00000000Okdoc:;,'',,'''''''..          .oXWMWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMMXl..od;',;;:;;:codxO00KKKKK0Oxoc;,........  ...''..       .':o0WMWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMMO..lc;lxO000OOOO0000000000OOkxolcccllllc:,....'''.     .,;;::oXMMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMMMK:.cox00OkkkkkkxkOO0000OOkxdol:::cllccccclc;'..','.   ':::;::l0WMWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMMMMMNx:lkO0kxddoc:,;coxkO0OOOxoc:;;:odl,...'',:::;;,,,.  .;:::;:coKWMWWWWWWW
+WWWWNNNNWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW0xkXWWWWWWWWWWWWWWWWWWWWWWWOloKMMMMMWOcdO0Okoldl;..;oodkO000Oxl:;;coOKkc;;::,,;::c:;;,'  .,:cc:;cOWMMWWWWWWW
+WNOl;,',:dKWWWWWWWWWNkodKWWWWWWWWWWWWWWWWNc .kWMWWWWWWWWWWWWWWWWWWWWNc .dWMMMMW0odO0OkxxkkdloxkkO0KKKK0xc;:ldxOOOkdoocc:cccc:;,,'. .,:;;:ckNMMMWWWWWWW
+Nd. ,od:..cKWX0kxkKXx.  ;ONWWWXOdlod0NMWMNc .xWKdlcld0WNOdlclxKWXxc:c' .dWMMMMMNkxOO0OOOOkkkkkOO0KKKKK0xc:cldkkOOkkxddooooolc;,,'. .;;',;oXMMMWWMWWWWW
+O' .OWN0xoxKk,..'..::.  .dNWWKl.';. .xWMMNc .dd. ':' .dx;';;. ;kc .;c. .dWMMMMMWOxOOO0000000000KKK00KK0xlccloxkOOOOkkxxddddlc;,'.. .'',,:kWMMWMWWWWWWW
+O. '0Xo,..;o,  ;c. .c; .dWWWWXd;;c,  cNMMNc .c, .OWk. ,dc;::. .c. ;KNc .dWMMMMMWKkkO0000KKKKKKKKKK00KK0xocccldkOOOkkkkxxxdol:,,''..',;:;oXMMMMWMMWWWWW
+K; .oK0o. .c'  ,cc;cx:  oNWWWk. 'o:  :XMMNc .c; .o0o. ,, .co. .l, .dO;  oWMMMMMMN0OOO00KKKKKKKKKK0000K0ko::::ldkOOOkkkkxxdoc;,'''..,;:::dNMMMMMWWWWWWW
+WO;..';'. ,kd'..;;,oKd. .lKWW0; .,,. ;KWWNl .dOc.....cOd'.',...dk;..''..dWMMMMMMWX0OOO000KK00KKK00OO0K0ko:;,;:lxkkOOOOkkxdoc;,''..';:;;;c0WMMMWWWWWWWW
+WWXOdolodkKNNKxolox0NNOddkXWWWXkxkOOk0NWWWKkkKWNKOkOKNWNKOO0000XWN00KXKKNMMMMMMMMN0OkO000KK0000OOOOO0K0Odc,,,,;ldkkOOOOkxdoc;,,'..';:;,''dNMMMMWMWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMWWWMMMMWXOkOO00K00OOkxxkOO0KKOxl:,,,;:loxkkkkkxdl:;,,''.',,,''.cKMMMMMWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMWKOOOO000OkxxxkOOO0000kdc;,,;;:clloodddoc;;;;,'.',,'''.,kWMWMWWWWWWW
+WWWWWNWWWWWWWN0OKNWWWWWWWWKOKNWWWWWX00NWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMWWMMMMMMN0OOOOOOkxdxOOOOOOOOkxo:,,'',,;;;;::cloc;,;;,..',,'''..lXMMWWWWWWWW
+WKdc;;;lkXWNx,..cKMMNOdxXK: ,0MWWWNd',kWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWMMMMMMMMMMMMMMMXOkkOOkdoxkOO0OOkkxdol:;,,,,,,,,,,;;cdo;,,,'..',,''...'oXWMWWWWWWW
+x' .lo;. :Ok'  ;kNMNk' .cd' .dkxkXNk::OWKkddxONWWWWWKxooddok0xdOWNkdxxoo0WXOdlxXMMMMWXOkkkdloxkOOO0OOOkddddoc::::;,'',;:oxl;,,'...,,,'''...'lKWMWWWWWW
+, .xWWXc  ,;.  .oXMXl.  .c'  ',. ,ko .ox..,;''oXWWWk' .:;. ,l. :XK, .:. ;0d.. cNMMMMMWKkkkxooxkOkkOOOOOkkkkxolc;,''';:cldd:,'''..',,,,'''''.'c0WWWWWWW
+. .OMWWo  :x' .xNWWWK; .d0; .xXc  cl  ld..,::ckNWMNc .dW0' 'c. ;XK; .xl .:'  ,0MMMMMMMWXOxxxxxkOOxddxkOOOkkxdlc:;,,;::lodl,,''..',,,,,''''''.';xXWWMWW
+; .oNWK: .d0, .kWWWWNc .o0; .kWo  cl  lOl:c;. ;KMMNl  lKk. 'l. 'OO, .kK;    .xWMMMMMMMMMN0kxxxkOOOkkkOOOOOOkkxdoc;;;:cllc,','..',,,,,,,'''''''.':lx0XW
+O:..,;'..oXK, .xWWWWNd. .:' .xWd. cl..ld,.,;..cKWWWKc..''  'xl..',. .kWO.  .cNMMMMMMMMMMMWKOxxkOOOOOOOOOkkkkxdoc::::ccc:,'''..',,,,;;,,,'',''''....':d
+WXOdllox0NWXxldKWWWWWNOdoxxdxKWKxd0KkkKNKkxxk0NWWWWWkc:c,. :KN0kk00O0XKd. ,d0MMMMMMMMMMMMMWN0kxkkOOOOkkxxdoolcccclllcc:;''''',;;;;;;;;,,,,,,,,''''...,
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNx;,,,;o0WWWWWWWWWNx,'c0WWMMWWWWWWWWMMMMMWXOkkkOOOOOkkxxddddddool::,'''',,;;;;;:;;;;,,,;;;;;;;,,,,;
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNXXXNWWWWWWWWWWWWNXNWWWWWWWWWWWWWWWWMMWWWN0kkkOO0000OOOkkxddoc:;,''',,;;;::::::::;;;::ccccc::::c:
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNXXK0OxddxkOOOOOOOOOkxdlc:;,,',,,;;:::::::::::::clooolccccc:,
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNX0Oxdoollccccodxkkkkkkkxdol:;,,,,,,;;;::::::ccccc:clodddolllc;,',
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOxolllllllccccl:;cldxdddoolc:::;;;;;;::::::cccccccccloddoollc;,,;;,
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOxolccllllllllccc:;;;;lxxddooooolllllccccccccccclllllllooolllc;,,,,,,;
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXkdooolllllllllllcc:,;:,:loxkkxxddddddddddooooolllllooooolllll:;,,;,',:ll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNX0dlllllllllllllllll:;;:,,clloxkkkxxxxxxxxxxxxdddooodddddolccc;;,;,,,;cloll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNXXNWWWWWWWWWWWWWWWWWWWWWWNOxdllloolllllllloooll;,::';lolcokkkkkkkkkkkkkkkxxxxxxxddolc:;,,;;,',:loollll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXOkkk0NWWWWWWWWWWWWWWWWWWWNOdolllooollolllloooooc,;c,':lolcdkkkkkkkkkkOOOkkkkkkxxolc:;,,,,,,';cloollllll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOkxdx0WWWWWWWWWWWWWWWWWWNOdllllllllloollllloooo:';c,'coollxkkOOOkkkOOOOOOOOkxdolc;,,,,,,,;:loolllclllll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOOkxokXWWWWWWWWWWWWWWWWXkdolllllllooollllcloooo:';c''coollxkkOOOOkkOOOOOOkxdoc:;,,,,,,,cloooolllcclooll
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWN0OOkxod0WWWWWWWWWWWWWWWKxooooooolloooollolllodol:',c,'coolldkkO0OOkkkOOkxxol:,,,,'',;cloddoooooolloooloo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWN0OOkxoo0WWWWWWWWWWWWWWKocloloooollooolloooooooolc,,c,'coolclkkOOOkkkkxxdoc;,,,'',;cloooooooooooooooooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNNNXXXXK0Okkxod0WWWWWWWWWWWWWWOlclllooooooooloooooodooooc,,c;':ooo::dkOOkkkxdol:;;,,',;cooooooolloooooodoooooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNNXK000000OdddkkkdoxXWWWWWWWWWWWWWKocllloodooooolloooooodooool,,c;':ooo:;lkkkxxdoc:;,,,,;codddddooollodoooddooooooool
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXKK000000KKXKOdc:lddookNWWWWWWWWWWWWXd:clllooooooolllodoooooooool;'::';odoc,;dxxdoc;,,,,;cloodddddooololloodddooddddoooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOOOO00000000Okxoc:clllxXWWWWWWWWWWWWOc;clllloooooollllooooooooool:':c',ldoc,,ldlc;;,,,:ldddooddddoooooolloddoooddddooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWXOkkkkkkOOOO00000Odc::c:o0WWWWWWWWWMMNx;;ccccclooooloollloooooooooo:';c,,loolccc::;;,,:lddddoddddooooddoloddddoodooooooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWX0OOOOOO000KKKXXKK0xc;;;;ckNMWWWWWWWMMNd,;c::llloooooddoloodoooodddoc,'c;':ool:;;;;;;coddddddddddooodddooodddoodddolooooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWN0O0000000KKKKKKK00Oxc;;;,;dXWWWWWWWWWWNd,;::cloooolooddooodoolodddooo;':;.,:;,,;;;;codddoooddddoooddddoooddooodxddooddooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWN0O00000000000000000ko:;;;;lKWWWWWWWWWWNd,;;:loooooloddoooddoloodddoooc';:'',;;,;:ldddddoloddddoodddddoodddoooddddooddddoooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWX0OO00000000KKKKKK0Od:;;;;cOWWWWWWWWWMXo,,;:loooooooddooddoolooddooddl''cc:;;;coddddddooodddoooddddddddddooddddoooddddooloo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWX000000000KK00000Oxl:;:::cOWWWWWWWWMWKc,,;:looolooodooddooolooodooddl,.;;;:oddooddddooddddooddolooddddoooddddoloddddoooodd
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWNKOOO000000000000Odc:::::l0WWWWWWWWMWk:',,:loooloollooddooloooolooddo;..;lddooodddoooddoooddddoloddddooodddddooddddooodddx
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWX0O00KKKKKKK0KK0Odc::::;;dXWMWWMMMMXo,'',:loooooollodooooodddolodddoc;:dddoooooooodddoodddddoodddoooooddooooodddoooodddxx
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWNKO0000KK000OOOOxoc:::;'.,kWMMWWWWWO;..,;clooddddooodooooddddoodddooooddddoodolloddoooddddooodddoolodddolloodddoooodddddd
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXOkO0000Okdoooooc:::;'..'kWWWWWWWNx'..,:cloodddoooodoooodddooodddoooddddoddoloddooodddddoodddooooddddolloddddooodddddddo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXOxkO000Odl::::::::;'...:OWWWWWWWXl. .,clooddddoooddoooodddoodddooododddddoooddooodddddoodddoooodddddlloddoooooddddddooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWN0xkO00Okdlcc:::;;;,...,lKWWWWMMW0:. .;looddddooodddooodddooodooloooodddddooddoooddoooodddooooodddddoloddoooloodddddollo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWKkkO00Okxolcccc:;,...',oKWWWWMWNk,  .:oooddddoodddooododoooddolloooddddoodddoodddoloodoooooooddooooloddoollloddddooolod
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWXkxO00Okxdolllc:,..','',l0NWWWWKl.  .:oooddoooddddooddooloddoollooodddooddooddddoooddooooloddooooolooooolcloodxdooolodd
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWN0dxkOOkxdollc:;'',;''...;kNWWNx,.  .coooooloodddooodddolodoolllooddooodddodddddooodddoooodddooooooooollccloodddooooooo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNOdddxxdollc::;;;;,''.....'dXWKc.   'looddoooodddooddddoloooolloddddoodddoddddoooodddooooddddoloooooollcclooooooooddllo
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWNx;,loolllcc:::;;,''.........oKx'    'lodddooddddoodddddoloooolloddddoddooddddoooddddooodddddoloooooollcclooooolloddolcl
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWNx,..;lcc::;;,,,'''''.........'l,     .cddddooddddooddddoolooolloodxddddooddddooooddoooodddddoolooooollc:coollllllodolc:l
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWO;.  .:::::;;;;,,,''''''''..          .:odddooddddooddddoloooolloddddddoooddooodddddoooddooooolooooollc::loocccllloollc:l
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWk,.  .';:::::;;;;;;,,,,,,'..           ;oddooodddoooddooolooollooddddddoodddooododdoooddooooolooooolllccloooc:cllloolc::c
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWO;.   ..;:;;;;;;;;;;;;;,,.             ,oddooodddoloddoollooollooddddddodddoooooooooodddoooollodooollcclolooc;:cloollc::c
+
+Has your age finally caught up with you? I need a valid command!
+
+____________________________________________________________
+What would you like me to do?:
+> ____________________________________________________________
+ Bye. Hope to see you again soon!
+____________________________________________________________
 

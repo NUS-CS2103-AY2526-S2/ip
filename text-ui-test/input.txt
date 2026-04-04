@@ -1,0 +1,17 @@
+deadline return book /by 2019-10-15
+event project meeting /from 2030-12-02 16:00 /to 2030-12-03 18:00
+list
+mark 1
+unmark 1
+todo tutorial homework
+mark 3
+mark first
+deadline assignment
+deadline assignment /by 2027-03-19 23:59
+event family dinner /from 2026-02-03
+event family dinner /from 2026-02-03 17:30 /to 2026-02-03 19:00
+list
+delete 7
+delete 3
+lol
+bye
