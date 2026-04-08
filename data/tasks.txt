@@ -1,0 +1,4 @@
+T | 0 | eawt noms
+D | 0 | eat kiwi | tn
+T | 0 | eatpoatos
+E | 0 | watch NOTA | 7pm | 10pm
