@@ -1,0 +1,7 @@
+TODO | 1 | Read a book
+DEADLINE | 0 | submit homeworky | 2026-02-28
+TODO | 0 | complete homework
+EVENT | 0 | Science Fair | 2026-01-20 | 2026-01-21
+EVENT | 0 | test1 | 2026-01-26 | 2026-01-25
+EVENT | 0 | test1 | 2026-01-26 | 2026-01-25
+EVENT | 0 | test2 | 2026-01-26 | 2026-01-25
