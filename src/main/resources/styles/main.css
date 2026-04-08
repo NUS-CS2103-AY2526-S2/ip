@@ -1,0 +1,49 @@
+/* @@Jasmitha-05     -reused code
+// This is my fellow student also taking 2103T this semester, I had the privilege of doing smoke testing for her,
+// and i really liked what she did with the GUI design, hence i followed her design, while changing some minor portions.
+*/
+
+.root {
+    main-color: rgb(156, 189, 239);
+    -fx-background-color: main-color;
+}
+.text-field {
+    -fx-background-color: #5ebff4;
+    -fx-font: 20px "Arial";
+    -fx-border-color: #0072b2;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+}
+.button {
+    -fx-background-color: #5ebff4;
+    -fx-font: italic bold 16px "Arial";
+    -fx-border-color: #0072b2;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+}
+.button:hover {
+    -fx-background-color: rgb(0, 187, 255);
+    -fx-font-size: 18px;
+}
+.button:pressed {
+    -fx-background-color: rgb(0, 132, 255);
+    -fx-font-size: 20px;
+}
+.scroll-pane,
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar {
+    -fx-font-size: 10px;
+    -fx-background-color: main-color;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #9cedff;
+    -fx-background-radius: 1em;
+}
+/* Hides the increment and decrement buttons */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
