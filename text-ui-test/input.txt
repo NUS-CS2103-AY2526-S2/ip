@@ -1,0 +1,32 @@
+todo
+todo borrow book
+deadline
+deadline return book
+deadline returnbook /by
+deadline return book /by 2019-12-02 1800
+event
+event project meeting
+event project meeting /from /to
+event project meeting /from 2019-12-02 1400 /to 2019-12-02 1600
+list abc
+list
+mark
+mark abc
+mark 1
+mark -10
+mark 10
+list
+unmark
+unmark abc
+unmark 1
+mark -10
+unmark 10
+list
+delete
+delete abc
+delete 1
+delete -10
+delete 10
+list
+bye abc
+bye
